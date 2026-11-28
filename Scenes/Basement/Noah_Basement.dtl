@@ -1,0 +1,15 @@
+if {cur_day} == 1.0:
+	Lizzy: Hey.
+	Noah: hey, sorry I can't really talk.
+	Noah: I'm in the middle of changing the world!
+	Lizzy: okay, uh.
+	Lizzy: have fun.
+elif {cur_day} == 2.0:
+	VO: I wonder how many people hired him after seeing this.
+	VO: and how many of those people had random machine scrap around?
+elif {cur_day} == 3.0:
+	VO: Noah has a knack for design.
+	VO: I always love seeing his posters for the school play every season.
+elif {cur_day} == 4.0:
+	VO: the colours are a bit strong.
+	VO: but that draws people in...
