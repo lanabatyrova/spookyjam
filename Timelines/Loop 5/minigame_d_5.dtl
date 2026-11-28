@@ -19,7 +19,7 @@ if {is_success} == true:
 		Lizzy: Yeah, you've told me all this already.
 		Dagger: oh, yes.
 		Dagger: right.
-
+	
 	elif {current_item} == "d_zombie_plan":
 		Lizzy: For the last few loops Lady MacDeath keeps attacking the town with zombies.
 		Lizzy: it's really annoying.
@@ -39,10 +39,10 @@ if {is_success} == true:
 		Dagger: I spend a lot of time alone with my thoughts.
 		Dagger: And she tends to voice everything out loud,
 		Dagger: so there’s lots of to go off.
-
+	
 	set {strikes_number} += 1.0
-	join Item leftmost [animation="Zoom In" length="9.0"]
-	leave Item [animation="Slide To Right" length="1.1" wait="true"]
+	join "Strike Ball" leftmost [animation="Zoom In" length="9.0"]
+	leave "Strike Ball" [animation="Slide To Right" length="1.1" wait="true"]
 	if {strikes_number} == 1.0:
 		[background arg="res://assets/Minigame/Minigame_2.png" fade="0.0" transition="Simple Fade"]
 	elif {strikes_number} == 2.0:

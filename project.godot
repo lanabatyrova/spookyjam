@@ -25,6 +25,7 @@ ProgressionTracker="*uid://3a2w24rr6hsm"
 SaveManager="*uid://crspx2qectvvj"
 SettingsManager="*uid://bfrxa1gs4jl1h"
 GameManager="*uid://bimn2wgj74wlm"
+MinigameManager="*uid://dye3d7c6locdx"
 
 [dialogic]
 

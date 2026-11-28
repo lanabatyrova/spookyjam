@@ -7,7 +7,10 @@ var current_page
 func _ready() -> void:
 	# Add any additional pages here in order
 	pages = get_children()	
-	show_page(0)
+	if(GameState.is_minigame):
+		show_page(1)
+	else:
+		show_page(0)
 	#pass
 
 func show_page(index: int):

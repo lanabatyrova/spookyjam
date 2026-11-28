@@ -94,10 +94,10 @@ texture_hover = ExtResource("10_6tjxn")
 script = ExtResource("11_4enno")
 
 [node name="ShakespeareButton" type="Button" parent="." unique_id=542772498]
-offset_left = 195.0
-offset_top = 550.0
-offset_right = 356.0
-offset_bottom = 581.0
+offset_left = 8.0
+offset_top = 856.0
+offset_right = 169.0
+offset_bottom = 887.0
 rotation = -0.085742265
 text = "Hates Shakespeare!"
 

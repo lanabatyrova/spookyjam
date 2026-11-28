@@ -10,7 +10,7 @@ func _process(delta: float) -> void:
 	pass
 
 func _update_hover_state():
-	if !GameState.is_minigame:
+	if !GameState.is_minigame || MinigameManager.convincers["info_3"] && GameState.current_day == 3:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 	else:
 		mouse_filter = Control.MOUSE_FILTER_STOP
@@ -23,6 +23,7 @@ func _on_pressed() -> void:
 			print("Correct location reached!")
 			Dialogic.VAR.set_variable("is_success", true)
 			Dialogic.VAR.set_variable("current_item", "sewing_kit")
+			MinigameManager.use_convincer("info_3")
 			MenuManager.close_journal()
 		else:
 			MenuManager.close_journal()

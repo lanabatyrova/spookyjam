@@ -10,22 +10,13 @@
 "style": "",
 "suffix": ""
 },
-&"default_portrait": "0",
+&"default_portrait": "Strike0",
 &"description": "",
 &"display_name": "Minigame",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
-"0": {
-"export_overrides": {
-"image": "\"res://assets/Minigame/Minigame_1.png\""
-},
-"mirror": false,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
 "1": {
 "export_overrides": {
 "image": ""
@@ -110,6 +101,42 @@
 "7c": {
 "export_overrides": {
 "image": "\"res://assets/Minigame/Juniper_Minigame/Crack_7.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Strike0": {
+"export_overrides": {
+"image": "\"res://assets/Minigame/Minigame_1.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Strike1": {
+"export_overrides": {
+"image": "\"res://assets/Minigame/Minigame_2.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Strike2": {
+"export_overrides": {
+"image": "\"res://assets/Minigame/Minigame_3.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Strike3": {
+"export_overrides": {
+"image": "\"res://assets/Minigame/Minigame_4.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
