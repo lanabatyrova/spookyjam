@@ -12,4 +12,7 @@ func _process(delta: float) -> void:
 
 
 func _on_pressed() -> void:
+	Dialogic.VAR.set_variable("Interaction", "poster")
+	print(Dialogic.VAR.get_variable("Interaction"),Dialogic.VAR.get_variable("cur_day"))
 	Dialogic.start("res://Scenes/Hallway/Corkboard/Noah_Ad.dtl")
+	print("worked!")
