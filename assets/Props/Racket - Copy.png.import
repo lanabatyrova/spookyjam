@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://dfqji8j8lm3qm"
+path="res://.godot/imported/Racket - Copy.png-73ec8aafee7e1e5d6b4efb993a4645e3.res"
+
+[deps]
+
+source_file="res://assets/Props/Racket - Copy.png"
+dest_files=["res://.godot/imported/Racket - Copy.png-73ec8aafee7e1e5d6b4efb993a4645e3.res"]
+
+[params]
+
+create_from=1
+threshold=0.5
