@@ -1,6 +1,6 @@
-join Valerie (Talking) left [animation="Fade In"]
+join Valerie (Close Up) left [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
-join Lizzy (Talking) right [animation="Bounce In"]
+join Lizzy (Close Up) right [animation="Bounce In"]
 Valerie: I've only just started my research, but I'm confident we'll find something useful.
 Lizzy: what should I do?
 Valerie: Do what you do best.

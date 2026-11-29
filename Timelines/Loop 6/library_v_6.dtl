@@ -1,1 +1,10 @@
-Valerie: what are you doing here??? go to the graveyard girl
+[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+join Lizzy (Close Up) right [animation="Fade In" extra_data="show Eyes/Side"]
+join Valerie (Close Up) left [animation="Fade In"]
+Lizzy: Thanks for entertaining Barb and Noah, Val.
+Valerie: Yes it's no problem.
+....
+update Valerie [extra_data="show Eyes/Wide, hide Brows/Default, show Brows/Down"]
+Valerie: That's a lie.
+Valerie: Please figure this out as soon as possible.
+leave --All-- [animation="Fade Out"]

@@ -1,5 +1,5 @@
-join Lizzy (Close Up) right [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
+join Lizzy (Close Up) right [animation="Fade In"]
 Lizzy: VALERIE!
 join Valerie (Close Up) left [animation="Fade In Up"]
 Valerie: Ah, Elizabeth, how was your last day of highschool?
