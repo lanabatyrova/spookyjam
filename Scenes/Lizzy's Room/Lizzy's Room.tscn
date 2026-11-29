@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://bmhubu1mtfhce"]
 
 [ext_resource type="Script" uid="uid://l5houlgo4v1l" path="res://Scenes/Lizzy's Room/lizzy's_room.gd" id="1_2ymcl"]
-[ext_resource type="Texture2D" uid="uid://c3met078m7tjt" path="res://Temp Assets/Screenshot_2026-09-25_at_9.55.45_PM.png" id="2_ia8pw"]
 [ext_resource type="Texture2D" uid="uid://bwcihf5fljjfg" path="res://assets/Pickup Items/sewing_kit.png" id="3_qpxkf"]
 [ext_resource type="Texture2D" uid="uid://dxfcqnkeof5fn" path="res://assets/Pickup Items/sewing_kit_hover.png" id="4_r7hqq"]
 [ext_resource type="Script" uid="uid://dhbdd7gs3fsw6" path="res://Scenes/Lizzy's Room/sewing_kit.gd" id="4_wdvmo"]
@@ -10,8 +9,10 @@
 [ext_resource type="Script" uid="uid://dncv7q0ecgvbb" path="res://Scenes/Lizzy's Room/belt.gd" id="6_l8lln"]
 [ext_resource type="Texture2D" uid="uid://clcl8u1yg681k" path="res://assets/Pickup Items/belt_hover.png" id="7_q7j6m"]
 [ext_resource type="BitMap" uid="uid://dqaatxbj0o8mp" path="res://assets/Pickup Items/belt_bitmap.png" id="9_q7j6m"]
-[ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="11_q7j6m"]
 [ext_resource type="AudioStream" uid="uid://bumedealt00y0" path="res://audio/ambient sounds/Lizzys room.mp3" id="12_5csp6"]
+[ext_resource type="Texture2D" uid="uid://c0yvae0vo8rqp" path="res://assets/Locations/Lizzy_Bedroom_Day.png" id="13_1302f"]
+[ext_resource type="Texture2D" uid="uid://bj07tb2krexk0" path="res://assets/Locations/lizzy bedroom exit.png" id="13_bbpvs"]
+[ext_resource type="Texture2D" uid="uid://w5cwcpl7vu25" path="res://assets/Locations/Lizzy_Bedroom_Night.png" id="14_bbpvs"]
 
 [node name="Lizzy\'sRoom" type="Node2D" unique_id=1457501583]
 script = ExtResource("1_2ymcl")
@@ -32,30 +33,35 @@ offset_left = -9.1552734e-05
 offset_right = 1150.9999
 offset_bottom = 649.0
 
-[node name="Screenshot20260925At9_55_45Pm" type="Sprite2D" parent="." unique_id=344280710]
-position = Vector2(576.6458, 309.50003)
-scale = Vector2(0.5695198, 0.43757653)
-texture = ExtResource("2_ia8pw")
+[node name="BedroomDay" type="Sprite2D" parent="." unique_id=19064744]
+position = Vector2(574, 321)
+scale = Vector2(0.6111761, 0.6111761)
+texture = ExtResource("13_1302f")
+
+[node name="BedroomNight" type="Sprite2D" parent="." unique_id=60264907]
+position = Vector2(574, 321)
+scale = Vector2(0.6111761, 0.6111761)
+texture = ExtResource("14_bbpvs")
 
 [node name="SewingKit" type="TextureButton" parent="." unique_id=1095395440]
-offset_left = 207.0
-offset_top = 431.0
-offset_right = 1707.0
-offset_bottom = 1617.0
-scale = Vector2(0.10744974, 0.10744974)
+offset_left = 226.0
+offset_top = 258.0
+offset_right = 2274.0
+offset_bottom = 2306.0
+scale = Vector2(0.040171288, 0.040171288)
 texture_normal = ExtResource("3_qpxkf")
 texture_hover = ExtResource("4_r7hqq")
 texture_click_mask = ExtResource("5_jlpgp")
 script = ExtResource("4_wdvmo")
 
 [node name="HallwayButton" type="TextureButton" parent="." unique_id=2126945772]
-offset_left = 137.0
-offset_top = -27.0
-offset_right = 2137.0
-offset_bottom = 544.0
-rotation = 1.5712388
-scale = Vector2(0.36001772, 0.24000001)
-texture_hover = ExtResource("11_q7j6m")
+offset_left = -17.000008
+offset_top = 514.0
+offset_right = 1903.0
+offset_bottom = 761.0
+rotation = -0.0019488996
+scale = Vector2(0.6186468, 0.5525574)
+texture_hover = ExtResource("13_bbpvs")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=91442729]
 stream = ExtResource("12_5csp6")

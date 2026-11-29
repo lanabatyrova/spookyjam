@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://bxyvbivn71r2a"
+path="res://.godot/imported/Racket_Hover - Copy.png-1a7dd8a244cb7debdefc231a5a25460f.res"
+
+[deps]
+
+source_file="res://assets/Props/Racket_Hover - Copy.png"
+dest_files=["res://.godot/imported/Racket_Hover - Copy.png-1a7dd8a244cb7debdefc231a5a25460f.res"]
+
+[params]
+
+create_from=1
+threshold=0.5
