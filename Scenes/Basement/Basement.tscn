@@ -25,7 +25,6 @@ scale = Vector2(0.59999996, 0.6)
 texture = ExtResource("1_5fdut")
 
 [node name="Basement_night" type="Node2D" parent="." unique_id=1206109207]
-visible = false
 
 [node name="Basement_night1" type="Sprite2D" parent="Basement_night" unique_id=826336822]
 position = Vector2(578, 324)

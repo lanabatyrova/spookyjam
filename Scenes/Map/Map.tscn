@@ -96,6 +96,7 @@ texture_click_mask = ExtResource("14_dqgt3")
 script = ExtResource("5_alfaa")
 
 [node name="DinerButton" type="TextureButton" parent="CanvasLayer" unique_id=1365399994]
+visible = false
 offset_left = 766.0
 offset_top = 229.00002
 offset_right = 974.0

@@ -6,7 +6,6 @@ extends Node2D
 @onready var letter = $AcceptanceLetter
 @onready var evening = $HallwayNight
 
-
 var current_day: int
 
 # Called when the node enters the scene tree for the first time.

@@ -16,7 +16,6 @@ func _ready() -> void:
 	play_music()
 	Dialogic.signal_event.connect(_on_dialogic_signal)
 
-	
 func _on_dialogic_signal(argument: Variant) -> void:
 	if argument == "start_ambience":
 		play_music()

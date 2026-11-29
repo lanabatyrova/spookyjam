@@ -1,7 +1,7 @@
 extends Node
 
 var current_day: int = 2
-var midpoint_reached = false
+var midpoint_reached = true
 var is_minigame = false
 
 # Whether or not you've picked up the item. Displayed in inventory if true.
@@ -92,6 +92,7 @@ func _ready() -> void:
 	set_dialogic_layer()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
+@warning_ignore("unused_parameter")
 func _process(delta: float) -> void:
 	pass
 

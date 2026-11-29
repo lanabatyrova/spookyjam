@@ -7,10 +7,9 @@ extends Node2D
 @onready var evening = $DinerNight
 @onready var epilogue = $Epilogue
 
-
 var current_day: int
-# Called when the node enters the scene tree for the first time.
 
+# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	current_day = GameState.current_day
 	update_day(current_day)
@@ -27,14 +26,11 @@ func update_day(day: int):
 	evening.visible = GameState.midpoint_reached
 	epilogue.visible = day in [8]
 
-
 func _on_door_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Street/Street.tscn")
 
-
 func _on_room_door_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Diner_Stairs.tscn")
-
 
 func _on_texture_button_pressed() -> void:
 	Dialogic.start("res://Scenes/Diner/menu.dtl")

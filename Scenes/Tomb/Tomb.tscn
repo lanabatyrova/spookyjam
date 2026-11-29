@@ -25,6 +25,7 @@ scale = Vector2(0.58034647, 0.4903743)
 texture = ExtResource("2_4uy4w")
 
 [node name="LadyMacButton" type="TextureButton" parent="." unique_id=1395589348]
+visible = false
 offset_left = 395.0
 offset_top = 110.99999
 offset_right = 1557.0
@@ -36,6 +37,7 @@ texture_click_mask = ExtResource("5_4uy4w")
 script = ExtResource("3_tg8e8")
 
 [node name="LadyKnightButton" type="TextureButton" parent="." unique_id=2121829198]
+visible = false
 offset_left = 464.00003
 offset_top = 79.00001
 offset_right = 1271.0
