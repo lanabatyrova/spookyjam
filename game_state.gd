@@ -89,6 +89,7 @@ var spoken_today = {
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:	
 	Dialogic.VAR.set_variable("cur_day", current_day)
+	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
 	set_dialogic_layer()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -164,9 +165,11 @@ func complete_task(task_name):
 func reach_midpoint():
 	midpoint_reached = true
 	reset_all_spoken_states()
+	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
 
 func reset_midpoint():
 	midpoint_reached = false
+	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
 
 func reset_all_spoken_states():
 	spoken_today = {
@@ -190,6 +193,7 @@ func next_day():
 	current_day += 1
 	Dialogic.VAR.set_variable("cur_day", current_day)
 	midpoint_reached = false
+	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
 	get_tree().change_scene_to_file("res://Scenes/Lizzy's Room/Lizzy's Room.tscn")
 	print("Cur day: ", current_day) #TODO:remove debug print
 

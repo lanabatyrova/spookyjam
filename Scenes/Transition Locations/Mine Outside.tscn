@@ -105,6 +105,7 @@ scale = Vector2(0.57677215, 0.19495969)
 texture_hover = ExtResource("5_rg8qe")
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=181556484]
+visible = false
 position = Vector2(170, 23)
 scale = Vector2(0.9143199, 0.9143199)
 

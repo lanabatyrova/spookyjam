@@ -146,6 +146,7 @@ directories/dtl_directory={
 "minigame_v_2": "res://Timelines/Loop 2/minigame_v_2.dtl",
 "mr bright": "res://Scenes/Hallway/mr bright.dtl",
 "noah_outline": "res://Scenes/Basement/noah_outline.dtl",
+"not_allowed": "res://Timelines/not_allowed.dtl",
 "not_ready_vo": "res://Timelines/not_ready_vo.dtl",
 "office enter": "res://Scenes/Hallway/office enter.dtl",
 "pre-midpoint_2": "res://Timelines/Loop 2/pre-midpoint_2.dtl",
@@ -187,6 +188,7 @@ variables={
 "current_decision": false,
 "current_item": "",
 "interaction": "",
+"is_evening": false,
 "is_success": false,
 "strikes_number": 0
 }

@@ -21,8 +21,11 @@ func update_day(day: int):
 	epilogue.visible = day in [8]
 
 func _on_mine_enter_pressed() -> void:
-	get_tree().change_scene_to_file("res://Scenes/Silver Mine/SilverMine.tscn")
-
+	if !current_day in [7,8]:
+		Dialogic.VAR.set_variable("interaction", "silver_mine")
+		Dialogic.start("res://Timelines/not_allowed.dtl")
+	else:
+		get_tree().change_scene_to_file("res://Scenes/Silver Mine/SilverMine.tscn")
 
 func _on_to_mine_street_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Mine Street Far.tscn")
