@@ -1,3 +1,6 @@
+[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+join Noah (Close Up) left
+join Lizzy (Close Up) right [extra_data="show Eyes/Side"]
 if {cur_day} == 1.0:
 	Lizzy: Hey.
 	Noah: hey, sorry I can't really talk.
@@ -23,3 +26,5 @@ elif {cur_day} == 4.0:
 	Noah: sorry, can't really talk right now.
 	Lizzy: yeah, no problem.
 	VO: There's gotta be something I can use to convince him.
+leave --All-- [animation="Fade Out"]
+[background fade="0.0"]

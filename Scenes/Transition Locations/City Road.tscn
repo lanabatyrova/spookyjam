@@ -10,46 +10,48 @@
 script = ExtResource("1_qa0uk")
 
 [node name="CityRoad" type="Sprite2D" parent="." unique_id=1770137049]
-position = Vector2(563, 321)
+position = Vector2(615, 302)
 scale = Vector2(0.6541667, 0.6541667)
 texture = ExtResource("1_cib6m")
 
 [node name="CityRoadSign" type="Sprite2D" parent="." unique_id=325409506]
+visible = false
 position = Vector2(1090, 336)
 scale = Vector2(0.3809453, 0.38094532)
 texture = ExtResource("2_havp1")
 
 [node name="Library Enter" type="TextureButton" parent="." unique_id=1270721894]
-offset_left = 632.0
-offset_top = 254.99998
-offset_right = 872.0
-offset_bottom = 705.0
+offset_left = 693.0
+offset_top = 250.0
+offset_right = 933.0
+offset_bottom = 700.0
 scale = Vector2(0.23349941, 0.12885576)
 texture_hover = ExtResource("3_havp1")
 
 [node name="To Mine Street" type="TextureButton" parent="." unique_id=2108776768]
-offset_left = 228.99998
-offset_top = 262.99997
-offset_right = 2229.0
-offset_bottom = 1817.0
+offset_left = 302.0
+offset_top = 205.99997
+offset_right = 2302.0
+offset_bottom = 1760.0
 rotation = 1.766665
 scale = Vector2(0.27837723, 0.29037806)
 texture_hover = ExtResource("3_qa0uk")
 
 [node name="To Silver Street" type="TextureButton" parent="." unique_id=1906444522]
-offset_left = 971.0
-offset_top = 657.99994
-offset_right = 2971.0
-offset_bottom = 1229.0
-rotation = -1.5717622
-scale = Vector2(0.33478943, 0.33478943)
+offset_left = 787.0
+offset_top = 635.00006
+offset_right = 2787.0
+offset_bottom = 1206.0001
+rotation = -1.3119445
+scale = Vector2(0.34049633, 0.5059436)
 texture_hover = ExtResource("3_qa0uk")
 
 [node name="City Hall" type="TextureButton" parent="." unique_id=221997220]
-offset_left = 64.0
-offset_top = 128.0
-offset_right = 304.0
-offset_bottom = 578.0
+visible = false
+offset_left = 96.0
+offset_top = 116.0
+offset_right = 336.0
+offset_bottom = 566.0
 rotation = -0.028226778
 scale = Vector2(1.3987937, 0.39293855)
 texture_hover = ExtResource("3_havp1")

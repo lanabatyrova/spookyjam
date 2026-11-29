@@ -24,8 +24,10 @@
 [ext_resource type="Script" uid="uid://my8fu5o6jxvf" path="res://Scenes/Library/lady_library.gd" id="12_rjhi6"]
 [ext_resource type="Texture2D" uid="uid://1dvwwj7m35x3" path="res://assets/People/Noah_1_Hover.png" id="12_t63kn"]
 [ext_resource type="BitMap" uid="uid://cd1bfd8fsbfn7" path="res://assets/People/Noah_1_bitmap.png" id="13_luw7s"]
+[ext_resource type="Texture2D" uid="uid://7o5m76xhvn71" path="res://sprites/Val/Face/val glasses.png" id="15_1b55p"]
 [ext_resource type="Texture2D" uid="uid://bp1x25rh6pjun" path="res://assets/People/Val_1_Hover.png" id="16_uc0od"]
 [ext_resource type="BitMap" uid="uid://b7ix8eaqx2n1e" path="res://assets/People/Val_1_bitmap.png" id="17_1b55p"]
+[ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="18_uc0od"]
 [ext_resource type="Texture2D" uid="uid://cma3l10yvy1jg" path="res://assets/People/Barb_1_Hover.png" id="20_am823"]
 [ext_resource type="BitMap" uid="uid://c2ppsa32t31mx" path="res://assets/People/Barb_1_bitmap.png" id="21_7pdhs"]
 
@@ -68,50 +70,9 @@ scale = Vector2(0.082923464, 0.07615559)
 texture_normal = ExtResource("4_re8ce")
 texture_hover = ExtResource("5_06v86")
 
-[node name="Knightmare" type="TextureButton" parent="." unique_id=1874002472]
-offset_left = 874.0
-offset_top = 89.0
-offset_right = 1721.0
-offset_bottom = 2123.0
-scale = Vector2(0.26887244, 0.26887244)
-texture_normal = ExtResource("6_luw7s")
-texture_hover = ExtResource("7_uc0od")
-script = ExtResource("8_1b55p")
+[node name="ValerieButton" type="Node2D" parent="." unique_id=2004693107]
 
-[node name="DaggerButton" type="TextureButton" parent="." unique_id=344668607]
-offset_left = 653.00006
-offset_top = 142.0
-offset_right = 1708.0
-offset_bottom = 2176.0
-scale = Vector2(0.2483333, 0.2483333)
-texture_normal = ExtResource("10_re8ce")
-texture_hover = ExtResource("11_t63kn")
-texture_click_mask = ExtResource("9_re8ce")
-script = ExtResource("10_bybqk")
-
-[node name="NoahButton" type="TextureButton" parent="." unique_id=915545700]
-offset_left = 66.0
-offset_top = 213.00002
-offset_right = 722.0
-offset_bottom = 1968.0
-scale = Vector2(0.22489813, 0.22489813)
-texture_normal = ExtResource("11_06v86")
-texture_hover = ExtResource("12_t63kn")
-texture_click_mask = ExtResource("13_luw7s")
-script = ExtResource("8_hi2wh")
-
-[node name="BarbButton" type="TextureButton" parent="." unique_id=506002566]
-offset_left = 191.99997
-offset_top = 213.0
-offset_right = 991.0
-offset_bottom = 2005.0
-scale = Vector2(0.21423393, 0.21423393)
-texture_normal = ExtResource("5_6apm7")
-texture_hover = ExtResource("20_am823")
-texture_click_mask = ExtResource("21_7pdhs")
-script = ExtResource("6_1rjaq")
-
-[node name="ValerieButton" type="TextureButton" parent="." unique_id=938164549]
+[node name="ValerieButton" type="TextureButton" parent="ValerieButton" unique_id=938164549]
 offset_left = 386.0
 offset_top = 178.0
 offset_right = 1142.0
@@ -122,10 +83,94 @@ texture_hover = ExtResource("16_uc0od")
 texture_click_mask = ExtResource("17_1b55p")
 script = ExtResource("4_3kh1m")
 
+[node name="Blinking" type="AnimatedSprite2D" parent="ValerieButton" unique_id=164693813]
+position = Vector2(463.99997, 388)
+scale = Vector2(0.21302685, 0.24351646)
+sprite_frames = ExtResource("18_uc0od")
+animation = &"Val"
+autoplay = "Val"
+
+[node name="ValGlasses" type="Sprite2D" parent="ValerieButton" unique_id=1987201869]
+position = Vector2(464, 379)
+scale = Vector2(0.2179701, 0.22690135)
+texture = ExtResource("15_1b55p")
+
+[node name="DaggerButton" type="Node2D" parent="." unique_id=605437793]
+
+[node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=344668607]
+offset_left = 653.00006
+offset_top = 142.0
+offset_right = 1708.0
+offset_bottom = 2176.0
+scale = Vector2(0.2483333, 0.2483333)
+texture_normal = ExtResource("10_re8ce")
+texture_hover = ExtResource("11_t63kn")
+texture_click_mask = ExtResource("9_re8ce")
+script = ExtResource("10_bybqk")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="DaggerButton" unique_id=385070365]
+position = Vector2(784, 413.00003)
+scale = Vector2(0.24750176, 0.27174103)
+sprite_frames = ExtResource("18_uc0od")
+animation = &"Dad"
+autoplay = "Dagger"
+
+[node name="Knightmare" type="Node2D" parent="." unique_id=1354160869]
+
+[node name="Knightmare" type="TextureButton" parent="Knightmare" unique_id=1874002472]
+offset_left = 874.0
+offset_top = 89.0
+offset_right = 1721.0
+offset_bottom = 2123.0
+scale = Vector2(0.26887244, 0.26887244)
+texture_normal = ExtResource("6_luw7s")
+texture_hover = ExtResource("7_uc0od")
+script = ExtResource("8_1b55p")
+
+[node name="NoahButton" type="Node2D" parent="." unique_id=1428700369]
+
+[node name="NoahButton" type="TextureButton" parent="NoahButton" unique_id=915545700]
+offset_left = 66.0
+offset_top = 213.00002
+offset_right = 722.0
+offset_bottom = 1968.0
+scale = Vector2(0.22489813, 0.22489813)
+texture_normal = ExtResource("11_06v86")
+texture_hover = ExtResource("12_t63kn")
+texture_click_mask = ExtResource("13_luw7s")
+script = ExtResource("8_hi2wh")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="NoahButton" unique_id=1336191423]
+position = Vector2(134, 387.00003)
+scale = Vector2(0.23446569, 0.23407252)
+sprite_frames = ExtResource("18_uc0od")
+animation = &"Noah"
+autoplay = "Noah"
+
+[node name="BarbButton" type="Node2D" parent="." unique_id=423985096]
+
+[node name="BarbButton" type="TextureButton" parent="BarbButton" unique_id=506002566]
+offset_left = 191.99997
+offset_top = 213.0
+offset_right = 991.0
+offset_bottom = 2005.0
+scale = Vector2(0.21423393, 0.21423393)
+texture_normal = ExtResource("5_6apm7")
+texture_hover = ExtResource("20_am823")
+texture_click_mask = ExtResource("21_7pdhs")
+script = ExtResource("6_1rjaq")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="BarbButton" unique_id=1426607741]
+position = Vector2(276, 372)
+scale = Vector2(0.23278828, 0.23358172)
+sprite_frames = ExtResource("18_uc0od")
+animation = &"Barb"
+autoplay = "Barb"
+
 [connection signal="pressed" from="LadyButton" to="LadyButton" method="_on_pressed"]
 [connection signal="pressed" from="To Outside" to="." method="_on_to_outside_pressed"]
-[connection signal="pressed" from="Knightmare" to="Knightmare" method="_on_pressed"]
-[connection signal="pressed" from="DaggerButton" to="DaggerButton" method="_on_pressed"]
-[connection signal="pressed" from="NoahButton" to="NoahButton" method="_on_pressed"]
-[connection signal="pressed" from="BarbButton" to="BarbButton" method="_on_pressed"]
-[connection signal="pressed" from="ValerieButton" to="ValerieButton" method="_on_pressed"]
+[connection signal="pressed" from="ValerieButton/ValerieButton" to="ValerieButton/ValerieButton" method="_on_pressed"]
+[connection signal="pressed" from="DaggerButton/DaggerButton" to="DaggerButton/DaggerButton" method="_on_pressed"]
+[connection signal="pressed" from="Knightmare/Knightmare" to="Knightmare/Knightmare" method="_on_pressed"]
+[connection signal="pressed" from="NoahButton/NoahButton" to="NoahButton/NoahButton" method="_on_pressed"]
+[connection signal="pressed" from="BarbButton/BarbButton" to="BarbButton/BarbButton" method="_on_pressed"]

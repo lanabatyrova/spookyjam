@@ -25,6 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://c4x4kumo8qhh6" path="res://assets/Pickup Items/letter.png" id="15_hae4b"]
 [ext_resource type="Texture2D" uid="uid://bomqn53blpl7w" path="res://assets/Pickup Items/letter_hover.png" id="16_bogav"]
 [ext_resource type="BitMap" uid="uid://bs2x8wwm71wr8" path="res://assets/Pickup Items/letter_bitmap.png" id="18_rtv73"]
+[ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="21_67631"]
 [ext_resource type="AudioStream" uid="uid://3o33tjsyq2x8" path="res://audio/ambient sounds/school hallway.mp3" id="22_26o71"]
 [ext_resource type="Texture2D" uid="uid://khxrn6u1738p" path="res://assets/Locations/School/corkboard_hallway.png" id="27_l6o1j"]
 [ext_resource type="Texture2D" uid="uid://hbpla3opsecw" path="res://assets/Locations/School/corkboard_hallway_hover.png" id="28_02fce"]
@@ -94,10 +95,13 @@ texture_normal = ExtResource("27_l6o1j")
 texture_hover = ExtResource("28_02fce")
 script = ExtResource("29_02fce")
 
-[node name="BarbButton" type="TextureButton" parent="." unique_id=1459977272]
-offset_left = 316.00003
+[node name="BarbButton" type="Node2D" parent="." unique_id=1087390715]
+position = Vector2(-9.1552734e-05, 0)
+
+[node name="BarbButton" type="TextureButton" parent="BarbButton" unique_id=1459977272]
+offset_left = 316.00012
 offset_top = 185.00002
-offset_right = 1115.0
+offset_right = 1115.0001
 offset_bottom = 1977.0
 scale = Vector2(0.2079453, 0.2079453)
 texture_normal = ExtResource("5_c1afe")
@@ -105,18 +109,41 @@ texture_hover = ExtResource("7_5tr82")
 texture_click_mask = ExtResource("9_hae4b")
 script = ExtResource("6_5tr82")
 
-[node name="JuniperButton" type="TextureButton" parent="." unique_id=445886226]
-offset_left = 193.0
-offset_top = 180.0
-offset_right = 863.0
-offset_bottom = 2002.0
+[node name="Blinking" type="AnimatedSprite2D" parent="BarbButton" unique_id=556221179]
+position = Vector2(398.00003, 333)
+scale = Vector2(0.21943472, 0.2151177)
+sprite_frames = ExtResource("21_67631")
+animation = &"Barb"
+autoplay = "Barb"
+frame = 1
+frame_progress = 0.3938357
+
+[node name="JuniperButton" type="Node2D" parent="." unique_id=1934481343]
+position = Vector2(193, 180)
 scale = Vector2(0.2288405, 0.2288405)
+
+[node name="JuniperButton" type="TextureButton" parent="JuniperButton" unique_id=445886226]
+offset_left = 8.739712
+offset_top = -34.958847
+offset_right = 678.7397
+offset_bottom = 1787.0411
+scale = Vector2(1.0264654, 1.0264654)
 texture_normal = ExtResource("3_as5ck")
 texture_hover = ExtResource("4_c1afe")
 texture_click_mask = ExtResource("5_0f3vm")
 script = ExtResource("4_84xge")
 
-[node name="NoahButton" type="TextureButton" parent="." unique_id=960815392]
+[node name="Blinking" type="AnimatedSprite2D" parent="JuniperButton" unique_id=269005037]
+position = Vector2(371.4377, 751.61523)
+scale = Vector2(1.0434124, 1.0582646)
+sprite_frames = ExtResource("21_67631")
+animation = &"Juniper"
+autoplay = "Juniper"
+frame_progress = 0.07347813
+
+[node name="NoahButton" type="Node2D" parent="." unique_id=652157444]
+
+[node name="NoahButton" type="TextureButton" parent="NoahButton" unique_id=960815392]
 offset_left = 684.0
 offset_top = 197.99998
 offset_right = 1340.0
@@ -127,6 +154,15 @@ texture_hover = ExtResource("12_0f3vm")
 texture_click_mask = ExtResource("13_rtv73")
 flip_h = true
 script = ExtResource("8_dfkrl")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="NoahButton" unique_id=72797607]
+position = Vector2(760, 358.00003)
+scale = Vector2(0.2219962, 0.21245344)
+sprite_frames = ExtResource("21_67631")
+animation = &"Noah"
+autoplay = "Noah"
+frame_progress = 0.55649805
+flip_h = true
 
 [node name="AcceptanceLetter" type="TextureButton" parent="." unique_id=1338115080]
 offset_left = 221.0
@@ -153,7 +189,7 @@ parameters/looping = true
 [connection signal="pressed" from="Basement" to="." method="_on_basement_pressed"]
 [connection signal="pressed" from="Lizzy\'s Locker" to="." method="_on_lizzys_locker_pressed"]
 [connection signal="pressed" from="Corkboard" to="Corkboard" method="_on_pressed"]
-[connection signal="pressed" from="BarbButton" to="BarbButton" method="_on_pressed"]
-[connection signal="pressed" from="JuniperButton" to="JuniperButton" method="_on_pressed"]
-[connection signal="pressed" from="NoahButton" to="NoahButton" method="_on_pressed"]
+[connection signal="pressed" from="BarbButton/BarbButton" to="BarbButton/BarbButton" method="_on_pressed"]
+[connection signal="pressed" from="JuniperButton/JuniperButton" to="JuniperButton/JuniperButton" method="_on_pressed"]
+[connection signal="pressed" from="NoahButton/NoahButton" to="NoahButton/NoahButton" method="_on_pressed"]
 [connection signal="pressed" from="AcceptanceLetter" to="AcceptanceLetter" method="_on_pressed"]

@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://1dvwwj7m35x3" path="res://assets/People/Noah_1_Hover.png" id="6_hcmt4"]
 [ext_resource type="Texture2D" uid="uid://0j3uh7oghnxd" path="res://assets/conquestion.png" id="7_h1738"]
 [ext_resource type="Script" uid="uid://cimtny27ajyeh" path="res://Scenes/Basement/noah_basement.gd" id="7_wrcba"]
+[ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="12_eq1tr"]
 [ext_resource type="Texture2D" uid="uid://c2rb6s0ou623s" path="res://assets/Locations/Hover Doors/basement boiler exit closed.png" id="12_i28sg"]
 [ext_resource type="Texture2D" uid="uid://d33yrgjlrxj20" path="res://assets/Locations/Hover Doors/basement boiler exit.png" id="13_eq1tr"]
 
@@ -71,15 +72,25 @@ offset_bottom = 2134.0
 scale = Vector2(0.24000059, 0.24000059)
 texture_normal = ExtResource("4_4jypg")
 
-[node name="NoahButton" type="TextureButton" parent="." unique_id=2031358436]
-offset_left = 302.0
-offset_top = 211.0
-offset_right = 958.0001
-offset_bottom = 1966.0
+[node name="NoahButton" type="Node2D" parent="." unique_id=1262890126]
+position = Vector2(302, 211)
+scale = Vector2(0.98104095, 0.98104095)
+
+[node name="NoahButton" type="TextureButton" parent="NoahButton" unique_id=2031358436]
+offset_right = 656.0001
+offset_bottom = 1755.0
 scale = Vector2(0.22519131, 0.22519131)
 texture_normal = ExtResource("5_8et35")
 texture_hover = ExtResource("6_hcmt4")
 script = ExtResource("7_wrcba")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="NoahButton" unique_id=895557999]
+position = Vector2(68.2948, 157.99545)
+scale = Vector2(0.22943673, 0.20686668)
+sprite_frames = ExtResource("12_eq1tr")
+animation = &"Noah"
+autoplay = "Noah"
+frame_progress = 0.15345006
 
 [node name="hallway" type="TextureButton" parent="." unique_id=816185265]
 offset_left = 1033.0
@@ -92,5 +103,5 @@ texture_normal = ExtResource("12_i28sg")
 texture_hover = ExtResource("13_eq1tr")
 
 [connection signal="pressed" from="NoahDestroyedContraption/noah outline" to="." method="_on_noah_outline_pressed"]
-[connection signal="pressed" from="NoahButton" to="NoahButton" method="_on_pressed"]
+[connection signal="pressed" from="NoahButton/NoahButton" to="NoahButton/NoahButton" method="_on_pressed"]
 [connection signal="pressed" from="hallway" to="." method="_on_hallway_pressed"]

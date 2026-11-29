@@ -1,6 +1,6 @@
 [background arg="#000000ff" fade="0.0"]
 [background arg="res://Temp Assets/school dance 1.png" fade="1.0" wait="true"]
-join Barb right [mirrored="true"]
+join Barb right [mirrored="true" extra_data="hide ArmR, show Grad, hide Face, hide ArmL, hide Legs, hide Body, hide Hair, show Eyes,Side"]
 Barb: Sigh.
 join Lizzy center [mirrored="true" extra_data="show Eyes/Side"]
 Lizzy: why aren't you with your date, hot dave?

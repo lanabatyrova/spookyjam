@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://brlg0gwlgxqgf"]
 
-[ext_resource type="Texture2D" uid="uid://7bmoypxseod7" path="res://assets/Vermilion_Map_V2.png" id="1_to72p"]
+[ext_resource type="Texture2D" uid="uid://rh0eyiu0vskb" path="res://assets/Vermilion_Map_V3.png" id="1_mwk7m"]
 [ext_resource type="Script" uid="uid://b5s5x88ss2bh4" path="res://Scenes/Map/library_button.gd" id="2_2brea"]
 [ext_resource type="Texture2D" uid="uid://d36d2j21t1fut" path="res://assets/Map Overlays V2/Library_Button_Hover1.png" id="2_dqgt3"]
 [ext_resource type="BitMap" uid="uid://bcv57fkgv1rv8" path="res://assets/Map Overlays V2/Library_Button_Hoverbitmap.png" id="3_dqgt3"]
@@ -20,7 +20,9 @@
 [ext_resource type="Texture2D" uid="uid://cphvx2f1vpf8e" path="res://assets/Map Overlays V2/Cemetary_Button1.png" id="12_dqgt3"]
 [ext_resource type="Texture2D" uid="uid://d35lwoxoapf0p" path="res://assets/Map Overlays V2/Cemetary_Button_Hover1.png" id="13_36xy7"]
 [ext_resource type="BitMap" uid="uid://cp0v1ien0gnn" path="res://assets/Map Overlays V2/Cemetary_Buttonbitmap.png" id="14_dqgt3"]
-[ext_resource type="Texture2D" uid="uid://bn0w2757a8o06" path="res://assets/Map Overlays V2/Diner_Button_Hover1.png" id="16_36xy7"]
+[ext_resource type="Texture2D" uid="uid://bg6jhar4llmfb" path="res://assets/Map Overlays V2/Diner_1.png" id="15_to72p"]
+[ext_resource type="Texture2D" uid="uid://dc4h7wtxgy7i7" path="res://assets/Map Overlays V2/Diner_Hover (2).png" id="16_to72p"]
+[ext_resource type="BitMap" uid="uid://c0c5kxt400lx1" path="res://assets/Map Overlays V2/Diner_1 - Copy.png" id="17_to72p"]
 [ext_resource type="Texture2D" uid="uid://bdubxvricwlel" path="res://assets/Map Overlays/Tomb_Button.png" id="19_36xy7"]
 [ext_resource type="Texture2D" uid="uid://bs75p6u14ijos" path="res://assets/Map Overlays/Creepy_Basement.png" id="20_3toky"]
 [ext_resource type="Texture2D" uid="uid://dv26sp45ycu3l" path="res://assets/Map Overlays/Tomb_Button_Hover.png" id="20_wc7dp"]
@@ -51,7 +53,7 @@ metadata/_edit_use_anchors_ = true
 [node name="Image" type="Sprite2D" parent="CanvasLayer" unique_id=1267663327]
 position = Vector2(576.2222, 324)
 scale = Vector2(0.59999996, 0.59999996)
-texture = ExtResource("1_to72p")
+texture = ExtResource("1_mwk7m")
 
 [node name="LibraryButton" type="TextureButton" parent="CanvasLayer" unique_id=1141175549]
 offset_left = 642.0
@@ -96,13 +98,15 @@ texture_click_mask = ExtResource("14_dqgt3")
 script = ExtResource("5_alfaa")
 
 [node name="DinerButton" type="TextureButton" parent="CanvasLayer" unique_id=1365399994]
-offset_left = 766.0
-offset_top = 229.00002
-offset_right = 974.0
-offset_bottom = 451.0
+offset_left = 708.99994
+offset_top = 228.00002
+offset_right = 2709.0
+offset_bottom = 2228.0
 rotation = -0.019324172
-scale = Vector2(0.14026897, 0.14026897)
-texture_hover = ExtResource("16_36xy7")
+scale = Vector2(0.028762495, 0.028762495)
+texture_normal = ExtResource("15_to72p")
+texture_hover = ExtResource("16_to72p")
+texture_click_mask = ExtResource("17_to72p")
 script = ExtResource("6_mxgwm")
 
 [node name="TombButton" type="TextureButton" parent="CanvasLayer" unique_id=392880534]
@@ -131,10 +135,10 @@ texture_click_mask = ExtResource("22_eembv")
 script = ExtResource("8_bjb2o")
 
 [node name="RoomButton" type="TextureButton" parent="CanvasLayer" unique_id=1198260930]
-offset_left = 628.0
-offset_top = 220.99998
-offset_right = 2049.0
-offset_bottom = 2037.0
+offset_left = 612.00006
+offset_top = 221.99998
+offset_right = 2033.0
+offset_bottom = 2038.0
 rotation = -0.12065226
 scale = Vector2(0.065548845, 0.065548845)
 texture_normal = ExtResource("24_to72p")

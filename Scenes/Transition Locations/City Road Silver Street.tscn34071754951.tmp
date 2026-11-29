@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://c06iw70rts2f"]
+
+[ext_resource type="Texture2D" uid="uid://x41kg7vxbk3s" path="res://assets/Locations/Hover Doors/City Road and Silver Street.png" id="1_6j7xj"]
+[ext_resource type="Script" uid="uid://drf3eck5no57j" path="res://Scenes/Transition Locations/city_road_silver_street.gd" id="1_tx2yn"]
+[ext_resource type="Texture2D" uid="uid://cyd60qc1ygu07" path="res://assets/Locations/Hover Doors/City Road Silver Street.png" id="2_6j7xj"]
+[ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="3_e6q3d"]
+[ext_resource type="Texture2D" uid="uid://2x63vul124dm" path="res://assets/Locations/Hover Doors/Arrow 2.png" id="5_ua2xp"]
+[ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="6_7ukym"]
+[ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="7_js40b"]
+[ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="8_6e1q0"]
+[ext_resource type="Texture2D" uid="uid://d4djxhc461vt4" path="res://assets/effects/rain_4.png" id="9_llqsg"]
+[ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="10_h14ko"]
+[ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="11_m12vb"]
+[ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="12_14fwl"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yr0sp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_7ukym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_js40b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6e1q0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_llqsg")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_10u6f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_h14ko")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_m12vb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_14fwl")
+}],
+"loop": 1,
+"name": &"drops",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_7ukym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_js40b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6e1q0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_llqsg")
+}],
+"loop": 1,
+"name": &"rain",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=916674035]
+script = ExtResource("1_tx2yn")
+
+[node name="CityRoadAndSilverStreet" type="Sprite2D" parent="." unique_id=1048215151]
+position = Vector2(564.1111, 324.49997)
+scale = Vector2(0.64351845, 0.6435185)
+texture = ExtResource("1_6j7xj")
+
+[node name="CityRoadSilverStreet" type="Sprite2D" parent="." unique_id=476812357]
+position = Vector2(790, 279)
+scale = Vector2(0.24793044, 0.2479305)
+texture = ExtResource("2_6j7xj")
+
+[node name="To Silver Street" type="TextureButton" parent="." unique_id=1590121758]
+offset_top = 541.99994
+offset_right = 2000.0
+offset_bottom = 1113.0
+scale = Vector2(0.5806793, 0.19192985)
+texture_hover = ExtResource("3_e6q3d")
+
+[node name="To City Road" type="TextureButton" parent="." unique_id=1682824253]
+offset_left = 384.99997
+offset_top = 268.0
+offset_right = 2385.0
+offset_bottom = 1822.0
+rotation = 2.9598138
+scale = Vector2(0.17050736, -0.064691015)
+texture_hover = ExtResource("5_ua2xp")
+
+[node name="Epilogue" type="Node2D" parent="." unique_id=1571015257]
+
+[node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=1370485450]
+position = Vector2(581, 305)
+scale = Vector2(0.42018038, 0.42018038)
+sprite_frames = SubResource("SpriteFrames_yr0sp")
+autoplay = "default"
+
+[node name="Drops" type="AnimatedSprite2D" parent="Epilogue" unique_id=1742033354]
+position = Vector2(470.99994, 456.00003)
+rotation = 0.108816445
+scale = Vector2(0.42763638, 0.29128125)
+sprite_frames = SubResource("SpriteFrames_10u6f")
+animation = &"drops"
+autoplay = "drops"
+
+[connection signal="pressed" from="To Silver Street" to="." method="_on_to_silver_street_pressed"]
+[connection signal="pressed" from="To City Road" to="." method="_on_to_city_road_pressed"]

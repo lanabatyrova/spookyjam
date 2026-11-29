@@ -20,6 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="18_adkjp"]
 [ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="19_55p7w"]
 [ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="20_ejrmb"]
+[ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="21_42mga"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_sxnpn"]
 animations = [{
@@ -103,16 +104,6 @@ position = Vector2(576.5, 325.00003)
 scale = Vector2(0.6015625, 0.6018519)
 texture = ExtResource("3_fc70l")
 
-[node name="DaggerButton" type="TextureButton" parent="." unique_id=528494076]
-offset_left = 738.00006
-offset_top = 139.0
-offset_right = 1649.0
-offset_bottom = 1842.0
-scale = Vector2(0.2835533, 0.2835533)
-texture_normal = ExtResource("6_jrpsr")
-texture_hover = ExtResource("7_t8j5j")
-script = ExtResource("3_cpdem")
-
 [node name="PocketShakespeare" type="TextureButton" parent="." unique_id=1951281941]
 offset_left = 257.0
 offset_top = 404.0
@@ -147,7 +138,27 @@ sprite_frames = SubResource("SpriteFrames_uneld")
 animation = &"drops"
 autoplay = "drops"
 
-[connection signal="pressed" from="DaggerButton" to="." method="_on_dagger_button_pressed"]
-[connection signal="pressed" from="DaggerButton" to="DaggerButton" method="_on_pressed"]
+[node name="DaggerButton" type="Node2D" parent="." unique_id=284251686]
+
+[node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=528494076]
+offset_left = 738.00006
+offset_top = 139.0
+offset_right = 1793.0
+offset_bottom = 2173.0
+scale = Vector2(0.2835533, 0.2835533)
+texture_normal = ExtResource("6_jrpsr")
+texture_hover = ExtResource("7_t8j5j")
+script = ExtResource("3_cpdem")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="DaggerButton" unique_id=1488211688]
+position = Vector2(889.00006, 458.99994)
+scale = Vector2(0.2947133, 0.32357624)
+sprite_frames = ExtResource("21_42mga")
+animation = &"Dagger"
+autoplay = "Dagger"
+frame_progress = 0.33197713
+
 [connection signal="pressed" from="PocketShakespeare" to="PocketShakespeare" method="_on_pressed"]
 [connection signal="pressed" from="To Graveyard Way" to="." method="_on_to_graveyard_way_pressed"]
+[connection signal="pressed" from="DaggerButton/DaggerButton" to="." method="_on_dagger_button_pressed"]
+[connection signal="pressed" from="DaggerButton/DaggerButton" to="DaggerButton/DaggerButton" method="_on_pressed"]
