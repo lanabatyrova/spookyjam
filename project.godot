@@ -60,7 +60,6 @@ directories/dch_directory={
 directories/dtl_directory={
 "Credits": "res://Timelines/Loop Epilogue/Credits.dtl",
 "Grad Poster": "res://Scenes/Transition Locations/Grad Poster.dtl",
-"Noah_Ad": "res://Scenes/Hallway/Corkboard/Noah_Ad.dtl",
 "Noah_Basement": "res://Scenes/Basement/Noah_Basement.dtl",
 "Opening": "res://Scenes/Previously On/Opening.dtl",
 "Parent's Room": "res://Scenes/Transition Locations/Parent's Room.dtl",
@@ -70,6 +69,7 @@ directories/dtl_directory={
 "Testing Timeline": "res://Timelines/Testing Timeline.dtl",
 "Theme Song": "res://Scenes/Previously On/Theme Song.dtl",
 "basement_n_4": "res://Timelines/Loop 4/basement_n_4.dtl",
+"corkboard": "res://Scenes/Hallway/Corkboard/corkboard.dtl",
 "diner_j_4": "res://Timelines/Loop 4/diner_j_4.dtl",
 "diner_jb_1": "res://Timelines/Loop 1/diner_jb_1.dtl",
 "diner_jb_2": "res://Timelines/Loop 2/diner_jb_2.dtl",

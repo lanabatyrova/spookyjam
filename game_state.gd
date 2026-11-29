@@ -87,7 +87,8 @@ var spoken_today = {
 }
 
 # Called when the node enters the scene tree for the first time.
-func _ready() -> void:
+func _ready() -> void:	
+	Dialogic.VAR.set_variable("cur_day", current_day)
 	set_dialogic_layer()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

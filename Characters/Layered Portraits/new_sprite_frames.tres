@@ -22,7 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://ge6yovhq55b2" path="res://sprites/Lizzy/Face/Lizzy Talking V3.png" id="14_y6b68"]
 [ext_resource type="Texture2D" uid="uid://vlos4bdbluux" path="res://sprites/Noah/Body/noah base.png" id="17_uds0a"]
 [ext_resource type="Texture2D" uid="uid://c4kkd2rgu7bw5" path="res://sprites/Noah/Face/noah mouth talking.png" id="18_y6b68"]
-[ext_resource type="Texture2D" uid="uid://dsb3knauv1ciy" path="res://sprites/Extras/Mom/mom_base.png" id="19_2boas"]
+[ext_resource type="Texture2D" uid="uid://dsb3knauv1ciy" path="res://sprites/Extras/Mom/Mom_Base.png" id="19_2boas"]
 [ext_resource type="Texture2D" uid="uid://dqnjdgd2ktpo3" path="res://sprites/Val/Body/val base.png" id="19_uds0a"]
 [ext_resource type="Texture2D" uid="uid://bulondhmfac65" path="res://sprites/Extras/Mom/Mom_Eyes_Closed.png" id="20_dsyy7"]
 [ext_resource type="Texture2D" uid="uid://qp03nneurxjx" path="res://sprites/Val/Face/val mouth talking.png" id="20_y6b68"]
