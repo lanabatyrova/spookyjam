@@ -21,7 +21,7 @@ func _on_pressed() -> void:
 				if ProgressionTracker.is_requirement_met("1A"):
 					Dialogic.start("res://Timelines/Loop 1/midpoint_1.dtl")
 					await Dialogic.timeline_ended
-					get_parent().update_day(GameState.current_day)
+					get_parent().get_parent().update_day(GameState.current_day)
 		2:
 			if !GameState.spoken_today["barb"]:
 				Dialogic.start("res://Timelines/Loop 2/hallway_jbn_2.dtl")
@@ -33,7 +33,7 @@ func _on_pressed() -> void:
 					if ProgressionTracker.is_requirement_met("3A"):
 						Dialogic.start("res://Timelines/Loop 3/midpoint_3.dtl")
 						await Dialogic.timeline_ended
-						get_parent().update_day(GameState.current_day)
+						get_parent().get_parent().update_day(GameState.current_day)
 			elif is_convinceable():
 				Dialogic.start("res://Timelines/Loop 3/minigame_b_3.dtl")
 			else:

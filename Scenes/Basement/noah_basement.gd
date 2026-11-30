@@ -18,6 +18,6 @@ func _on_pressed() -> void:
 		var emitted_signal
 		while (emitted_signal != "midpoint_updated"):
 			emitted_signal = await Dialogic.signal_event
-		get_parent().update_day(GameState.current_day)
+		get_parent().get_parent().update_day(GameState.current_day)
 	else:
 		Dialogic.start("res://Scenes/Basement/Noah_Basement.dtl")

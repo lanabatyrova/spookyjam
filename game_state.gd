@@ -1,7 +1,7 @@
 extends Node
 
-var current_day: int = 2
-var midpoint_reached = true
+var current_day: int = 0
+var midpoint_reached = false
 var is_minigame = false
 
 # Whether or not you've picked up the item. Displayed in inventory if true.
@@ -11,7 +11,7 @@ var inventory = {
 	"allergy_meds": false,
 	"pocket_shakespeare": false,
 	"silver_nugget": true,
-	"pocket_watch": true,
+	"pocket_watch": false,
 	"acceptance_letter": false
 }
 
@@ -30,11 +30,11 @@ var item_collectible = {
 # and bff photo) to more easily keep track of them. Could be used
 # both for journal display and mini game button appearances?
 var facts = {
-	"v_case_study": true,
-	"v_future_worries": true,
+	"v_case_study": false,
+	"v_future_worries": false,
 	"b_camp_story": false,
 	"b_clown_school": true,
-	"n_detention": false,
+	"n_detention": true,
 	"d_brother_death": false,
 	"d_zombie_plan": false,
 	"m_suspition": false, # lmd is causing the loop?

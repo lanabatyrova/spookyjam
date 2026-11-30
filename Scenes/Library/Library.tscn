@@ -112,7 +112,7 @@ script = ExtResource("10_bybqk")
 position = Vector2(784, 413.00003)
 scale = Vector2(0.24750176, 0.27174103)
 sprite_frames = ExtResource("18_uc0od")
-animation = &"Dad"
+animation = &"Dagger"
 autoplay = "Dagger"
 
 [node name="Knightmare" type="Node2D" parent="." unique_id=1354160869]

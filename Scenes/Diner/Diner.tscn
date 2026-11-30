@@ -90,7 +90,7 @@ position = Vector2(456.99997, 404.99997)
 scale = Vector2(0.21993922, 0.24352174)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Barb"
-autoplay = "Val"
+autoplay = "Barb"
 flip_h = true
 
 [node name="NoahButton" type="Node2D" parent="." unique_id=1008414546]
@@ -131,7 +131,7 @@ position = Vector2(270, 413)
 scale = Vector2(0.23280297, 0.24372162)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Juniper"
-autoplay = "Val"
+autoplay = "Juniper"
 
 [node name="Door" type="TextureButton" parent="." unique_id=974856693]
 offset_left = 978.00006
