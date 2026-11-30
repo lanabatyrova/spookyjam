@@ -216,6 +216,7 @@ texture = ExtResource("10_6cbmr")
 texture = ExtResource("8_4bbvm")
 
 [node name="Grad" type="Node2D" parent="." unique_id=10715375]
+visible = false
 
 [node name="Arm2" type="Sprite2D" parent="Grad" unique_id=945651896]
 texture = ExtResource("11_i6l37")
