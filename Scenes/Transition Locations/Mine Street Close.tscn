@@ -19,7 +19,7 @@ offset_right = 2520.0
 offset_bottom = 1886.0
 rotation = -3.1748729
 scale = Vector2(0.10772783, 0.049346276)
-texture_normal = ExtResource("3_4nmx1")
+texture_hover = ExtResource("3_4nmx1")
 
 [node name="To City Road" type="TextureButton" parent="." unique_id=215697858]
 offset_left = -20.0
@@ -27,7 +27,7 @@ offset_top = 512.0
 offset_right = 1980.0
 offset_bottom = 1083.0
 scale = Vector2(0.6000001, 0.23999995)
-texture_normal = ExtResource("3_4nmx1")
+texture_hover = ExtResource("3_4nmx1")
 
 [connection signal="pressed" from="To Mine Street Far" to="." method="_on_to_mine_street_far_pressed"]
 [connection signal="pressed" from="To City Road" to="." method="_on_to_city_road_pressed"]
