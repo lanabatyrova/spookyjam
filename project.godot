@@ -18,12 +18,12 @@ config/icon="res://icon.svg"
 [autoload]
 
 Dialogic="*uid://ds2q0uclmolvu"
-SaveManager="*uid://crspx2qectvvj"
 GameState="*uid://dqe0igdcv3mes"
-ProgressionTracker="*uid://3a2w24rr6hsm"
-SettingsManager="*uid://bfrxa1gs4jl1h"
 UiOverlay="*uid://dr3bbkdfb4dxf"
 MenuManager="*uid://bf6js6fstys8g"
+ProgressionTracker="*uid://3a2w24rr6hsm"
+SaveManager="*uid://crspx2qectvvj"
+SettingsManager="*uid://bfrxa1gs4jl1h"
 GameManager="*uid://bimn2wgj74wlm"
 MinigameManager="*uid://dye3d7c6locdx"
 

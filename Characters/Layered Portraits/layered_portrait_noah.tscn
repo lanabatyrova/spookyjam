@@ -8,9 +8,12 @@
 [ext_resource type="Texture2D" uid="uid://bsut0grow71rx" path="res://sprites/Noah/Face/noah eyes closed.png" id="5_bxq6k"]
 [ext_resource type="Texture2D" uid="uid://dga7h0ptwulkx" path="res://sprites/Noah/Noah_Legs.png" id="5_uqf8y"]
 [ext_resource type="Texture2D" uid="uid://dm6uslprqyy2g" path="res://sprites/Noah/Noah_Body.png" id="7_7bee1"]
+[ext_resource type="Texture2D" uid="uid://djx05q8chjaqd" path="res://sprites/Noah/Grad/Noah_Grad_Arm1.png" id="7_ku8dx"]
 [ext_resource type="Texture2D" uid="uid://dr466xwoqdo7p" path="res://sprites/Noah/Arms/noah arm right 1.png" id="7_xlmjx"]
+[ext_resource type="Texture2D" uid="uid://cexgymy8eu81n" path="res://sprites/Noah/Grad/Noah_Grad_Body.png" id="8_1m6rw"]
 [ext_resource type="Texture2D" uid="uid://cs7p5byvc5mp6" path="res://sprites/Noah/Arms/noah arm right 2.png" id="8_48ae4"]
 [ext_resource type="Texture2D" uid="uid://nlsbaykij1al" path="res://sprites/Noah/Face/noah face.png" id="8_e15cw"]
+[ext_resource type="Texture2D" uid="uid://b0n3epi60ljdu" path="res://sprites/Noah/Grad/Noah_Grad_Arm2.png" id="9_4hom0"]
 [ext_resource type="Texture2D" uid="uid://r560bpl0x1o4" path="res://sprites/Noah/Face/noah brows down.png" id="9_uouu6"]
 [ext_resource type="Texture2D" uid="uid://dg41minh3baxf" path="res://sprites/Noah/Face/noah mouth default.png" id="10_qslj2"]
 [ext_resource type="Texture2D" uid="uid://bgkvssrtqkt4s" path="res://sprites/Noah/Face/noah eyes default.png" id="11_7835p"]
@@ -117,6 +120,18 @@ texture = ExtResource("5_uqf8y")
 
 [node name="Body" type="Sprite2D" parent="Body" unique_id=1387611087]
 texture = ExtResource("7_7bee1")
+
+[node name="Grad" type="Node2D" parent="." unique_id=1238044529]
+visible = false
+
+[node name="Arm1" type="Sprite2D" parent="Grad" unique_id=397741864]
+texture = ExtResource("7_ku8dx")
+
+[node name="Body" type="Sprite2D" parent="Grad" unique_id=1757021127]
+texture = ExtResource("8_1m6rw")
+
+[node name="Arm2" type="Sprite2D" parent="Grad" unique_id=2031310432]
+texture = ExtResource("9_4hom0")
 
 [node name="Face" type="Node2D" parent="." unique_id=1705242164]
 

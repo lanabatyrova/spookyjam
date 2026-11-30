@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://ciani2dk3g0ir" path="res://sprites/Dagger/Body/dagger trenchcoat behind.png" id="5_qcktt"]
 [ext_resource type="Texture2D" uid="uid://dqn6wfhell5dc" path="res://sprites/Dagger/Dagger_Legs.png" id="6_qcktt"]
 [ext_resource type="Texture2D" uid="uid://dbnk86djy04uo" path="res://sprites/Dagger/Face/dagger head.png" id="7_02kx4"]
-[ext_resource type="Texture2D" uid="uid://c4tiompcahkmp" path="res://sprites/Dagger/Dagger_Torso.png" id="8_02kx4"]
+[ext_resource type="Texture2D" uid="uid://cu46640okmuhi" path="res://sprites/Dagger/Body/dagger body.png" id="7_p6gha"]
 [ext_resource type="Texture2D" uid="uid://d1bw436ld6qpl" path="res://sprites/Dagger/Face/dagger eyes default.png" id="8_p6gha"]
 [ext_resource type="Texture2D" uid="uid://crnxd7ck7msbm" path="res://sprites/Dagger/Face/dagger eyes side.png" id="9_yct3w"]
 [ext_resource type="Texture2D" uid="uid://dh02qixxsiyv3" path="res://sprites/Dagger/Face/dagger eyes wide.png" id="10_m27dl"]
@@ -29,6 +29,9 @@
 [ext_resource type="Texture2D" uid="uid://cochuaks2sn4l" path="res://sprites/Dagger/Arms/dagger arm R 1.png" id="26_10sf3"]
 [ext_resource type="Texture2D" uid="uid://cjexqg62vegnq" path="res://sprites/Dagger/Arms/dagger arm r 2.png" id="27_3xu05"]
 [ext_resource type="Texture2D" uid="uid://62fpfvlo0y1" path="res://sprites/Dagger/Arms/dagger arm R 3.png" id="28_b6xcg"]
+[ext_resource type="Texture2D" uid="uid://bd7aapisuv1ss" path="res://sprites/Dagger/Grad/Dagger_Grad_Arm2.png" id="30_02kx4"]
+[ext_resource type="Texture2D" uid="uid://sjfr3iowvwql" path="res://sprites/Dagger/Grad/Dagger_Grad_Body.png" id="31_p6gha"]
+[ext_resource type="Texture2D" uid="uid://fsl74dnnum42" path="res://sprites/Dagger/Grad/Dagger_Grad_Arm1.png" id="32_yct3w"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -102,7 +105,19 @@ texture = ExtResource("5_qcktt")
 texture = ExtResource("6_qcktt")
 
 [node name="Body2" type="Sprite2D" parent="Body" unique_id=677474712]
-texture = ExtResource("8_02kx4")
+texture = ExtResource("7_p6gha")
+
+[node name="Grad" type="Node2D" parent="." unique_id=729751208]
+visible = false
+
+[node name="Arm2" type="Sprite2D" parent="Grad" unique_id=1313378778]
+texture = ExtResource("30_02kx4")
+
+[node name="Body" type="Sprite2D" parent="Grad" unique_id=758497187]
+texture = ExtResource("31_p6gha")
+
+[node name="Arm1" type="Sprite2D" parent="Grad" unique_id=142293881]
+texture = ExtResource("32_yct3w")
 
 [node name="Face" type="Node2D" parent="." unique_id=70478306]
 
