@@ -14,14 +14,51 @@
 [ext_resource type="Texture2D" uid="uid://cmgot68b02vgm" path="res://sprites/Barb/Face/barb closed eyes.png" id="4_qwbwn"]
 [ext_resource type="Texture2D" uid="uid://xi010mjm72gk" path="res://sprites/Barb/Face/barb face.png" id="5_xiwrn"]
 [ext_resource type="Texture2D" uid="uid://bcbg2axyc25rv" path="res://sprites/Barb/Barb Sitting.png" id="9_ugbqm"]
+[ext_resource type="Texture2D" uid="uid://bokep533rktta" path="res://sprites/Barb/Face/Barb_Face_Blush25.png" id="10_agfrc"]
 [ext_resource type="Texture2D" uid="uid://bpec4murdyakl" path="res://sprites/Barb/Face/barb eyebrows dafault.png" id="10_st725"]
+[ext_resource type="Texture2D" uid="uid://kvfb56qwmcvi" path="res://sprites/Barb/Face/Barb_Face_Blush50.png" id="11_1m8o1"]
+[ext_resource type="Texture2D" uid="uid://3b877m8es12t" path="res://sprites/Barb/Face/Barb_Face_Blush100.png" id="12_f4akt"]
 [ext_resource type="Texture2D" uid="uid://y37hq7vkadv" path="res://sprites/Barb/Face/barb side eye.png" id="12_g58g8"]
+[ext_resource type="Texture2D" uid="uid://cd8lbhytqyrkt" path="res://sprites/Barb/Grad/Barb_Grad_Scarf.png" id="13_4r2xf"]
 [ext_resource type="Texture2D" uid="uid://c7wr8wijlm0h4" path="res://sprites/Barb/Face/barb scared eyes.png" id="13_st725"]
 [ext_resource type="Texture2D" uid="uid://dlsbq8qyukhxt" path="res://sprites/Barb/Face/barb eyebrows.png" id="14_3dbpc"]
+[ext_resource type="Texture2D" uid="uid://b6i8sxj0l75d2" path="res://sprites/Barb/Grad/Barb_Grad_Arm2.png" id="14_bm8g0"]
+[ext_resource type="Texture2D" uid="uid://clpfbahi4v05d" path="res://sprites/Barb/Grad/Barb_Grad_Face.png" id="15_bqxga"]
+[ext_resource type="Texture2D" uid="uid://15butlafhcsf" path="res://sprites/Barb/Grad/Barb_Grad_Face_Blush1.png" id="16_6ppq1"]
 [ext_resource type="Texture2D" uid="uid://cwtihlnhwyvxl" path="res://sprites/Barb/Face/barb smile.png" id="16_7egwi"]
 [ext_resource type="Texture2D" uid="uid://b44js3jro0r4s" path="res://sprites/Barb/Face/barb mouth.png" id="17_g58g8"]
 [ext_resource type="Texture2D" uid="uid://b5yikxulpylru" path="res://sprites/Barb/Arms/barb arm 1_R.png" id="17_ugbqm"]
+[ext_resource type="Texture2D" uid="uid://b0pohcpax50ck" path="res://sprites/Barb/Grad/Barb_Grad_Face_Blush2.png" id="17_ut8pk"]
 [ext_resource type="Texture2D" uid="uid://b74j2absffbk6" path="res://sprites/Barb/Arms/Barb arm 2_R.png" id="18_agfrc"]
+[ext_resource type="Texture2D" uid="uid://b8o65t4mymgrf" path="res://sprites/Barb/Grad/Barb_Grad_Face_Blush3.png" id="18_sbva4"]
+[ext_resource type="Texture2D" uid="uid://cw1jehnxieyne" path="res://sprites/Barb/Grad/Barb_Grad_body.png" id="19_bh50r"]
+[ext_resource type="Texture2D" uid="uid://dfwqrbppmj5t3" path="res://sprites/Barb/Face/eyeroll1.png" id="19_lldg6"]
+[ext_resource type="Texture2D" uid="uid://d0tlu645axg1a" path="res://sprites/Barb/Face/eyeroll2.png" id="20_3hri5"]
+[ext_resource type="Texture2D" uid="uid://j5uh7fweponq" path="res://sprites/Barb/Grad/Barb_Grad_Shoes.png" id="20_6weh8"]
+[ext_resource type="Texture2D" uid="uid://3uay18auxgb0" path="res://sprites/Barb/Face/eyeroll3.png" id="21_75g30"]
+[ext_resource type="Texture2D" uid="uid://mk74mratcy0x" path="res://sprites/Barb/Grad/Barb_Grad_Legs.png" id="21_c8wse"]
+[ext_resource type="Texture2D" uid="uid://d1x774ytfek0p" path="res://sprites/Barb/Grad/Barb_Grad_Arm1.png" id="22_mi4ng"]
+[ext_resource type="Texture2D" uid="uid://cm5kyhf8blx68" path="res://sprites/Barb/Face/Barb_Hair_Above.png" id="37_bm8g0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_lldg6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_3hri5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_75g30")
+}, {
+"duration": 9.0,
+"texture": ExtResource("12_g58g8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 9.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -103,8 +140,53 @@ texture = ExtResource("9_ugbqm")
 [node name="Face2" type="Sprite2D" parent="Face" unique_id=983463514]
 texture = ExtResource("5_xiwrn")
 
-[node name="Default Brows" type="Sprite2D" parent="Face" unique_id=723275023]
-texture = ExtResource("10_st725")
+[node name="Blush1" type="Sprite2D" parent="Face" unique_id=2123765865]
+visible = false
+texture = ExtResource("10_agfrc")
+
+[node name="Blush2" type="Sprite2D" parent="Face" unique_id=378681296]
+visible = false
+texture = ExtResource("11_1m8o1")
+
+[node name="Blush3" type="Sprite2D" parent="Face" unique_id=1049237401]
+visible = false
+texture = ExtResource("12_f4akt")
+
+[node name="Grad" type="Node2D" parent="." unique_id=1558368489]
+visible = false
+
+[node name="Scarfback" type="Sprite2D" parent="Grad" unique_id=1310169396]
+texture = ExtResource("13_4r2xf")
+
+[node name="Arm2" type="Sprite2D" parent="Grad" unique_id=1586749142]
+texture = ExtResource("14_bm8g0")
+
+[node name="Face" type="Sprite2D" parent="Grad" unique_id=1536315409]
+texture = ExtResource("15_bqxga")
+
+[node name="Blush1" type="Sprite2D" parent="Grad" unique_id=1279407750]
+visible = false
+texture = ExtResource("16_6ppq1")
+
+[node name="Blush2" type="Sprite2D" parent="Grad" unique_id=1397878509]
+visible = false
+texture = ExtResource("17_ut8pk")
+
+[node name="Blush3" type="Sprite2D" parent="Grad" unique_id=494480644]
+visible = false
+texture = ExtResource("18_sbva4")
+
+[node name="Body" type="Sprite2D" parent="Grad" unique_id=883004118]
+texture = ExtResource("19_bh50r")
+
+[node name="Feet" type="Sprite2D" parent="Grad" unique_id=994333973]
+texture = ExtResource("20_6weh8")
+
+[node name="Legs" type="Sprite2D" parent="Grad" unique_id=580192381]
+texture = ExtResource("21_c8wse")
+
+[node name="Arm1" type="Sprite2D" parent="Grad" unique_id=625931597]
+texture = ExtResource("22_mi4ng")
 
 [node name="Mouth" type="Node2D" parent="." unique_id=1715181314]
 
@@ -132,14 +214,23 @@ texture = ExtResource("12_g58g8")
 visible = false
 texture = ExtResource("13_st725")
 
+[node name="Roll" type="AnimatedSprite2D" parent="Eyes" unique_id=1470029080]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5xotu")
+autoplay = "default"
+frame_progress = 0.5028882
+
 [node name="Blinking" type="AnimatedSprite2D" parent="." unique_id=1057327873]
 sprite_frames = SubResource("SpriteFrames_vgl7g")
 animation = &"Barb blinking new"
 autoplay = "Barb blinking new"
 
-[node name="Eyebrows" type="Node2D" parent="." unique_id=1659777247]
+[node name="Brows" type="Node2D" parent="." unique_id=803673613]
 
-[node name="Up" type="Sprite2D" parent="Eyebrows" unique_id=1359798989]
+[node name="Default" type="Sprite2D" parent="Brows" unique_id=723275023]
+texture = ExtResource("10_st725")
+
+[node name="Up" type="Sprite2D" parent="Brows" unique_id=1359798989]
 visible = false
 texture = ExtResource("14_3dbpc")
 
@@ -150,13 +241,17 @@ visible = false
 sprite_frames = ExtResource("3_vma3l")
 animation = &"Barb Default"
 autoplay = "Barb Default"
-frame_progress = 0.74840313
+frame = 1
+frame_progress = 0.4454628
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/Talking" unique_id=538514955]
 libraries/ = SubResource("AnimationLibrary_w3dci")
 autoplay = &"Talking"
 
 [node name="Layer2" type="Sprite2D" parent="Animated" unique_id=568057571]
+
+[node name="Hair" type="Sprite2D" parent="." unique_id=1325946059]
+texture = ExtResource("37_bm8g0")
 
 [node name="ArmR" type="Node2D" parent="." unique_id=1268734012]
 

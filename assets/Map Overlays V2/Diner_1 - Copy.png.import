@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://c0c5kxt400lx1"
+path="res://.godot/imported/Diner_1 - Copy.png-1ac06706ae86e6950042d628ddbd254c.res"
+
+[deps]
+
+source_file="res://assets/Map Overlays V2/Diner_1 - Copy.png"
+dest_files=["res://.godot/imported/Diner_1 - Copy.png-1ac06706ae86e6950042d628ddbd254c.res"]
+
+[params]
+
+create_from=1
+threshold=0.5

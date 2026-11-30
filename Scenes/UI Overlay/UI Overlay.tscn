@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://uvsiq2g6n8ec" path="res://scripts/ui_panel.gd" id="2_0fm1h"]
 [ext_resource type="Texture2D" uid="uid://bosioptrmag7s" path="res://assets/UI/map_button.png" id="3_38bau"]
 [ext_resource type="Texture2D" uid="uid://bndx15eqhydeu" path="res://assets/UI/map_button_selected.png" id="3_ae22a"]
+[ext_resource type="BitMap" uid="uid://cwr30wjwymm05" path="res://assets/UI/map_button - Copy.png" id="4_703c3"]
 [ext_resource type="Script" uid="uid://dp3sp8o0gemp0" path="res://Scenes/UI Overlay/ui_map_button.gd" id="4_rregw"]
 [ext_resource type="Texture2D" uid="uid://cj0enhi7bbigo" path="res://assets/UI/phone_button.png" id="5_ae22a"]
 [ext_resource type="Script" uid="uid://djx3y7xhrknoy" path="res://Scenes/UI Overlay/ui_phone_button.gd" id="6_38bau"]
@@ -27,14 +28,15 @@ script = ExtResource("2_0fm1h")
 
 [node name="MapButton" type="TextureButton" parent="UI Panel" unique_id=609533822]
 layout_mode = 0
-offset_left = 27.0
-offset_top = 450.99997
-offset_right = 1054.0
-offset_bottom = 2455.0
+offset_left = -17.999998
+offset_top = 453.0
+offset_right = 2030.0
+offset_bottom = 2501.0
 rotation = 0.018561125
-scale = Vector2(0.13960244, 0.13960244)
+scale = Vector2(0.10786988, 0.10786988)
 texture_normal = ExtResource("3_38bau")
 texture_hover = ExtResource("3_ae22a")
+texture_click_mask = ExtResource("4_703c3")
 script = ExtResource("4_rregw")
 
 [node name="PhoneButton" type="TextureButton" parent="UI Panel" unique_id=1858763735]

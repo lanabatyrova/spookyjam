@@ -1,11 +1,39 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://wj2705gfu0xc"]
 
+[ext_resource type="Texture2D" uid="uid://bmjrj1jfkrn52" path="res://sprites/Barb/Face/barb eyes.png" id="1_4g61k"]
 [ext_resource type="Texture2D" uid="uid://c1sbt2ejdxjtf" path="res://sprites/Extras/Mr_Bright/base.png" id="1_tpf07"]
+[ext_resource type="Texture2D" uid="uid://cmgot68b02vgm" path="res://sprites/Barb/Face/barb closed eyes.png" id="2_ivhxd"]
 [ext_resource type="Texture2D" uid="uid://bsmn1c8ixcodx" path="res://sprites/Extras/Mr_Bright/IMG_6916.png" id="2_xw4qf"]
 [ext_resource type="Texture2D" uid="uid://dp37wdrloej0v" path="res://sprites/Extras/Mr_Bright/IMG_6915.png" id="3_1i8p6"]
+[ext_resource type="Texture2D" uid="uid://c346oui4tqmpv" path="res://sprites/Juniper/Face/Juniper eyes closed.png" id="5_fotle"]
+[ext_resource type="Texture2D" uid="uid://d1bw436ld6qpl" path="res://sprites/Dagger/Face/dagger eyes default.png" id="6_1h8pg"]
+[ext_resource type="Texture2D" uid="uid://cjmvgysf2ejfl" path="res://sprites/Extras/Dad/Dad_Eyes_Default.png" id="6_f7imr"]
+[ext_resource type="Texture2D" uid="uid://daoo2a30grvgb" path="res://sprites/Juniper/Face/Juniper eyes default.png" id="6_xuw0r"]
+[ext_resource type="Texture2D" uid="uid://du1ekl1yibi3y" path="res://sprites/Dagger/Face/dagger eyes closed.png" id="7_fayse"]
+[ext_resource type="Texture2D" uid="uid://c01vsc3k35n3i" path="res://sprites/Juniper/Face/Juniper_Eyes_looking.png" id="7_fotle"]
+[ext_resource type="Texture2D" uid="uid://c33syirlh45hm" path="res://sprites/Extras/Dad/Dad_Eyes_Closed.png" id="7_ihwvg"]
+[ext_resource type="Texture2D" uid="uid://bgkvssrtqkt4s" path="res://sprites/Noah/Face/noah eyes default.png" id="9_1h8pg"]
+[ext_resource type="Texture2D" uid="uid://bsut0grow71rx" path="res://sprites/Noah/Face/noah eyes closed.png" id="10_fayse"]
+[ext_resource type="Texture2D" uid="uid://csoq3523cgkw6" path="res://sprites/Extras/Mom/Mom_Eyes_Default.png" id="11_6ystg"]
+[ext_resource type="Texture2D" uid="uid://bulondhmfac65" path="res://sprites/Extras/Mom/Mom_Eyes_Closed.png" id="12_py7dh"]
+[ext_resource type="Texture2D" uid="uid://b8df3qx33ybti" path="res://sprites/Noah/Noah_phone_flicker2.png" id="13_gdm14"]
+[ext_resource type="Texture2D" uid="uid://n45rpuovxc7v" path="res://sprites/Val/Face/val eyes default.png" id="13_ov0g2"]
+[ext_resource type="Texture2D" uid="uid://bx7tw5tlprjdx" path="res://sprites/Noah/noah_phone_flicker0.png" id="14_fkvsn"]
+[ext_resource type="Texture2D" uid="uid://b1jgijyqsm3bh" path="res://sprites/Val/Face/val eyes closed.png" id="14_g2xj0"]
 
 [resource]
 animations = [{
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("1_4g61k")
+}, {
+"duration": 0.5,
+"texture": ExtResource("2_ivhxd")
+}],
+"loop": 1,
+"name": &"Barb",
+"speed": 2.0
+}, {
 "frames": [{
 "duration": 7.0,
 "texture": ExtResource("1_tpf07")
@@ -27,5 +55,94 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Bright",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("6_f7imr")
+}, {
+"duration": 0.5,
+"texture": ExtResource("7_ihwvg")
+}],
+"loop": 1,
+"name": &"Dad",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("6_1h8pg")
+}, {
+"duration": 0.5,
+"texture": ExtResource("7_fayse")
+}],
+"loop": 1,
+"name": &"Dagger",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("6_xuw0r")
+}, {
+"duration": 0.5,
+"texture": ExtResource("5_fotle")
+}, {
+"duration": 7.0,
+"texture": ExtResource("6_xuw0r")
+}, {
+"duration": 0.5,
+"texture": ExtResource("5_fotle")
+}, {
+"duration": 8.0,
+"texture": ExtResource("7_fotle")
+}, {
+"duration": 0.5,
+"texture": ExtResource("5_fotle")
+}],
+"loop": 1,
+"name": &"Juniper",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("11_6ystg")
+}, {
+"duration": 0.5,
+"texture": ExtResource("12_py7dh")
+}],
+"loop": 1,
+"name": &"Mom",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("9_1h8pg")
+}, {
+"duration": 0.5,
+"texture": ExtResource("10_fayse")
+}],
+"loop": 1,
+"name": &"Noah",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 6.0,
+"texture": ExtResource("13_gdm14")
+}, {
+"duration": 4.0,
+"texture": ExtResource("14_fkvsn")
+}],
+"loop": 1,
+"name": &"Phone",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("13_ov0g2")
+}, {
+"duration": 0.5,
+"texture": ExtResource("14_g2xj0")
+}],
+"loop": 1,
+"name": &"Val",
 "speed": 2.0
 }]

@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://g2fw5xelh6y6"
+path="res://.godot/imported/to lodge bitmap.png-f973efb2026bc89f2a27c3396aaaa656.res"
+
+[deps]
+
+source_file="res://assets/Locations/Mine/to lodge bitmap.png"
+dest_files=["res://.godot/imported/to lodge bitmap.png-f973efb2026bc89f2a27c3396aaaa656.res"]
+
+[params]
+
+create_from=1
+threshold=0.5

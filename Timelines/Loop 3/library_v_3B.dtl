@@ -1,7 +1,22 @@
-join Valerie (Talking) left [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
-join Lizzy (Talking) right [animation="Slide From Right"]
-Valerie: more talking yipee
+join Valerie (Close Up) left [animation="Fade In"]
+join Lizzy (Close Up) right
+Valerie: How did Barb take the news?
+update Lizzy [extra_data="show Eyes/Side, hide ArmsR/1, show ArmsR/3"]
+Lizzy: Oh, I haven't told her yet.
+update Valerie [extra_data="show Mouth/Neutral, hide Brows/Default, show Brows/Up, hide Mouth/Default"]
+Valerie: Oh.
+Valerie: It might be best to go do that instead of talking with me.
+update Valerie [extra_data="hide Brows/Up, show Brows/Default, show Eyes/ Wide side"]
+Valerie: Not to say I don't love our conversations.
+update Valerie [extra_data="hide Eyes/Wide side, show Eyes/Wide"]
+update Lizzy [extra_data="hide Brows/Default, show Brows/Down"]
+Lizzy: of course.
+Lizzy: We have great talks.
+Valerie: Yes, we do.
+...
+update Lizzy [extra_data="hide Brows/Down, show Brows/Default"]
+Lizzy: Okay byeeee
 do GameState.mark_characters_as_spoken(["valerie"])
 leave --All-- [animation="Fade Out"]
 [background fade="0.5"]

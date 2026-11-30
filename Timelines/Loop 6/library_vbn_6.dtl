@@ -1,12 +1,12 @@
-join Valerie left [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
+join Valerie (Close Up) left [animation="Fade In" extra_data="show Eyes/Wide, hide Brows/Default, show Brows/Down"]
 Valerie: Elizabeth.
 Valerie: Please help, they’re still fighting.
-join Lizzy right [animation="Fade In Up" length="0.2"]
+join Lizzy (Close Up) right [animation="Fade In Up" length="0.2"]
 Lizzy: Sorry, Val.
 Lizzy: They’ll wear each other out eventually.
-join Barb left [animation="Fade In Up" length="0.2"]
-join Noah right [animation="Fade In Up" length="0.2"]
+join Barb (Close Up) left [animation="Fade In Up" length="0.2"]
+join Noah (Close Up) right [animation="Fade In Up" length="0.2"]
 update Valerie leftmost [move_time="0.2"]
 update Lizzy rightmost [move_time="0.2"]
 Barb: Well, Star Wars isn’t even a real sci-fi, it’s a fantasy—

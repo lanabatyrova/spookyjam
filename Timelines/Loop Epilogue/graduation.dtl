@@ -1,20 +1,45 @@
 [background arg="res://assets/Locations/School/graduation.png" fade="0.0"]
 join Lizzy (Graduation) right [z_index="1"]
-join Juniper (Graduation) center
 join Barb (Graduation) righter [z_index="1" mirrored="true"]
 join Noah (Graduation) rightmost [mirrored="true"]
-join Valerie (Graduation) midleft [z_index="1"]
+join Valerie (Graduation) left [z_index="1"]
 join Mom (Graduation) lefter [z_index="1" mirrored="true"]
 join Dad (Graduation) leftmost [mirrored="true"]
-Juniper: here are some words of wisdom.
-[everyone cheers!]
+And now, a few words from this years Valedictorian, Juniper!
+join Juniper (Graduation) center [animation="Fade In"]
+Juniper: Thanks for making it out everyone.
+Noah: Whoooo
+Noah: Juniper for the win!
+Juniper: I'm honored that VHS saw fit to give me the title of Valedictorian.
+Juniper: School has been difficult, for many of us.
+Juniper: life gets in the way of classes and tests and make up quizzes.
+Juniper: Let's be honest,
+Juniper: Vermilion Hills is a magnet for disaster.
+Juniper: that's why it's that much more incredible we've made it through.
+Juniper: and i couldn't have done that without the rest of my classmates.
+Juniper: Love all of you so much.
+[cheering]
+Juniper: and students that haven't graduated yet,
+Juniper: if you're out in the audience,
+Juniper: The most important thing to remember,
+Juniper: is that no matter how it looks,
+Juniper: Highschool ends.
+Juniper: thank you.
+[Cheering]
+Valerie: what a nice speech.
+Noah: one.
+Noah: two.
+leave Noah [animation="Slide To Right"]
+join  center
+[Cheering]
 join background (Glitter) center [z_index="4"]
 update Barb [extra_data="show Eyes/Wide"]
 update Valerie [extra_data="show Mouth/Neutral, hide Mouth/Default, show Brows/Confused, hide Brows/Default, show Eyes/Wide"]
 update Juniper [extra_data="show Mouth/Smile, hide Mouth/Default"]
+join Noah (Graduation) rightmost [animation="Fade In" mirrored="true"]
 Barb: Noah!!
 Barb: what the hell?!
-update Noah [extra_data="show Eyes/Wide front, hide Brows/Default, show Brows/Up"]
+update Noah [extra_data="hide Brows/Default, show Brows/Up"]
 Noah: Glitter forever!!!!
 
 leave --All-- [animation="Fade Out"]

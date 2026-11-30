@@ -20,8 +20,17 @@ if {interaction} == "poster":
 	elif {cur_day} == 7:
 		VO: I think I'm finding a new appreciation for art.
 		VO: I'm starting to warm up to the comic sans.
+		Noah: hey I remember making this.
+		Barb: I think it could've been way better.
+		Noah: Everybody's a critic.
+		Dagger: It reminds me of war propoganda.
+		Noah: yeah that's what I was going for.
+		Noah: propoganda influences people all the time.
+		Noah: might as well use it to my advantage.
+		Valerie: hm.
 	elif {cur_day} == 8:
 		VO: see ya around, poster noah.
+		
 elif {interaction} == "flier":
 	if {cur_day} == 1:
 		event

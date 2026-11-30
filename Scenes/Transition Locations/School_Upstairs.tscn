@@ -5,7 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://clgg7c2hyjj8e" path="res://assets/Locations/school upstairs night.png" id="2_q5pyb"]
 [ext_resource type="Texture2D" uid="uid://drynu6vsd0b38" path="res://assets/Locations/Hover Doors/counselors door closed.png" id="3_cr4ki"]
 [ext_resource type="Texture2D" uid="uid://cxcwk8w2uorbf" path="res://assets/Locations/Hover Doors/counselors door hover.png" id="4_yo01e"]
-[ext_resource type="Texture2D" uid="uid://bkhdmwenk13p8" path="res://assets/Locations/Hover Doors/downstairs school arrow.png" id="5_q6fts"]
+[ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="6_yo01e"]
+[ext_resource type="Texture2D" uid="uid://d4ngvknpa6v76" path="res://assets/Locations/Hover Doors/go up.png" id="8_wg5yp"]
 
 [node name="Node2D" type="Node2D" unique_id=1870836424]
 script = ExtResource("1_q5pyb")
@@ -31,12 +32,20 @@ texture_normal = ExtResource("3_cr4ki")
 texture_hover = ExtResource("4_yo01e")
 
 [node name="Downstairs" type="TextureButton" parent="." unique_id=1398701341]
-offset_left = 490.00006
-offset_top = -5.999996
-offset_right = 1342.0
-offset_bottom = 1994.0
-scale = Vector2(0.27207938, 0.27522463)
-texture_hover = ExtResource("5_q6fts")
+offset_left = 1022.00006
+offset_top = 176.99997
+offset_right = 3022.0
+offset_bottom = 650.0
+rotation = 2.26681
+scale = Vector2(0.27486584, 0.42369893)
+texture_hover = ExtResource("6_yo01e")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=907935343]
+offset_left = 724.0
+offset_top = -28.0
+offset_right = 2724.0
+offset_bottom = 1015.0
+texture_hover = ExtResource("8_wg5yp")
 
 [connection signal="pressed" from="Counsellors" to="." method="_on_counsellors_pressed"]
 [connection signal="pressed" from="Downstairs" to="." method="_on_downstairs_pressed"]

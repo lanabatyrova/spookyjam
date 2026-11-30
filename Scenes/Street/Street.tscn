@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://dp0spv3i23ioj" path="res://assets/Locations/Hover Doors/street door closed.png" id="5_iepis"]
 [ext_resource type="BitMap" uid="uid://dp7wbt46ne45d" path="res://assets/People/Juniper_1_bitmap.png" id="5_myi71"]
 [ext_resource type="Texture2D" uid="uid://caugbl31smsqb" path="res://assets/Locations/Hover Doors/street door open.png" id="6_j7d42"]
-[ext_resource type="Texture2D" uid="uid://2x63vul124dm" path="res://assets/Locations/Hover Doors/Arrow 2.png" id="9_7bs4h"]
+[ext_resource type="Texture2D" uid="uid://d4ngvknpa6v76" path="res://assets/Locations/Hover Doors/go up.png" id="7_kdsy4"]
 [ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="13_kdsy4"]
 [ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="14_r6jel"]
 [ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="15_fdy8g"]
@@ -18,9 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="17_6py05"]
 [ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="18_m2htp"]
 [ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="19_80xbj"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qud61"]
-load_path = "res://.godot/imported/turn back.png-5893c56737d9fe10dd818e9c11785abe.ctex"
+[ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="20_r6jel"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -109,34 +107,23 @@ scale = Vector2(0.03587548, 0.03587548)
 texture_normal = ExtResource("5_iepis")
 texture_hover = ExtResource("6_j7d42")
 
-[node name="JuniperButton" type="TextureButton" parent="." unique_id=1760701709]
-offset_left = 753.99994
-offset_top = 174.99998
-offset_right = 1424.0
-offset_bottom = 1997.0
-scale = Vector2(0.23645757, 0.23645757)
-texture_normal = ExtResource("3_d4b3n")
-texture_hover = ExtResource("4_d4b3n")
-texture_click_mask = ExtResource("5_myi71")
-script = ExtResource("4_myi71")
-
 [node name="To Park Ave" type="TextureButton" parent="." unique_id=782886082]
-offset_left = 988.0
-offset_top = 269.0
-offset_right = 2988.0002
-offset_bottom = 1823.0
-rotation = 3.2057815
-scale = Vector2(-0.09250162, -0.06893265)
-texture_hover = ExtResource("9_7bs4h")
+offset_left = -169.0
+offset_top = 754.0
+offset_right = 1831.0
+offset_bottom = 1797.0
+rotation = 1.4200542
+scale = Vector2(-0.33535615, -0.4493199)
+texture_hover = ExtResource("7_kdsy4")
 
 [node name="To City Road" type="TextureButton" parent="." unique_id=2071482932]
-offset_left = 166.00002
-offset_top = 307.0
-offset_right = 2166.0
-offset_bottom = 878.0
-rotation = 1.5554097
-scale = Vector2(0.1218678, 0.2861553)
-texture_hover = SubResource("CompressedTexture2D_qud61")
+offset_left = 1267.9999
+offset_top = 103.0
+offset_right = 3268.0
+offset_bottom = 1146.0
+rotation = 7.7270875
+scale = Vector2(0.22209288, 0.29028982)
+texture_hover = ExtResource("7_kdsy4")
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=1549295859]
 
@@ -153,7 +140,29 @@ sprite_frames = SubResource("SpriteFrames_vgl7g")
 animation = &"drops"
 autoplay = "drops"
 
+[node name="JuniperButton" type="Node2D" parent="." unique_id=1133327048]
+
+[node name="JuniperButton" type="TextureButton" parent="JuniperButton" unique_id=1760701709]
+offset_left = 753.99994
+offset_top = 174.99998
+offset_right = 1424.0
+offset_bottom = 1997.0
+scale = Vector2(0.23645757, 0.23645757)
+texture_normal = ExtResource("3_d4b3n")
+texture_hover = ExtResource("4_d4b3n")
+texture_click_mask = ExtResource("5_myi71")
+script = ExtResource("4_myi71")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="JuniperButton" unique_id=1183450353]
+position = Vector2(837, 359)
+scale = Vector2(0.24498194, 0.2484691)
+sprite_frames = ExtResource("20_r6jel")
+animation = &"Juniper"
+autoplay = "Juniper"
+frame = 2
+frame_progress = 0.13736352
+
 [connection signal="pressed" from="Door" to="." method="_on_door_pressed"]
-[connection signal="pressed" from="JuniperButton" to="JuniperButton" method="_on_pressed"]
 [connection signal="pressed" from="To Park Ave" to="." method="_on_to_park_ave_pressed"]
 [connection signal="pressed" from="To City Road" to="." method="_on_to_city_road_pressed"]
+[connection signal="pressed" from="JuniperButton/JuniperButton" to="JuniperButton/JuniperButton" method="_on_pressed"]

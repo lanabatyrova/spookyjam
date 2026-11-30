@@ -153,10 +153,6 @@ texture = ExtResource("7_kfb5n")
 visible = false
 texture = ExtResource("8_gprsl")
 
-[node name="Side" type="Sprite2D" parent="Eyes" unique_id=283569504]
-visible = false
-texture = ExtResource("7_kfb5n")
-
 [node name="Wide side" type="Sprite2D" parent="Eyes" unique_id=1303674529]
 visible = false
 texture = ExtResource("9_a2nxl")
