@@ -70,6 +70,8 @@ Juniper: There’s nothing you can say to change my mind.
 Lizzy: Oh, really?
 Lizzy: Wanna bet on it?
 Juniper: Lizzy...
+update Juniper (Animated)
 leave --All-- [animation="Fade Out"]
+[wait time="1.0"]
 
 jump minigame_j_7/

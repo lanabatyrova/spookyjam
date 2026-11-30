@@ -35,7 +35,7 @@ func _on_pressed() -> void:
 						await Dialogic.timeline_ended
 						get_parent().get_parent().update_day(GameState.current_day)
 			elif is_convinceable():
-				Dialogic.start("res://Timelines/Loop 3/minigame_b_3.dtl")
+				Dialogic.start("res://Timelines/Loop 3/hallway_b_3.dtl")
 			else:
 				Dialogic.start("res://Timelines/not_ready_vo.dtl")
 		8:

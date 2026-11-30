@@ -1,6 +1,6 @@
 [background arg="#000000ff" fade="0.5"]
 audio music "res://audio/Character Sounds/main menu backtrack 1.wav"
-join Juniper (Serious) left [animation="Fade In" length="2.0"]
+join Juniper (Animated) left [animation="Fade In" length="2.0"]
 join Lizzy (Full Wolf) right [animation="Fade In" length="2.0"]
 Lizzy: You mean so much to me Juniper, and to see you in pain like this...
 Juniper: ....

@@ -85,7 +85,7 @@ if {is_success} == true:
 		Barb: Juniper, you know you’re acting super totally not okay right?
 		Barb: like my mom throwing away all of my dad's things when he filed for divorce because she cheated on him with her personal tennis trainer levels of not okay.
 		VO: Barb's mom cheated with her personal tennis trainer?
-		VO: I didn't know that. 
+		VO: I didn't know that.
 		Juniper: This is all for a good reason—
 		Barb: Save the rationalizing crap for someone who doesn’t know how incredibly and infuriating compassionate you are.
 		Barb: everything you do and say drives me up the damn wall,
@@ -224,34 +224,34 @@ if {is_success} == true:
 		Barb: What does she mean by that?
 		VO: uh oh.
 		VO: that doesn't sound good.
-
+		
 		join Foreground (Mine/1) midright [animation="Slide In Down"]
 		[background arg="#ffffffff" fade="0.0"]
-		[background arg="res://" fade="0.5" wait="true"]
+		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
 		update Foreground [animation="Tada" repeat="3"]
 		Lizzy: Juniper!!
-
+		
 		update Foreground (Mine/2) midright [animation="Tada" repeat="3" fade="Fade Cross"]
 		[background arg="#ffffffff" fade="0.0"]
-		[background arg="res://" fade="0.5" wait="true"]
+		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
 		Barb: She's going to kill us!
 		Noah: Relax, she's not going to kill us,
 		Noah: just trap us in this scary mine.
-
+		
 		update Foreground (Mine/3) midright [animation="Tada" fade="Fade Cross" fade_length="0.4" move_time="0.2"]
 		[background arg="#ffffffff" fade="0.0"]
-		[background arg="res://" fade="0.5" wait="true"]
+		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
 		VO: I didn't want to have to do this,
 		VO: but,
 		update Lizzy (Half Wolf) [animation="Tada" length="0.6"]
 		update Foreground (Mine/4) midright [animation="Tada" length="0.7" repeat="6" fade="Fade Cross" fade_length="0.3"]
 		[background arg="#ffffffff" fade="0.0"]
-		[background arg="res://" fade="0.5" wait="true"]
+		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
 		<Empty Text Event>
 		VO: I need more power!
 		VO: Graaahhhh
 		[background arg="#ffffffff" fade="0.0"]
-		[background arg="res://" fade="0.5" wait="true"]
+		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
 		update Lizzy (Full Wolf)
 		[wolf howl]
 		update Foreground (Mine/5) midright [animation="Tada" length="1.0" repeat="6" fade="Fade Cross" fade_length="0.6"]
@@ -298,4 +298,5 @@ join "black screen" center [animation="Instant In" z_index="2"]
 [background fade="0.0"]
 audio music - [fade="4.0"]
 leave --All-- [animation="Instant Out"]
+[wait time="0.2"]
 jump ending_7/
