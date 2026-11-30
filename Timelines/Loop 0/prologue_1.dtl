@@ -1,8 +1,8 @@
-[background arg="res://Temp Assets/Screenshot_2026-09-25_at_9.55.45_PM.png" fade="2.0" wait="true"]
+[background arg="res://assets/Locations/Lizzy_Bedroom_Day.png" fade="2.0" wait="true"]
 [wait time="2.0"]
 audio "res://audio/Alarm and Click.mp3" [volume="-0.8"]
 [alarm blaring]
-join Lizzy (Close Up) center [animation="Fade In"]
+join Lizzy (Animated) center [animation="Fade In" extra_data="hide Mouth/Default, show Mouth/Closed"]
 VO: Ugh. I so don’t want to get up.
 VO: Graduation is tomorrow, why the hell are they making us go to class? Not only go to class, but a math exam?
 VO: I’d take on ten times the amount of ghouls, vampires, zombies, evil scientists, frankensteins, and mutated fruit flies, over whatever calculus is.
@@ -10,20 +10,16 @@ VO: Life would be so much easier if I could punch numbers.
 leave Lizzy [animation="Fade Out"]
 [background arg="#000000ff" fade="0.5" wait="true"]
 join Lizzy (Animated) left [animation="Fade In" mirrored="true" move_time="0.5"]
-[background arg="res://assets/Locations/Diner_Day_V2.png" fade="0.5"]
-MAIL DELIVERY
+[background scene="res://Scenes/Diner/Diner_epilogue.tscn" fade="0.5"]
+[wait time="2.0"]
+join "Strike Ball" (POSTCARD delivered) center [animation="Slide From Right" length="2.3" wait="true"]
 VO: Huh, what’s this?
-leave Lizzy [animation="Fade Out"]
-[background arg="#000000ff" fade="0.0"]
-join Item (Postcard Front) center
+update "Strike Ball" (POSTCARDFRONT) center [animation="Bounce" fade="Fade Cross"]
 [wait_input]
-update Item (Postcard Back) [animation="Heartbeat"]
+update "Strike Ball" (POSTCARDBACK) [animation="Bounce"]
 [wait_input]
-join Lizzy (Close Up) right [animation="Fade In"]
 VO: I guess once you become a best selling author writing your own letters is small potatoes.
-leave Item
-[background arg="res://assets/Locations/Diner_Day_V2.png" fade="0.0"]
-update Lizzy (Animated) [mirrored="true"]
+leave "Strike Ball"
 VO: Well, time to fail this exam. Here goes nothing.
 leave Lizzy [animation="Fade Out"]
 [background arg="#000000ff" fade="0.5" wait="true"]

@@ -71,13 +71,40 @@
 "scale": 1,
 "scene": ""
 },
+"POSTCARD delivered": {
+"export_overrides": {
+"image": "\"res://assets/Postcard_Front.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -50),
+"scale": 0.1,
+"scene": ""
+},
+"POSTCARDBACK": {
+"export_overrides": {
+"image": "\"res://assets/Postcard_back.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"POSTCARDFRONT": {
+"export_overrides": {
+"image": "\"res://assets/Postcard_Front.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "Postcard Back": {
 "export_overrides": {
 "image": "\"res://assets/Postcard_back.png\""
 },
 "mirror": false,
-"offset": Vector2(0, -100),
-"scale": 1.5,
+"offset": Vector2(0, 0),
+"scale": 1.0,
 "scene": ""
 },
 "Postcard Front": {
@@ -85,8 +112,8 @@
 "image": "\"res://assets/Postcard_Front.png\""
 },
 "mirror": false,
-"offset": Vector2(0, -100),
-"scale": 1.5,
+"offset": Vector2(0, 0),
+"scale": 1.0,
 "scene": ""
 },
 "Ruined Belt": {
