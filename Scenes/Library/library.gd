@@ -4,7 +4,7 @@ extends Node2D
 @onready var barb = $BarbButton
 @onready var noah = $NoahButton
 @onready var dagger = $DaggerButton
-@onready var lady = $LadyButton
+@onready var lady = $Knightmare
 @onready var evening = $LibraryNight
 
 var current_day: int

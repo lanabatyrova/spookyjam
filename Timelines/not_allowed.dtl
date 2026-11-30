@@ -2,4 +2,4 @@ if {interaction} == "silver_mine":
 	if {is_evening} == true:
 		VO: Woah! Has it always glowed like that?
 		VO: Still though...
-	VO: I feel like that place is always on the verge of collapsing. I should probably not go in there.
+	VO: I feel like that place is always on the verge of collapsing. I probably shouldn't go in there.
