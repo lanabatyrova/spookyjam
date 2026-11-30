@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://cwr30wjwymm05"
+path="res://.godot/imported/map_button - Copy.png-92e81a10bd9bba9c3f81f1f3d90da851.res"
+
+[deps]
+
+source_file="res://assets/UI/map_button - Copy.png"
+dest_files=["res://.godot/imported/map_button - Copy.png-92e81a10bd9bba9c3f81f1f3d90da851.res"]
+
+[params]
+
+create_from=1
+threshold=0.5

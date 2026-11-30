@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://b4ugng1vpgsl4"
+path="res://.godot/imported/to lake bitmap.png-bc6bc7f61207ea47d5ef3114eb2a14d6.res"
+
+[deps]
+
+source_file="res://assets/Locations/Mine/to lake bitmap.png"
+dest_files=["res://.godot/imported/to lake bitmap.png-bc6bc7f61207ea47d5ef3114eb2a14d6.res"]
+
+[params]
+
+create_from=1
+threshold=0.5

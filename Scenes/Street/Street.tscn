@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://dp0spv3i23ioj" path="res://assets/Locations/Hover Doors/street door closed.png" id="5_iepis"]
 [ext_resource type="BitMap" uid="uid://dp7wbt46ne45d" path="res://assets/People/Juniper_1_bitmap.png" id="5_myi71"]
 [ext_resource type="Texture2D" uid="uid://caugbl31smsqb" path="res://assets/Locations/Hover Doors/street door open.png" id="6_j7d42"]
-[ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="10_xgmgp"]
+[ext_resource type="Texture2D" uid="uid://d4ngvknpa6v76" path="res://assets/Locations/Hover Doors/go up.png" id="7_kdsy4"]
 [ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="13_kdsy4"]
 [ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="14_r6jel"]
 [ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="15_fdy8g"]
@@ -108,22 +108,22 @@ texture_normal = ExtResource("5_iepis")
 texture_hover = ExtResource("6_j7d42")
 
 [node name="To Park Ave" type="TextureButton" parent="." unique_id=782886082]
-offset_left = 196.0
-offset_top = 204.00002
-offset_right = 2196.0
-offset_bottom = 775.0
-rotation = 4.6487303
-scale = Vector2(-0.15816388, -0.3218646)
-texture_hover = ExtResource("10_xgmgp")
+offset_left = -169.0
+offset_top = 754.0
+offset_right = 1831.0
+offset_bottom = 1797.0
+rotation = 1.4200542
+scale = Vector2(-0.33535615, -0.4493199)
+texture_hover = ExtResource("7_kdsy4")
 
 [node name="To City Road" type="TextureButton" parent="." unique_id=2071482932]
-offset_left = 966.99994
-offset_top = 439.99997
-offset_right = 2967.0
-offset_bottom = 1011.0
-rotation = 4.6877594
-scale = Vector2(0.1218678, 0.2861553)
-texture_hover = ExtResource("10_xgmgp")
+offset_left = 1267.9999
+offset_top = 103.0
+offset_right = 3268.0
+offset_bottom = 1146.0
+rotation = 7.7270875
+scale = Vector2(0.22209288, 0.29028982)
+texture_hover = ExtResource("7_kdsy4")
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=1549295859]
 

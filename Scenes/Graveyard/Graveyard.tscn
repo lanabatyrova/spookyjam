@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://djlo0jcvmr78v" path="res://assets/Pickup Items/skespeare_hover.png" id="7_3cfoq"]
 [ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="7_t8j5j"]
 [ext_resource type="BitMap" uid="uid://70va1jdrb0un" path="res://assets/Pickup Items/shakespeare_bitmap.png" id="9_3cfoq"]
-[ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="11_h5jha"]
+[ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="10_42mga"]
 [ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="14_ocwl0"]
 [ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="15_42mga"]
 [ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="16_aeeu7"]
@@ -91,38 +91,44 @@ parameters/looping = true
 
 [node name="Panel" type="Panel" parent="." unique_id=58270089]
 offset_left = -9.1552734e-05
+offset_top = -64.87039
 offset_right = 1150.9999
-offset_bottom = 649.0
+offset_bottom = 584.12964
 
 [node name="GraveyardDay" type="Sprite2D" parent="." unique_id=794933298]
-position = Vector2(576.5, 325.00003)
+position = Vector2(576.5, 260.12964)
 scale = Vector2(0.6015625, 0.6018519)
 texture = ExtResource("2_t4qhj")
 
 [node name="GraveyardNight" type="Sprite2D" parent="." unique_id=1414763594]
-position = Vector2(576.5, 325.00003)
+position = Vector2(576.5, 260.12964)
 scale = Vector2(0.6015625, 0.6018519)
 texture = ExtResource("3_fc70l")
 
 [node name="PocketShakespeare" type="TextureButton" parent="." unique_id=1951281941]
-offset_left = 257.0
-offset_top = 404.0
-offset_right = 2305.0
-offset_bottom = 2452.0
-scale = Vector2(0.100695446, 0.100695446)
+offset_left = 437.0
+offset_top = 472.99997
+offset_right = 2485.0
+offset_bottom = 2521.0
+rotation = -0.22908404
+scale = Vector2(0.058662497, 0.058662497)
 texture_normal = ExtResource("6_fc70l")
 texture_hover = ExtResource("7_3cfoq")
 texture_click_mask = ExtResource("9_3cfoq")
 script = ExtResource("6_wr5li")
 
 [node name="To Graveyard Way" type="TextureButton" parent="." unique_id=523293111]
-offset_top = 575.99994
-offset_right = 2000.0
-offset_bottom = 1147.0
-scale = Vector2(0.5768693, 0.13157776)
-texture_hover = ExtResource("11_h5jha")
+offset_left = 243.0
+offset_top = 99.12962
+offset_right = 2243.0
+offset_bottom = 670.1297
+rotation = 1.5659971
+scale = Vector2(0.14608352, 0.3544815)
+texture_hover = ExtResource("10_42mga")
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=674094820]
+visible = false
+position = Vector2(0, -64.87039)
 
 [node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=513682369]
 position = Vector2(581, 305)
@@ -139,6 +145,8 @@ animation = &"drops"
 autoplay = "drops"
 
 [node name="DaggerButton" type="Node2D" parent="." unique_id=284251686]
+position = Vector2(63.999996, -39.000008)
+scale = Vector2(0.94151485, 0.94151485)
 
 [node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=528494076]
 offset_left = 738.00006

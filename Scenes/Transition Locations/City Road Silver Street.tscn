@@ -3,9 +3,10 @@
 [ext_resource type="Script" uid="uid://drf3eck5no57j" path="res://Scenes/Transition Locations/city_road_silver_street.gd" id="1_tx2yn"]
 [ext_resource type="Texture2D" uid="uid://cyd60qc1ygu07" path="res://assets/Locations/Hover Doors/City Road Silver Street.png" id="2_6j7xj"]
 [ext_resource type="Texture2D" uid="uid://e03bydxfjdw0" path="res://assets/Locations/Temp/City Road and Silver Street.png" id="2_7ukym"]
-[ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="3_e6q3d"]
-[ext_resource type="Texture2D" uid="uid://2x63vul124dm" path="res://assets/Locations/Hover Doors/Arrow 2.png" id="5_ua2xp"]
+[ext_resource type="Texture2D" uid="uid://bametny6fmoxp" path="res://assets/Locations/Temp/City Road and Silver Street_Night.png" id="3_js40b"]
+[ext_resource type="Texture2D" uid="uid://d4ngvknpa6v76" path="res://assets/Locations/Hover Doors/go up.png" id="5_js40b"]
 [ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="6_7ukym"]
+[ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="6_js40b"]
 [ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="7_js40b"]
 [ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="8_6e1q0"]
 [ext_resource type="Texture2D" uid="uid://d4djxhc461vt4" path="res://assets/effects/rain_4.png" id="9_llqsg"]
@@ -75,6 +76,11 @@ position = Vector2(564.1111, 324.49997)
 scale = Vector2(0.64351845, 0.6435185)
 texture = ExtResource("2_7ukym")
 
+[node name="CityRoadAndSilverStreetNight" type="Sprite2D" parent="." unique_id=1210489116]
+position = Vector2(564.1111, 324.49997)
+scale = Vector2(0.64351845, 0.6435185)
+texture = ExtResource("3_js40b")
+
 [node name="CityRoadSilverStreet" type="Sprite2D" parent="." unique_id=476812357]
 visible = false
 position = Vector2(790, 279)
@@ -82,22 +88,25 @@ scale = Vector2(0.24793044, 0.2479305)
 texture = ExtResource("2_6j7xj")
 
 [node name="To Silver Street" type="TextureButton" parent="." unique_id=1590121758]
-offset_top = 541.99994
-offset_right = 2000.0
-offset_bottom = 1113.0
-scale = Vector2(0.5806793, 0.19192985)
-texture_hover = ExtResource("3_e6q3d")
+offset_left = 1045.0
+offset_top = 774.0
+offset_right = 3045.0
+offset_bottom = 1817.0
+rotation = -3.135331
+scale = Vector2(0.66536564, 0.24308093)
+texture_hover = ExtResource("5_js40b")
 
 [node name="To City Road" type="TextureButton" parent="." unique_id=1682824253]
-offset_left = 308.0
-offset_top = 259.0
-offset_right = 2308.0
-offset_bottom = 1813.0
-rotation = 2.9598138
-scale = Vector2(0.17050736, -0.064691015)
-texture_hover = ExtResource("5_ua2xp")
+offset_left = -271.0
+offset_top = 387.00003
+offset_right = 1729.0
+offset_bottom = 860.0
+rotation = 0.033774614
+scale = Vector2(0.28972894, -0.24362472)
+texture_hover = ExtResource("6_js40b")
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=1571015257]
+visible = false
 
 [node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=1370485450]
 position = Vector2(581, 305)
