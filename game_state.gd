@@ -88,7 +88,10 @@ var spoken_today = {
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:	
+	var current_file_name = SaveManager.save_files[0].trim_prefix("save_slot_").get_basename()
+	SaveManager.load_game(current_file_name)
 	Dialogic.VAR.set_variable("cur_day", current_day)
+	print("Dialogic day = ", Dialogic.VAR.get_variable("cur_day"))
 	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
 	set_dialogic_layer()
 
@@ -129,6 +132,10 @@ func load_save_data(data: Dictionary):
 # ------------ Save/Load section END ---------------
 
 func start_minigame():
+	print("Minigame Started!")
+	print("Old convincers: ", MinigameManager.convincers)
+	MinigameManager.reset_convincers()
+	print("New convincers: ", MinigameManager.convincers)
 	is_minigame = true
 
 func end_minigame():
@@ -143,6 +150,9 @@ func mark_characters_as_spoken(char_names):
 
 func pick_up_item(item_name):
 	inventory[item_name] = true
+	
+func give_away_item(item_name):
+	inventory[item_name] = false
 
 func learn_fact(fact_name):
 	facts[fact_name] = true
@@ -178,7 +188,9 @@ func reset_all_spoken_states():
 	"barb": false,
 	"valerie": false,
 	"lady_macdeath": false,
-	"dagger": false
+	"dagger": false,
+	"mr_bright": false,
+	"parents" : false
 }
 
 func set_dialogic_layer():
@@ -192,6 +204,7 @@ func set_dialogic_layer():
 func next_day():
 	current_day += 1
 	Dialogic.VAR.set_variable("cur_day", current_day)
+	reset_all_spoken_states()
 	midpoint_reached = false
 	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
 	get_tree().change_scene_to_file("res://Scenes/Lizzy's Room/Lizzy's Room.tscn")

@@ -17,7 +17,7 @@ func _on_pressed() -> void:
 		#Dialogic.VAR.set_variable("collected_item_image", "INSERTPATH")
 		Dialogic.start("res://Timelines/item_collected.dtl")
 		GameState.inventory["belt"] = true
-		get_parent().update_day(get_parent().current_day)
+		get_parent().update_day()
 	else:
 		Dialogic.start("res://Timelines/unnecessary_item.dtl")
 	

@@ -145,7 +145,7 @@ animation = &"drops"
 autoplay = "drops"
 
 [node name="DaggerButton" type="Node2D" parent="." unique_id=284251686]
-position = Vector2(63.999996, -39.000008)
+position = Vector2(-32.000004, -15.00002)
 scale = Vector2(0.94151485, 0.94151485)
 
 [node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=528494076]

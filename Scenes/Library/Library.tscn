@@ -71,6 +71,7 @@ texture_normal = ExtResource("4_re8ce")
 texture_hover = ExtResource("5_06v86")
 
 [node name="ValerieButton" type="Node2D" parent="." unique_id=2004693107]
+position = Vector2(137, 6)
 
 [node name="ValerieButton" type="TextureButton" parent="ValerieButton" unique_id=938164549]
 offset_left = 386.0
@@ -95,7 +96,21 @@ position = Vector2(464, 379)
 scale = Vector2(0.2179701, 0.22690135)
 texture = ExtResource("15_1b55p")
 
+[node name="Knightmare" type="Node2D" parent="." unique_id=1354160869]
+position = Vector2(-764, -40)
+
+[node name="Knightmare" type="TextureButton" parent="Knightmare" unique_id=1874002472]
+offset_left = 874.0
+offset_top = 89.0
+offset_right = 1721.0
+offset_bottom = 2123.0
+scale = Vector2(0.26887244, 0.26887244)
+texture_normal = ExtResource("6_luw7s")
+texture_hover = ExtResource("7_uc0od")
+script = ExtResource("8_1b55p")
+
 [node name="DaggerButton" type="Node2D" parent="." unique_id=605437793]
+position = Vector2(-409, -20)
 
 [node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=344668607]
 offset_left = 653.00006
@@ -115,19 +130,8 @@ sprite_frames = ExtResource("18_uc0od")
 animation = &"Dagger"
 autoplay = "Dagger"
 
-[node name="Knightmare" type="Node2D" parent="." unique_id=1354160869]
-
-[node name="Knightmare" type="TextureButton" parent="Knightmare" unique_id=1874002472]
-offset_left = 874.0
-offset_top = 89.0
-offset_right = 1721.0
-offset_bottom = 2123.0
-scale = Vector2(0.26887244, 0.26887244)
-texture_normal = ExtResource("6_luw7s")
-texture_hover = ExtResource("7_uc0od")
-script = ExtResource("8_1b55p")
-
 [node name="NoahButton" type="Node2D" parent="." unique_id=1428700369]
+position = Vector2(852, 12)
 
 [node name="NoahButton" type="TextureButton" parent="NoahButton" unique_id=915545700]
 offset_left = 66.0
@@ -148,6 +152,7 @@ animation = &"Noah"
 autoplay = "Noah"
 
 [node name="BarbButton" type="Node2D" parent="." unique_id=423985096]
+position = Vector2(572, 21)
 
 [node name="BarbButton" type="TextureButton" parent="BarbButton" unique_id=506002566]
 offset_left = 191.99997
@@ -170,7 +175,7 @@ autoplay = "Barb"
 [connection signal="pressed" from="LadyButton" to="LadyButton" method="_on_pressed"]
 [connection signal="pressed" from="To Outside" to="." method="_on_to_outside_pressed"]
 [connection signal="pressed" from="ValerieButton/ValerieButton" to="ValerieButton/ValerieButton" method="_on_pressed"]
-[connection signal="pressed" from="DaggerButton/DaggerButton" to="DaggerButton/DaggerButton" method="_on_pressed"]
 [connection signal="pressed" from="Knightmare/Knightmare" to="Knightmare/Knightmare" method="_on_pressed"]
+[connection signal="pressed" from="DaggerButton/DaggerButton" to="DaggerButton/DaggerButton" method="_on_pressed"]
 [connection signal="pressed" from="NoahButton/NoahButton" to="NoahButton/NoahButton" method="_on_pressed"]
 [connection signal="pressed" from="BarbButton/BarbButton" to="BarbButton/BarbButton" method="_on_pressed"]

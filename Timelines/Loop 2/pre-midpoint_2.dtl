@@ -1,4 +1,4 @@
-[background arg="res://assets/Locations/school outside.png" fade="0.0" wait="true"]
+[background arg="res://assets/Locations/school outside.png" fade="0.5" wait="true"]
 join Lizzy (Animated) right [mirrored="true"]
 join Barb (Animated) left
 

@@ -62,4 +62,5 @@ Lizzy: This is what I've been dealing with.
 Valerie: Well, I'm sure we can figure this out together.
 do GameState.end_minigame()
 leave --All-- [animation="Fade Out" length="0.2"]
-jump midpoint_2/
+[background arg="#000000ff" fade="0.5"]
+jump pre-midpoint_2/
