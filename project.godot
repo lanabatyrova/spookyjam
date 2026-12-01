@@ -163,7 +163,7 @@ directories/dtl_directory={
 "test_game_timeline": "res://Timelines/test/test_game_timeline.dtl",
 "test_timeline_d3": "res://Timelines/test/test_timeline_d3.dtl",
 "test_timeline_d5": "res://Timelines/test/test_timeline_d5.dtl",
-"testtest_timeline": "res://testtest_timeline.dtl",
+"testtest_timeline": "res://Timelines/testtest_timeline.dtl",
 "unnecessary_item": "res://Timelines/unnecessary_item.dtl"
 }
 layout/style_directory={

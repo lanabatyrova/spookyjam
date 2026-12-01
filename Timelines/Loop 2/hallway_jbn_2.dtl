@@ -1,16 +1,17 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
 join Juniper (Close Up) left [animation="Fade In Up"]
-join Barb (Close Up) lefter [animation="Fade In Up" z_index="1"]
+join Barb (Close Up) lefter [animation="Fade In Up" z_index="1" extra_data="show Eyes/Side"]
 join Lizzy (Close Up) right [animation="Fade In Up"]
 Juniper: Hey, Lizzy, want to head to the exam together?
-
+VO: no way I'm doing that exam again.
 Lizzy: Sorry, I gotta take care of something in the library first.
-Barb: Then why are you telling? Do we look like your PDA?
+Barb: Then why are you telling us?
+Barb:  Do we look like your PDA?
 Lizzy: Public Display of Affection?
-update Barb [animation="Tada" wait="true" mirrored="true"]
+update Barb [animation="Tada" wait="true" mirrored="true" extra_data="show Face/Blush1"]
 Barb: Ugh, you know I didn’t mean that.
-	
-	
+
+
 Juniper: Just make sure you get back in time. You don’t want to miss it.
 
 do GameState.mark_characters_as_spoken(["barb", "noah", "juniper"])
@@ -31,4 +32,3 @@ do GameState.mark_characters_as_spoken(["barb", "juniper"])
 leave --All-- [animation="Instant Out"]
 [background fade="0.0"]
 [end_timeline]
-if {} == "":

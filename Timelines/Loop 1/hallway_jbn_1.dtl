@@ -1,20 +1,24 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.2"]
 join Lizzy (Close Up) right [animation="Fade In Up" extra_data="show Mouth/Closed, hide Mouth/Default, show Eyes/Side"]
 join Juniper (Close Up) leftmost [animation="Fade In Up"]
-join Barb (Close Up) left [animation="Fade In Up" wait="true" extra_data="show Normal"]
+join Barb (Close Up) left [animation="Fade In Up" wait="true" extra_data="show Eyes/Side"]
 Juniper: Hey, Lizzy, want to head to the exam together?
 
 set {current_decision} = GameState.spoken_today["valerie"]
 if {current_decision} == true:
+	update Lizzy [extra_data="show Eyes/Half, hide Eyes/Default, show Mouth/2, hide Mouth/Default,show Brows/Down, hide Brows/Default"]
 	VO: okay, Lizzy,
 	VO: if Valerie's reaction to the whole repeating day thing was to think I was having a mental breakdown,
 	VO: I can only imagine that Barb will eat me alive.
 	VO: Juniper would probably understand though.
 	Barb: Why are you staring at us and saying nothing?
 	Barb: it's creepy.
+	update Lizzy [extra_data="hide Eyes/Half, show Eyes/Default, show Eyes/Side, show Brows/Default, hide Brows/Down"]
 	Lizzy: sorry, I was just thinking about something.
 	Barb: that's a first.
-	Lizzy: Walked right into that one.
+	update Lizzy [extra_data="show Eyes/Half, hide Eyes/Default"]
+	VO: Walked right into that one.
+	update Lizzy [extra_data="hide Eyes/Half, show Eyes/Default, show Eyes/Side"]
 	Juniper: is everything okay?
 	Lizzy: um, maybe?
 	Lizzy: you guys haven't noticed anything strange around here recently?
@@ -26,36 +30,83 @@ if {current_decision} == true:
 	Juniper: we really should get to the exam though.
 	VO: might as well.
 	VO: what's the worst that can happen?
-	[one extremely painful exam later]
-	VO: I somehow did even worse on that one.
+	leave --All-- [animation="Fade Out"]
+	[background arg="#000000ff" fade="0.5" wait="true"]
+	[wait time="1.0"]
+	You have two hours to complete the exam.
+	Once you're finished, make sure you put on your name at the top right.
+	remember to show your work!
+	Question 1\: A piecewise function has left branch 5x+1 for inputs below 4, and its right branch and function value both equal 21 at 4. Classify continuity at the target.
+	- uh.... what?
+	- piecewise... that would be a[br]good detective name.
+	- left branch. right branch.[br]what's next? middle branch?
+	Question 2\: Differentiate f(x)=(5x+1)^6.
+	- that clump of numbers sure is a mouthful.
+	- is it too late to get up and leave?
+	- how many questions does this exam have??
+		- forty-two??? ARE YOU kidding me??
+	[rustling pages]
+	Question 9\: A derivative is positive before -4, negative between -4 and 3, and positive after 3. Classify the two critical points.
+	- yeah...... no.
+	- I've got two points of critical something, that's for sure.
+	- what if i just wait here for the next hour in protest.
+	[more rustling pages]
+	Question 15\: A circle has radius 4 increasing at 3 units per second. How fast is area increasing?
+	- three by four... isn't that a wood[br]size? like wood comes in that size.
+	- time is kinda a circle if you think about it.
+	- i should doodle more often, this is relaxing.
+	[even more rustling pages]
+	Question 30\: Solve dy over dx=1y with y(0)=5.
+	- TWO by FOur. that's the wood thing.
+	- I've totally done this exam before.
+	- yeah, I got nothing.
+	[background scene="res://Scenes/Cutscenes/Hallway_To_Scale.tscn" fade="0.5"]
+	join Barb lefter [animation="Fade In" z_index="1"]
+	join Juniper midleft [animation="Fade In" wait="true" mirrored="true"]
+	[wait time="0.2"]
+	join Lizzy righter [animation="Slide From Right" length="1.0" extra_data="show Mouth/Closed, hide Mouth/Default, show Eyes/Side"]
+	VO: I somehow did even worse.
+	VO: not that I paid attention the first time.
 	VO: that settles it.
 	VO: I have to be in some sort of pocket dimension where the same day is repeating over and over again.
+	update Barb [extra_data="show Eyes/Side"]
 	Barb: Finally, we’ve been waiting here for eons.
+	update Juniper [mirrored="true"]
 	VO: she totally said that last time!
 	Lizzy: okay, so, hypothetically,
-	Lizzy: if we were to be stuck in some sort of timeloop,
+	Lizzy: if we were to be stuck in some sort of time loop,
+	update Juniper [extra_data="show Eyes/Squint, show Brows/Confused, hide Brows/Default, show Mouth/Unamused, hide Mouth/Default"]
 	Lizzy: and this is just all,
 	Lizzy: hypothetical,
 	Barb: okay?
+	update Juniper [extra_data="hide Brows/Confused, show Brows/Default, hide Eyes/Squint, show Eyes/Side"]
 	Lizzy: how would you get yourself out of it?
-	Barb: usually there's a big bad trapping people in timeloops,
+	Barb: usually there's a big bad trapping people in time loops,
 	Barb: so I would go to the source and stop it.
 	Barb: super simple stuff actually.
 	Barb: like every show does it.
 	Lizzy: thoughts Juniper?
-	Juniper: a timeloop is most likely a case of deja vu.
+	update Juniper [extra_data="hide Eyes/Side"]
+	Juniper: a time loop?
+	Juniper: I think that's just called deja vu.
+	update Lizzy [extra_data="show Eyes/Wide front, show Brows/Up, hide Brows/Default"]
 	Lizzy: see, that's what Val said, but,
 	Barb: you talked to Valerie about this?
 	Barb: are you like writing a spec script or something?
+	update Lizzy [extra_data="hide Eyes/Wide front, show Brows/Down, hide Brows/Up, show Eyes/Side"]
 	Lizzy: I don't know what that means.
-	Noah: did someone say spec script.
+	Noah: did someone say...
+	join Noah (Animated) midright [animation="Slide From Right" length="1.0" wait="true"]
+	Noah: spec script.
 	Barb: of course you come crawling out of the woodwork as soon as we talk shop.
+	VO: spec... script... shop?
 	VO: maybe i've been transported to another planet actually.
 	Lizzy: Noah.
 	Lizzy: Tell me I’m not crazy and that today was yesterday.
-	Noah: ...
+	...
+	update Noah
 	Noah: Uh. Sorry, what do you want me to say?
-	VO: damnit, I thought more than anyone he'd be willing to back me up.	
+	VO: damnit, I thought more than anyone he'd be willing to back me up.
 	VO: This is just like the time I was in an alternate universe
 	VO: where I never got bit by the mayor
 	VO: and everyone was miserable because vampires were hanging out everywhere.
@@ -70,7 +121,7 @@ if {current_decision} == true:
 		Juniper: ...
 		VO: I should talk to Val, she’ll believe me! She’s got to.
 		Lizzy: I’ve gotta go.
-		update Noah [mirrored="true" extra_data="hide ArmL/Pocket, hide ArmR/Down, show ArmL/Down, show ArmL/Pointing"]
+		update Noah [mirrored="true" extra_data="hide ArmL/Pocket, hide ArmR/Down, show ArmL/Down, show ArmL/Pointing, hide Eyes/Side"]
 		Noah: Me too. Not for any suspicious reason or anything, this just feels like a natural conversation end point.
 		Barb: Why am I even friends with you??
 	
@@ -78,6 +129,7 @@ if {current_decision} == true:
 	- Find an elegant way to leave the conversation[br]without suspicion because what if[br]you’re actually being mind probed by Lady MacDeath[br]and she’s trying to learn valuable secrets?
 		Lizzy: I’m glad that we are good enough friends that I can leave a conversation without anyone thinking it’s weird.
 		Barb: ....
+		update Noah center [extra_data="hides Eyes/Side"]
 		Noah: You know, I wasn’t really thinking it was weird until you pointed it out.
 else:
 	Lizzy: ... why isn’t there zombies everywhere eating people?
@@ -85,7 +137,7 @@ else:
 	Lizzy: Uh. Yeah.
 	Lizzy: Also wait, exam? We already did an exam and it was terrible.
 	Lizzy: shouldn't we be graduating.
-	update Barb [extra_data="show Eyebrows/Up"]
+	update Barb [extra_data="show Brows/Up"]
 	Barb: Graduation’s tomorrow...?
 	Juniper: Are you feeling alright?
 	Lizzy: ...
@@ -96,8 +148,34 @@ else:
 	leave --All-- [animation="Fade Out"]
 	[background arg="#000000ff" fade="0.5" wait="true"]
 	[wait time="1.0"]
-	[one painful exam later]
-	[background arg="res://assets/Locations/Hallway_1.png" fade="0.5"]
+	You have two hours to complete the exam.
+	Once you're finished, make sure you put on your name at the top right.
+	remember to show your work!
+	Question 1\: A piecewise function has left branch 5x+1 for inputs below 4, and its right branch and function value both equal 21 at 4. Classify continuity at the target.
+	- uh.... what?
+	- piecewise... that would be a[br]good detective name.
+	- left branch. right branch.[br]what's next? middle branch?
+	Question 2\: Differentiate f(x)=(5x+1)^6.
+	- that clump of numbers sure is a mouthful.
+	- is it too late to get up and leave?
+	- how many questions does this exam have??
+		- forty-two??? ARE YOU kidding me??
+	[rustling pages]
+	Question 9\: A derivative is positive before -4, negative between -4 and 3, and positive after 3. Classify the two critical points.
+	- yeah...... no.
+	- I've got two points of critical something, that's for sure.
+	- what if i just wait here for the next hour in protest.
+	[more rustling pages]
+	Question 15\: A circle has radius 4 increasing at 3 units per second. How fast is area increasing?
+	- three by four... isn't that a wood[br]size? like wood comes in that size.
+	- time is kinda a circle if you think about it.
+	- i should doodle more often, this is relaxing.
+	[even more rustling pages]
+	Question 30\: Solve dy over dx=1y with y(0)=5.
+	- TWO by FOur. that's the wood thing.
+	- I've totally done this exam before.
+	- yeah, I got nothing.
+	[background scene="res://Scenes/Cutscenes/Hallway_To_Scale.tscn" fade="0.5"]
 	join Barb lefter [animation="Fade In" z_index="1"]
 	join Juniper midleft [animation="Fade In" wait="true" mirrored="true"]
 	[wait time="0.2"]
@@ -110,12 +188,16 @@ else:
 	Lizzy: We already took that test, right?
 	Juniper: Barb’s just being mean because she’s excited.
 	Lizzy: Like it was the same exact test we took yesterday?
+	update Juniper [extra_data="show Mouth/Unamused, hide Mouth/Default"]
 	Barb: What?
 	update Juniper [mirrored="true" extra_data="hide Eyes/Side"]
 	...
-	Lizzy: And you said that yesterday too.
+	Lizzy: You said that yesterday.
+	update Barb [extra_data="show Eyes/Side, show Eyes/Roll"]
 	Barb: “What” is a reflexive response to you at this point.
 	Lizzy: No, the eons thing.
+	update Barb [extra_data="hide Eyes/Roll"]
+	Lizzy: And you said that yesterday too.
 	Lizzy: I thought it was a bit much then too.
 	Barb: Are you high or something?
 	Lizzy: Honestly, I have no idea.
@@ -127,6 +209,7 @@ else:
 	Barb: Of course you’d be interested in doing recreational drugs.
 	update Noah [extra_data="hide ArmL/Out, show ArmL/Pocket"]
 	Barb: Your brain is already scrambled eggs.
+	update Barb [extra_data="hide Eyes/Side"]
 	Lizzy: Noah.
 	Lizzy: Tell me I’m not crazy and that today was yesterday.
 	Noah: ...

@@ -1,10 +1,12 @@
 [background arg="res://assets/Locations/Lizzy_Bedroom_Day.png" fade="2.0" wait="true"]
 [wait time="2.0"]
 audio "res://audio/Alarm and Click.mp3" [volume="-0.8"]
-[alarm blaring]
-join Lizzy (Animated) center [animation="Fade In" extra_data="hide Mouth/Default, show Mouth/Closed"]
+[alarm beeping]
+join Lizzy (Animated) center [animation="Fade In" extra_data="hide Mouth/Default, hide Eyes/Default, show Mouth/Closed, show Eyes/Half,  "]
 VO: Ugh. I so don’t want to get up.
-VO: Graduation is tomorrow, why the hell are they making us go to class? Not only go to class, but a math exam?
+VO: Graduation is tomorrow, why the hell are they making us go to class?
+update Lizzy [extra_data="show Brows/Down, hide Brows/Default"]
+VO: Not only go to class, but a math exam?
 VO: I’d take on ten times the amount of ghouls, vampires, zombies, evil scientists, frankensteins, and mutated fruit flies, over whatever calculus is.
 VO: Life would be so much easier if I could punch numbers.
 leave Lizzy [animation="Fade Out"]
@@ -13,75 +15,94 @@ join Lizzy (Animated) left [animation="Fade In" mirrored="true" move_time="0.5"]
 [background scene="res://Scenes/Diner/Diner_epilogue.tscn" fade="0.5"]
 [wait time="2.0"]
 join "Strike Ball" (POSTCARD delivered) center [animation="Slide From Right" length="2.3" wait="true"]
+update Lizzy [extra_data="show Eyes/Wide"]
 VO: Huh, what’s this?
 update "Strike Ball" (POSTCARDFRONT) center [animation="Bounce" fade="Fade Cross"]
 [wait_input]
 update "Strike Ball" (POSTCARDBACK) [animation="Bounce"]
 [wait_input]
+update Lizzy [extra_data="hide Eyes/Wide"]
 VO: I guess once you become a best selling author writing your own letters is small potatoes.
 leave "Strike Ball"
-VO: Well, time to fail this exam. Here goes nothing.
+VO: Well, Lizzy.
+VO: You've faced demons from hell.
+VO: How hard is one math exam going to be?
+VO: I'm gonna crush this!!
 leave Lizzy [animation="Fade Out"]
 [background arg="#000000ff" fade="0.5" wait="true"]
+You have two hours to complete the exam.
+Once you're finished, make sure you put on your name at the top right.
+remember to show your work!
+VO: Alright, question 1.
+VO: oh boy.
+VO: uh....
 [One horrible exam later...]
 [background scene="res://Scenes/Cutscenes/Hallway_To_Scale.tscn" fade="0.0"]
-join Barb (Animated) lefter [animation="Fade In" z_index="1"]
+join Barb (Animated) lefter [animation="Fade In" z_index="1" extra_data="show Eyes/Side"]
 join Juniper (Animated) midleft [animation="Fade In" wait="true" mirrored="true"]
 [wait time="0.2"]
 join Lizzy (Animated) righter [animation="Slide From Right" length="1.0"]
 VO: Wow I really beefed it on that.
-update Barb [animation="Bounce" length="0.3" repeat="3"]
+update Barb [animation="Bounce" length="0.3" repeat="3" extra_data="show Eyes/Roll"]
 
 Barb: Finally, we’ve been waiting here for eons.
 
 [wait time="0.2"]
-update Juniper [mirrored="false"]
+update Barb [extra_data="hide Eyes/Roll"]
+update Juniper [mirrored="true"]
 Juniper: Barb’s just being mean because she’s excited.
-
-Lizzy: What’s so important that you’re forcing us to stay at school longer than humanely possible.
 
 
 Barb: Guess what I got this morning?
 
 Lizzy: Uhhh.
-update Juniper [mirrored="true"]
+update Juniper [mirrored="true" extra_data="show Brows/Confused, hide Brows/Default"]
 
 Juniper: A good nights sleep? You need eight hours, you know.
 
-update Barb [animation="Shake X" length="1.0"]
+update Barb [animation="Shake X" length="1.0" extra_data="show Eyes/Closed, hide Eyes/Side"]
+update Juniper [extra_data="hide Brows/Confused, show Brows/Default"]
 
 Barb: No and no-
 
 Lizzy: I didn’t say anything, you can’t no nothing-
-update Barb [animation="Shake X" length="0.3"]
+update Barb [animation="Shake X" length="0.3" extra_data="hide Eyes/Closed, show Mouth/Smile, show Eyes/Default, show Eyes/Side"]
 
 Barb: My grad dress!!
 
 ...
 ...
-update Barb [animation="Shake X" length="0.3" repeat="3"]
+update Barb [animation="Shake X" length="0.3" repeat="3" extra_data="hide Mouth/Smile, hide Eyes/Side"]
 
 Barb: The one I ordered last year? To my exact measurements?
 Barb: It’s all I’ve been talking about for the past week!
 
-update Juniper [animation="Shake X" length="2.0"]
+update Juniper [animation="Shake X" length="2.0" extra_data="show Mouth/Unamused, hide Mouth/Default"]
 
 Juniper: Sorry, Babs.
 
-Lizzy: A lot has happened, and you say a bunch of stuff I don’t pay attention to.
+Lizzy: A lot's happened this past week,
+update Lizzy [extra_data="show Brows/Down, hide Brows/Default"]
+Lizzy: and you say a bunch of stuff I don’t pay attention to.
+update Lizzy [extra_data="show Eyes/Half, hide Eyes/Default"]
 
 Barb: Please tell me you’ve at least got your grad dresses.
+update Lizzy [extra_data="hide Eyes/Half, show Eyes/Default hide Brows/Down, show Brows/Default, hide Mouth/Default, show Mouth/2"]
+update Juniper [extra_data="show Mouth/Pursed, hide Mouth/Default, hide Mouth/Unamused"]
 
-Lizzy: ...
-Juniper: ...
+...
+...
+update Barb [extra_data="show Brows/Up, hide Brows/Default, show Eyes/Side"]
 
 Barb: I sent you both electronic mail!
+update Lizzy [extra_data="show Eyes/Side, show Mouth/Default, hide Mouth/2"]
 
 
 Lizzy: I’m going to be totally honest, I think my mom started marking your messages as spam since you sent so many.
 
 
 Barb: I expected this of Lizzy, but you too, Juniper? You’re psychic!
+update Juniper [mirrored="true" extra_data="show Eyes/Side, hide Mouth/Pursed, show Mouth/Default"]
 
 
 Juniper: It doesn't work like that.
@@ -93,18 +114,19 @@ Barb: Ugh, I swear when it doesn’t involve some sort of Mummy’s curse you tw
 Lizzy: Listen, I’d care a lot more about dress shopping if I wasn’t kicking demon ass on a regular basis.
 
 
-Barb: The grad dance is the single most important nights of our entire lives!
+Barb: The grad dance is the single most important night of our entire lives!
 
 Juniper: It really isn’t, but okay.
 
 Barb: If it doesn’t go picture perfectly I’m disowning all of you.
 
-join Noah (Animated) righter [animation="Slide From Right" wait="true" mirrored="true"]
+join Noah (Animated) righter [animation="Slide From Right" wait="true" mirrored="true" extra_data="Show ArmR/Pointing, hide ArmR/Down"]
 update Lizzy midright [mirrored="true" move_time="0.3"]
+update Barb [extra_data="hide Brows/Up, show Brows/Default"]
 
 Noah: Heeey laaadies, did I hear something about grad?
 
-update Juniper [mirrored="false"]
+update Juniper [mirrored="false" extra_data="hide Eyes/Side"]
 Juniper: Please never say ladies like that ever again.
 
 Noah: Yeah, I don’t know why I went with that.

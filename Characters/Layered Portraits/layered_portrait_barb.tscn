@@ -221,9 +221,11 @@ autoplay = "default"
 frame_progress = 0.5028882
 
 [node name="Blinking" type="AnimatedSprite2D" parent="." unique_id=1057327873]
+visible = false
 sprite_frames = SubResource("SpriteFrames_vgl7g")
 animation = &"Barb blinking new"
 autoplay = "Barb blinking new"
+frame_progress = 0.472402
 
 [node name="Brows" type="Node2D" parent="." unique_id=803673613]
 

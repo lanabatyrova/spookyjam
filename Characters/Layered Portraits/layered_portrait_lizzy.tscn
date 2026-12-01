@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://cmxneshqqrhno" path="res://sprites/Lizzy/Lizzy_Sleeve_Other.png" id="5_5jacm"]
 [ext_resource type="Texture2D" uid="uid://bybsgqxrs32ed" path="res://sprites/Lizzy/Expressions/Lizzy_Default_BlinkingV2.png" id="6_h8l7s"]
 [ext_resource type="Texture2D" uid="uid://cmtrjdhwjluqs" path="res://sprites/Lizzy/Lizzy_Legs_lower.png" id="6_rofko"]
+[ext_resource type="Texture2D" uid="uid://dq4xppo4bqtdu" path="res://sprites/Lizzy/Face/Lizzy_jacket_behind.png" id="6_yapj0"]
 [ext_resource type="Texture2D" uid="uid://7ipawv1e657e" path="res://sprites/Lizzy/Lizzy_Legs.png" id="7_i6l37"]
 [ext_resource type="Texture2D" uid="uid://dy4133pi3veuy" path="res://sprites/Lizzy/Face/Lizzy face.png" id="8_4bbvm"]
 [ext_resource type="Texture2D" uid="uid://cjejo18sicgwr" path="res://sprites/Lizzy/Arms/IMG_6633.png" id="8_i0g2k"]
@@ -40,6 +41,7 @@
 [ext_resource type="Texture2D" uid="uid://dm8tkkofi0taf" path="res://sprites/Lizzy/Face/Lizzy Mouth Concerned.png" id="17_tewwe"]
 [ext_resource type="Texture2D" uid="uid://y1mjmir8up8" path="res://sprites/Lizzy/Face/lizzy brows down.png" id="18_483m5"]
 [ext_resource type="Texture2D" uid="uid://bon0xermhkfeo" path="res://sprites/Lizzy/Face/Lizzy mouth smile.png" id="21_ik7rx"]
+[ext_resource type="Texture2D" uid="uid://c1lo6ptmmkjub" path="res://sprites/Lizzy/Face/IMG_6637.png" id="22_gw0kc"]
 [ext_resource type="Texture2D" uid="uid://c2p0xxse8nn4t" path="res://sprites/Lizzy/Lizzy_arm_bare.png" id="38_cn111"]
 [ext_resource type="Texture2D" uid="uid://cl2hyrgsuinpg" path="res://sprites/Lizzy/Lizzy_Sleeve.png" id="39_rp1t1"]
 
@@ -196,6 +198,9 @@ texture = ExtResource("4_htgfi")
 [node name="Sleeve ripped" type="Sprite2D" parent="ArmL/Ripped" unique_id=1879808952]
 texture = ExtResource("5_5jacm")
 
+[node name="Behind jacket" type="Sprite2D" parent="." unique_id=1823306555]
+texture = ExtResource("6_yapj0")
+
 [node name="Body" type="Sprite2D" parent="." unique_id=421760626]
 texture = ExtResource("9_yapj0")
 
@@ -258,6 +263,10 @@ texture = ExtResource("14_2jfx6")
 [node name="Half side" type="Sprite2D" parent="Eyes" unique_id=1744438439]
 visible = false
 texture = ExtResource("15_ywo4b")
+
+[node name="Closed" type="Sprite2D" parent="Eyes" unique_id=537985237]
+visible = false
+texture = ExtResource("22_gw0kc")
 
 [node name="Mouth" type="Node2D" parent="." unique_id=2126886435]
 
