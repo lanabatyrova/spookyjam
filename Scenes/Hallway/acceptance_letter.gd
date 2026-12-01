@@ -14,9 +14,12 @@ func _on_pressed() -> void:
 	# Open item collection dialogue
 	# the letter will always be collectible if it's visible
 	Dialogic.VAR.set_variable("collected_item_name", "Acceptance Letter")
-	Dialogic.VAR.set_variable("collected_item_image", "res://Temp Assets/temp items/letter-8052497_1280-2988743124.png")
+	Dialogic.VAR.set_variable("collected_item_image", "res://assets/Items/Letter_Open.png")
 	Dialogic.start("res://Timelines/item_collected.dtl")
 	GameState.pick_up_item("acceptance_letter")
-	get_parent().update_day(get_parent().current_day)
 	await Dialogic.timeline_ended
 	Dialogic.start("res://Timelines/Loop 5/midpoint_5.dtl")
+	var emitted_signal
+	while (emitted_signal != "midpoint_updated"):
+		emitted_signal = await Dialogic.signal_event
+	get_parent().update_day(get_parent().current_day)
