@@ -19,7 +19,7 @@ offset_top = 556.0
 offset_right = 2000.0
 offset_bottom = 1127.0
 scale = Vector2(0.5778584, 0.15954445)
-texture_normal = ExtResource("3_cnwi2")
+texture_hover = ExtResource("3_cnwi2")
 
 [node name="Plaque" type="TextureButton" parent="." unique_id=1710769527]
 offset_left = 2.0

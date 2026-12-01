@@ -22,7 +22,9 @@ var item_collectible = {
 	"pocket_shakespeare": false,
 	"silver_nugget": false,
 	"pocket_watch": false,
-	"acceptance_letter": false
+	"acceptance_letter": false,
+	"fancy_hat": false,
+	"clown_wig": false
 }
 
 # Note: this currently includes both notes added on character pages

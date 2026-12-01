@@ -1,10 +1,8 @@
-[background scene="res://Scenes/Midpoint_Transition.tscn" fade="0.6"]
-[wait time="7.0"]
-[background arg="#000000ff" fade="0.5"]
-
-[leaves crunching]
-[gate opening]
 do GameState.reach_midpoint()
 [signal arg="midpoint_updated"]
 do SaveManager.auto_save()
-[background fade="0.4"]
+[background scene="res://Scenes/Midpoint_Transition.tscn" fade="0.6"]
+[wait time="5.0"]
+[leaves crunching]
+[gate opening]
+[background fade="5.0" wait="true"]

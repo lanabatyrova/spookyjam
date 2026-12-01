@@ -15,7 +15,7 @@ func _on_to_mine_street_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Mine Street Close.tscn")
 
 
-func _on_to_lake_pressed() -> void:
+func _on_lake_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Silver Lake.tscn")
 
 

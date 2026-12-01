@@ -20,24 +20,24 @@ offset_right = 2478.0
 offset_bottom = 1912.0
 rotation = -3.2125645
 scale = Vector2(0.15663022, -0.041074324)
-texture_normal = ExtResource("2_i3qat")
+texture_hover = ExtResource("2_i3qat")
 
 [node name="City Road" type="TextureButton" parent="." unique_id=249541770]
-offset_left = 849.99994
-offset_top = 360.0
-offset_right = 2850.0
-offset_bottom = 1914.0
-rotation = 3.2036192
-scale = Vector2(-0.12222128, -0.044895735)
-texture_normal = ExtResource("2_i3qat")
+offset_left = 537.0
+offset_top = 376.0
+offset_right = 2537.0
+offset_bottom = 1259.002
+rotation = 3.2511477
+scale = Vector2(-0.16732538, 0.10949479)
+texture_hover = ExtResource("3_u2sd0")
 
 [node name="Graveyard Way" type="TextureButton" parent="." unique_id=874095630]
-offset_left = 1.0000004
-offset_top = 570.0
-offset_right = 2001.0
-offset_bottom = 1141.0
-scale = Vector2(0.57505155, 0.13478214)
-texture_normal = ExtResource("3_u2sd0")
+offset_left = 29.000002
+offset_top = 525.00006
+offset_right = 2029.0
+offset_bottom = 1096.0
+scale = Vector2(0.57505155, 0.18277904)
+texture_hover = ExtResource("3_u2sd0")
 
 [connection signal="pressed" from="Mine Street" to="." method="_on_mine_street_pressed"]
 [connection signal="pressed" from="City Road" to="." method="_on_city_road_pressed"]
