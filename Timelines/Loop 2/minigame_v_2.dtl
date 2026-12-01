@@ -1,7 +1,7 @@
 do GameState.start_minigame()
 [background arg="res://assets/Locations/library_day1.png" fade="0.5"]
-join Valerie center [z_index="1"]
-join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="2"]
+join Valerie (Animated) center [z_index="3" fade="Fade Cross" fade_length="0.7"]
+join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="-1"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
 [wait time="1.5"]
 Lizzy: I have proof!
@@ -54,14 +54,28 @@ else:
 set {is_success} = false
 if {strikes_number} < 3.0:
 	jump Journal Select
-leave Minigame [animation="Slide Out Down"]
+leave Minigame [animation="Fade Out" length="1.0"]
+update Valerie left [move_time="0.5"]
 audio music - [fade="4.0"]
 Valerie: A time loop?
 Valerie: Now this is troubling...
+join Lizzy right [animation="Slide From Right"]
 Lizzy: This is what I've been dealing with.
 Valerie: Well, I'm sure we can figure this out together.
+Lizzy: Thank god! I really didn't want to do this alone.
+Lizzy: So what sort of time-loop-breaking-based wisdom do you have for me? Surely you've got some sort of book about this squirreled away somewhere.
+Valerie: Hmm... I'd have to really dig. As I've said, time loops are quite rare.
+Valerie: But I'll start researching right away.
+Lizzy: Good. For all we know you'll get reset again tomorrow and you'll have to start all over.
+Valerie: Well, at least you know how to convince me now.
+VO: Ugh. It'll be really annoying to have to do all that again. Oh well.
+Lizzy: Alright, you do your research thing, and call me if you find anything. I'm going to go do something less boring.
+Valerie: Why do I get the feeling this something is going to be ill advised.
+Lizzy: No idea what you're talking about!
 do GameState.end_minigame()
-leave --All-- [animation="Fade Out" length="0.2"]
+update Lizzy [mirrored="true"]
+leave Lizzy [animation="Slide To Right"]
+leave --All-- [animation="Fade Out" length="1.5"]
 [background arg="#000000ff" fade="1.5" wait="true"]
 [wait time="1.0"]
 jump pre-midpoint_2/

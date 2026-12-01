@@ -34,7 +34,8 @@ func morning_branch():
 					var emitted_signal
 					while (emitted_signal != "midpoint_updated"):
 						emitted_signal = await Dialogic.signal_event
-					get_parent().get_parent().update_day(GameState.current_day)
+					get_tree().change_scene_to_file("res://Scenes/Transition Locations/School_Outside.tscn")
+					
 				else:
 					Dialogic.start("res://Timelines/not_ready_vo.dtl")
 		3:
