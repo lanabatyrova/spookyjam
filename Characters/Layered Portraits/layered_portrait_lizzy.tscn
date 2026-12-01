@@ -20,14 +20,18 @@
 [ext_resource type="Texture2D" uid="uid://ccp047hy2by2d" path="res://sprites/Lizzy/Face/lizzy eyebrows default.png" id="10_x32y8"]
 [ext_resource type="Texture2D" uid="uid://c7ab1yng7y0nn" path="res://sprites/Lizzy/Arms/IMG_6629.png" id="10_y6hdl"]
 [ext_resource type="Texture2D" uid="uid://cf8vxc0hskph2" path="res://sprites/Lizzy/Arms/IMG_6627.png" id="11_5qit2"]
+[ext_resource type="Texture2D" uid="uid://dpceubyh3uqu6" path="res://sprites/Lizzy/Grad/Lizzy_Grad_Arm2.png" id="11_i6l37"]
 [ext_resource type="Texture2D" uid="uid://dyxb28h5j7pjq" path="res://sprites/Lizzy/Lizzy Base.png" id="11_o3wn8"]
 [ext_resource type="Texture2D" uid="uid://ctl2rq8umgi8" path="res://sprites/Lizzy/Face/Lizzy Eyes Wide Side.png" id="11_tewwe"]
 [ext_resource type="Texture2D" uid="uid://bo7mtuf280d5" path="res://sprites/Lizzy/Expressions/IMG_6638.png" id="12_bjti3"]
 [ext_resource type="Texture2D" uid="uid://ci41a5ge4ciyf" path="res://sprites/Lizzy/Face/Lizzy Eyes Wide Stare.png" id="12_eoduw"]
+[ext_resource type="Texture2D" uid="uid://bbsfl383xp3mm" path="res://sprites/Lizzy/Grad/Lizzy_Grad_Body.png" id="12_gw0kc"]
 [ext_resource type="Texture2D" uid="uid://b8aoghndd370o" path="res://sprites/Lizzy/Face/Lizzy_Default_BlinkingV3.png" id="12_masa2"]
 [ext_resource type="Texture2D" uid="uid://bs6gywi1y8gko" path="res://sprites/Lizzy/Arms/IMG_6635.png" id="13_07xup"]
 [ext_resource type="Texture2D" uid="uid://dhe06xngsg6nw" path="res://sprites/Lizzy/Face/Lizzy Eyes Side.png" id="13_cwcio"]
+[ext_resource type="Texture2D" uid="uid://b21i3wqhloyiw" path="res://sprites/Lizzy/Grad/Lizzy_Grad_Arm1.png" id="13_yapj0"]
 [ext_resource type="Texture2D" uid="uid://drat2ai8n4jhy" path="res://sprites/Lizzy/Face/lizzy eyes half.png" id="14_2jfx6"]
+[ext_resource type="Texture2D" uid="uid://t37leg52ldg3" path="res://sprites/Lizzy/Grad/Lizzy_Grad_Head.png" id="14_6cbmr"]
 [ext_resource type="Texture2D" uid="uid://qpr4xjve1i4h" path="res://sprites/Lizzy/Arms/IMG_6636.png" id="14_o3wn8"]
 [ext_resource type="Texture2D" uid="uid://cm7rn34s6jlb6" path="res://sprites/Lizzy/Expressions/IMG_6637.png" id="15_masa2"]
 [ext_resource type="Texture2D" uid="uid://bte0p4pix3sdo" path="res://sprites/Lizzy/Face/Lizzy eyebrows up.png" id="15_qj4ia"]
@@ -38,42 +42,6 @@
 [ext_resource type="Texture2D" uid="uid://bon0xermhkfeo" path="res://sprites/Lizzy/Face/Lizzy mouth smile.png" id="21_ik7rx"]
 [ext_resource type="Texture2D" uid="uid://c2p0xxse8nn4t" path="res://sprites/Lizzy/Lizzy_arm_bare.png" id="38_cn111"]
 [ext_resource type="Texture2D" uid="uid://cl2hyrgsuinpg" path="res://sprites/Lizzy/Lizzy_Sleeve.png" id="39_rp1t1"]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
-animations = [{
-"frames": [{
-"duration": 7.0,
-"texture": ExtResource("2_wbbvf")
-}, {
-"duration": 0.5,
-"texture": ExtResource("3_3iq05")
-}],
-"loop": 1,
-"name": &"Lizzy Blinking",
-"speed": 2.0
-}, {
-"frames": [{
-"duration": 7.0,
-"texture": ExtResource("5_0ob1c")
-}, {
-"duration": 0.5,
-"texture": ExtResource("6_h8l7s")
-}],
-"loop": 1,
-"name": &"Lizzy Blinking 2",
-"speed": 2.0
-}, {
-"frames": [{
-"duration": 7.0,
-"texture": ExtResource("11_o3wn8")
-}, {
-"duration": 0.5,
-"texture": ExtResource("12_masa2")
-}],
-"loop": 1,
-"name": &"Lizzy Blinking 3",
-"speed": 2.0
-}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -172,6 +140,42 @@ _data = {
 &"RESET": SubResource("Animation_vgers")
 }
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
+animations = [{
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("2_wbbvf")
+}, {
+"duration": 0.5,
+"texture": ExtResource("3_3iq05")
+}],
+"loop": 1,
+"name": &"Lizzy Blinking",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("5_0ob1c")
+}, {
+"duration": 0.5,
+"texture": ExtResource("6_h8l7s")
+}],
+"loop": 1,
+"name": &"Lizzy Blinking 2",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("11_o3wn8")
+}, {
+"duration": 0.5,
+"texture": ExtResource("12_masa2")
+}],
+"loop": 1,
+"name": &"Lizzy Blinking 3",
+"speed": 2.0
+}]
+
 [node name="LayeredPortrait" type="CanvasGroup" unique_id=41093712]
 script = ExtResource("1_uubi5")
 
@@ -210,6 +214,21 @@ texture = ExtResource("10_6cbmr")
 
 [node name="Face" type="Sprite2D" parent="Face" unique_id=268756470]
 texture = ExtResource("8_4bbvm")
+
+[node name="Grad" type="Node2D" parent="." unique_id=10715375]
+visible = false
+
+[node name="Arm2" type="Sprite2D" parent="Grad" unique_id=945651896]
+texture = ExtResource("11_i6l37")
+
+[node name="Body" type="Sprite2D" parent="Grad" unique_id=247642281]
+texture = ExtResource("12_gw0kc")
+
+[node name="Arm1" type="Sprite2D" parent="Grad" unique_id=1101752324]
+texture = ExtResource("13_yapj0")
+
+[node name="Head" type="Sprite2D" parent="Grad" unique_id=494291352]
+texture = ExtResource("14_6cbmr")
 
 [node name="Eyes" type="Node2D" parent="." unique_id=1025889047]
 
@@ -252,11 +271,6 @@ texture = ExtResource("16_eoduw")
 [node name="2" type="Sprite2D" parent="Mouth" unique_id=916432295]
 visible = false
 texture = ExtResource("17_tewwe")
-
-[node name="Blinking" type="AnimatedSprite2D" parent="." unique_id=156494236]
-sprite_frames = SubResource("SpriteFrames_vgl7g")
-animation = &"Lizzy Blinking 3"
-autoplay = "Lizzy Blinking 3"
 
 [node name="Brows" type="Node2D" parent="." unique_id=1368327130]
 
@@ -303,6 +317,11 @@ autoplay = &"Lizzy_Talking"
 
 [node name="Layer2" type="Sprite2D" parent="Animated" unique_id=844451634]
 visible = false
+
+[node name="Blinking" type="AnimatedSprite2D" parent="." unique_id=156494236]
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"Lizzy Blinking 3"
+autoplay = "Lizzy Blinking 3"
 
 [node name="ArmsR" type="Node2D" parent="." unique_id=348337935]
 

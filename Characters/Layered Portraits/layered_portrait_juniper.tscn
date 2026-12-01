@@ -15,14 +15,18 @@
 [ext_resource type="Texture2D" uid="uid://derqeydbv77a7" path="res://sprites/Juniper/Juniper_Legs.png" id="6_p5cq4"]
 [ext_resource type="Texture2D" uid="uid://cu4noj7anbjoy" path="res://sprites/Juniper/Face/Juniper head.png" id="7_plvp6"]
 [ext_resource type="Texture2D" uid="uid://derkxg220sgre" path="res://sprites/Juniper/Face/Juniper eyes wide.png" id="7_yie6n"]
+[ext_resource type="Texture2D" uid="uid://lwee3sk4xo2a" path="res://sprites/Juniper/Grad/Juniper_Grad_Arm1.png" id="8_ahfpq"]
 [ext_resource type="Texture2D" uid="uid://c8v8dkiapxec" path="res://sprites/Juniper/Face/Juniper eyes wide side.png" id="8_efsu7"]
 [ext_resource type="Texture2D" uid="uid://ccprkhta7dmkg" path="res://sprites/Juniper/Arms/Juniper arm 1_L.png" id="8_p5cq4"]
 [ext_resource type="Texture2D" uid="uid://cu4wjfpcq4i1a" path="res://sprites/Juniper/Juniper_Torso.png" id="8_rt3dn"]
+[ext_resource type="Texture2D" uid="uid://b6pk81bkj0sbc" path="res://sprites/Juniper/Grad/Juniper_Grad_Feet.png" id="9_2mcyr"]
 [ext_resource type="Texture2D" uid="uid://bprffbu8fsumy" path="res://sprites/Juniper/Face/Juniper eyes wide front.png" id="9_i3js5"]
 [ext_resource type="Texture2D" uid="uid://ch3i23dv0qk03" path="res://sprites/Juniper/Arms/Juniper arm 3_L.png" id="9_shs6g"]
+[ext_resource type="Texture2D" uid="uid://bis5r8fa23g8i" path="res://sprites/Juniper/Grad/Juniper_Grad_Body.png" id="10_ayai4"]
 [ext_resource type="Texture2D" uid="uid://c8or16n2dr4xt" path="res://sprites/Juniper/Arms/Juniper arm 4_L.png" id="10_rt3dn"]
 [ext_resource type="Texture2D" uid="uid://dpqchj3ah361e" path="res://sprites/Juniper/Face/Juniper mouth default.png" id="11_0vjyg"]
 [ext_resource type="Texture2D" uid="uid://bgdpcdb2tf341" path="res://sprites/Juniper/Arms/Juniper arms crossed.png" id="11_6l2ou"]
+[ext_resource type="Texture2D" uid="uid://dohbajaxfaypq" path="res://sprites/Juniper/Grad/Juniper_Grad_Arm2.png" id="11_awhvm"]
 [ext_resource type="Texture2D" uid="uid://cxowkdrcpvofp" path="res://sprites/Juniper/Face/Juniper mouth angry.png" id="12_3d4w1"]
 [ext_resource type="Texture2D" uid="uid://vx8npm5qfrky" path="res://sprites/Juniper/Face/Juniper mouth smile.png" id="13_eo6xe"]
 [ext_resource type="Texture2D" uid="uid://deh5ffh35dp7t" path="res://sprites/Juniper/Face/Juniper mouth pursed.png" id="14_r5ono"]
@@ -121,6 +125,21 @@ texture = ExtResource("6_p5cq4")
 
 [node name="Body" type="Sprite2D" parent="Body" unique_id=270114375]
 texture = ExtResource("8_rt3dn")
+
+[node name="Grad" type="Node2D" parent="." unique_id=54483136]
+visible = false
+
+[node name="Arm1" type="Sprite2D" parent="Grad" unique_id=928785053]
+texture = ExtResource("8_ahfpq")
+
+[node name="Feet" type="Sprite2D" parent="Grad" unique_id=1404923593]
+texture = ExtResource("9_2mcyr")
+
+[node name="Body" type="Sprite2D" parent="Grad" unique_id=1609031843]
+texture = ExtResource("10_ayai4")
+
+[node name="Arm2" type="Sprite2D" parent="Grad" unique_id=628981645]
+texture = ExtResource("11_awhvm")
 
 [node name="Face" type="Node2D" parent="." unique_id=701126315]
 

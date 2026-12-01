@@ -2,8 +2,9 @@
 [background arg="res://Temp Assets/school dance 1.png" fade="1.0" wait="true"]
 join Barb right [mirrored="true" extra_data="hide ArmR, show Grad, hide Face, hide ArmL, hide Legs, hide Body, hide Hair, show Eyes,Side"]
 Barb: Sigh.
-join Lizzy center [mirrored="true" extra_data="show Eyes/Side"]
+join Lizzy center [mirrored="true" extra_data="show Eyes/Side, show Grad, hide ArmL, hide Legs, hide Jacket, hide ArmsR, hide Face"]
 Lizzy: why aren't you with your date, hot dave?
+update Barb [extra_data="show Eyes/Side"]
 Barb: hot dave and I had a falling out.
 Barb: now he's making out with average Jenny.
 Lizzy: what happened?
@@ -20,11 +21,13 @@ VO: i feel slightly less bad now
 	Lizzy: okay, since you're not doing anything.
 	Lizzy: care to have this dance?
 	Lizzy: they're playing my favourite song.
+	update Barb [extra_data="show Grad/Blush1"]
 	Barb: what are you doing?
 	Lizzy: asking to be your dance partner?
 	Barb: i, well, that's a bit-
 	Lizzy: oh, come on.
 	Lizzy: you aren't worried about people thinking it's romantic, are you?
+	update Barb [extra_data="show Grad/Blush2"]
 	Barb: no.
 	Barb: i just-
 	Barb: ugh. Fine.
@@ -35,8 +38,8 @@ VO: i feel slightly less bad now
 	[background arg="#000000ff" fade="0.5" wait="true"]
 	audio music "res://audio/Hall of the Mountain King.mp3"
 	[background arg="res://Temp Assets/school dance 3.png" fade="0.0"]
-	join Lizzy center
-	join Barb midleft
+	join Lizzy midright [extra_data="show Eyes/Side, show Grad, hide ArmL, hide Legs, hide Jacket, hide ArmsR, hide Face"]
+	join Barb midleft [extra_data="hide ArmR, show Grad, hide Face, hide ArmL, hide Legs, hide Body, hide Hair, show Eyes,Side, show Grad/Blush3"]
 	update Lizzy [animation="Tada" repeat_forever="true"]
 	update Barb [animation="Tada" repeat_forever="true"]
 	[wait time="10.0"]
@@ -78,7 +81,7 @@ VO: i feel slightly less bad now
 	leave --All--
 [background arg="#000000ff" fade="0.5" wait="true"]
 [background arg="res://Temp Assets/school dance 2.png" fade="0.0"]
-join Lizzy (Close Up) right
+join Lizzy (Close Up) right [extra_data="show Eyes/Side, show Grad, hide ArmL, hide Legs, hide Jacket, hide ArmsR, hide Face"]
 
 VO: i wonder where juniper is
 VO: i haven't seen her in a while.
@@ -100,8 +103,8 @@ leave --All-- [animation="Fade Out Down"]
 [background arg="#000000ff" fade="0.5" wait="true"]
 audio music "res://audio/Music/Water Prelude.mp3" [volume="-10.0"]
 [background scene="res://Scenes/Cutscenes/Final Shot.tscn" fade="0.0"]
-join Juniper left [mirrored="true"]
-join Lizzy center
+join Juniper left [mirrored="true" extra_data="show Grad, hide Arms_L, hide Body, hide Arms_R"]
+join Lizzy center [extra_data="show Eyes/Side, show Grad, hide ArmL, hide Legs, hide Jacket, hide ArmsR, hide Face"]
 
 
 
