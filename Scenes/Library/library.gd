@@ -19,6 +19,7 @@ func _process(delta: float) -> void:
 	pass
 
 func update_day(day: int):
+	print("Day Updating (lib)")
 	val.visible = day in [1,2,3,4,5,6] || day in [7] && !GameState.midpoint_reached
 	barb.visible = day in [4,5]  || day in [6,7] && !GameState.midpoint_reached
 	noah.visible = day in [5] || day in [4] && GameState.midpoint_reached || day in [6,7] && !GameState.midpoint_reached

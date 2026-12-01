@@ -1,6 +1,7 @@
 extends Node2D
 
 @onready var night = $Night
+@onready var barb = $BarbButton
 
 var current_day: int
 var is_night: bool
@@ -17,6 +18,7 @@ func _process(delta: float) -> void:
 	
 func update_day(day: int):
 	night.visible = is_night
+	barb.visible = day in [3] && GameState.midpoint_reached 
 
 func _on_downstairs_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Hallway/Hallway.tscn")

@@ -1,0 +1,7 @@
+[background scene="res://Scenes/Midpoint_Transition.tscn" fade="0.6"]
+[wait time="1.0"]
+do GameState.reach_midpoint()
+[signal arg="midpoint_updated"]
+do SaveManager.auto_save()
+[wait time="4.0"]
+[background fade="5.0" wait="true"]

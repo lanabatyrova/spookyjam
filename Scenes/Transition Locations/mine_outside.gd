@@ -25,7 +25,9 @@ func _on_mine_enter_pressed() -> void:
 		Dialogic.VAR.set_variable("interaction", "silver_mine")
 		Dialogic.start("res://Timelines/not_allowed.dtl")
 	else:
-		get_tree().change_scene_to_file("res://Scenes/Silver Mine/SilverMine.tscn")
+		Dialogic.start("res://Timelines/Loop 7/mine_j_7.dtl")
+		await Dialogic.timeline_ended
+		get_tree().change_scene_to_file("res://Scenes/Diner/Diner.tscn")
 
 func _on_to_mine_street_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Mine Street Far.tscn")

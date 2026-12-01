@@ -10,10 +10,8 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-
 func _on_to_mine_street_far_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Mine Street Far.tscn")
 
-
-func _on_to_city_road_pressed() -> void:
-	get_tree().change_scene_to_file("res://Scenes/Transition Locations/City Road.tscn")
+func _on_to_graveyard_junction_pressed() -> void:
+	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Graveyard Way Junction.tscn")

@@ -25,5 +25,7 @@ Lizzy: Please stop reminding me how old you are.
 update Lizzy
 VO: This is getting me no where.
 leave --All-- [animation="Fade Out Down"]
+do GameState..mark_characters_as_spoken(["dagger"])
+do GameState.learn_dialogue_fact("d_monologue_1")
 [background fade="0.5"]
 [signal arg="start_ambience"]

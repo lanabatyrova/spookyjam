@@ -15,7 +15,7 @@ func _process(delta: float) -> void:
 	pass
 
 func update_day(day: int, is_night):
-	night.visible = is_night
+	night.visible =  day in[1,2,3] && is_night
 
 func _on_boilerroom_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Basement/boiler_room.tscn")

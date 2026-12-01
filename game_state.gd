@@ -22,7 +22,9 @@ var item_collectible = {
 	"pocket_shakespeare": false,
 	"silver_nugget": false,
 	"pocket_watch": false,
-	"acceptance_letter": false
+	"acceptance_letter": false,
+	"fancy_hat": false,
+	"clown_wig": false
 }
 
 # Note: this currently includes both notes added on character pages
@@ -50,7 +52,10 @@ var facts = {
 var dialogue_facts = {
 	"example": false, #testing
 	"example_2": -1, #0 = burgers, 1 = fries, 2 = pizza
-	"v_car": false
+	"v_car": false,
+	"d_monologue_1": false,
+	 #can't think of a better place to put this and i'm tired. designed to keep the j and d MGs separate
+	"juniper_minigame_5_done": false
 }
 
 var objectives = {
@@ -88,8 +93,9 @@ var spoken_today = {
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:	
-	var current_file_name = SaveManager.save_files[0].trim_prefix("save_slot_").get_basename()
-	SaveManager.load_game(current_file_name)
+	if !SaveManager.save_files.is_empty():
+		var current_file_name = SaveManager.save_files[0].trim_prefix("save_slot_").get_basename()
+		SaveManager.load_game(current_file_name)
 	Dialogic.VAR.set_variable("cur_day", current_day)
 	print("Dialogic day = ", Dialogic.VAR.get_variable("cur_day"))
 	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
@@ -133,12 +139,14 @@ func load_save_data(data: Dictionary):
 
 func start_minigame():
 	print("Minigame Started!")
+	Dialogic.VAR.set_variable("strikes_number", 0)
 	print("Old convincers: ", MinigameManager.convincers)
 	MinigameManager.reset_convincers()
 	print("New convincers: ", MinigameManager.convincers)
 	is_minigame = true
 
 func end_minigame():
+	Dialogic.VAR.set_variable("strikes_number", 0)
 	MinigameManager.reset_convincers()
 	is_minigame = false
 	

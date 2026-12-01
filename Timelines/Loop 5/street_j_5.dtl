@@ -1,12 +1,12 @@
 join Juniper lefter [animation="Fade In" mirrored="true"]
-[background arg="res://assets/Locations/street night new.png" fade="0.5"]
-join Lizzy right [animation="Bounce In"]
+[background arg="res://assets/Locations/street night cropped.png" fade="0.5"]
+join Lizzy right [animation="Slide From Right"]
 Lizzy: Juniper, there you are.
 Lizzy: I’ve been looking all over for you.
-update Juniper [mirrored="false"]
+update Juniper [mirrored="true"]
 Juniper: Lizzy, I’ve been meaning to talk to you too.
 Lizzy: Listen, we’re stuck in a time loop and it’s all because Lady MacDeath wants to make me suffer or something,
 Juniper: ...
-leave Lizzy [animation="Slide To Right"]
+leave Lizzy [animation="Fade Out Down"]
 
 jump minigame_j_5/

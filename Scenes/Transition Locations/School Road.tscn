@@ -33,12 +33,13 @@ scale = Vector2(0.120001204, 0.2400012)
 texture_hover = ExtResource("3_8x2bt")
 
 [node name="To Silver Street" type="TextureButton" parent="." unique_id=1042117146]
-offset_left = 372.0
-offset_top = 391.00003
-offset_right = 2372.0
-offset_bottom = 962.0
-rotation = 1.5479838
-scale = Vector2(0.13200346, 0.32005143)
+offset_left = 297.0
+offset_top = 530.0
+offset_right = 2297.0
+offset_bottom = 1101.0
+scale = Vector2(0.317, 0.245)
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(0, -0.215)
 texture_hover = ExtResource("5_8x2bt")
 
 [node name="SchoolRoad" type="Sprite2D" parent="." unique_id=357480066]

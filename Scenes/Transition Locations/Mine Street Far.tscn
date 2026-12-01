@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d013glox86k2u"]
 
 [ext_resource type="Script" uid="uid://bub8vtl3q8rvl" path="res://Scenes/Transition Locations/mine_street_far.gd" id="1_7xdx8"]
+[ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="2_xt0wj"]
 [ext_resource type="Texture2D" uid="uid://dyklrokiwnsx0" path="res://assets/Locations/Mine/Mineway_Day.png" id="2_yoqi0"]
 [ext_resource type="Texture2D" uid="uid://f8inkwy37v4l" path="res://assets/Locations/Mine/MineWay_Night.png" id="3_6udja"]
 [ext_resource type="Texture2D" uid="uid://e1qu75qhabjt" path="res://assets/Locations/Mine/to mine button.png" id="4_7xdx8"]
@@ -32,6 +33,7 @@ texture_hover = ExtResource("4_7xdx8")
 texture_click_mask = ExtResource("5_33lk3")
 
 [node name="Lodge" type="TextureButton" parent="." unique_id=1558950605]
+visible = false
 offset_top = -2.0
 offset_right = 1920.0
 offset_bottom = 1078.0
@@ -46,3 +48,15 @@ offset_bottom = 1078.0
 scale = Vector2(0.6009167, 0.6009167)
 texture_hover = ExtResource("8_rc7mj")
 texture_click_mask = ExtResource("7_6udja")
+
+[node name="MineStreet" type="TextureButton" parent="." unique_id=508888698]
+offset_left = 394.0
+offset_top = 508.0
+offset_right = 2394.0
+offset_bottom = 1083.4983
+scale = Vector2(0.30519003, 0.22230628)
+texture_hover = ExtResource("2_xt0wj")
+
+[connection signal="pressed" from="Mine" to="." method="_on_to_mine_pressed"]
+[connection signal="pressed" from="Lake" to="." method="_on_lake_pressed"]
+[connection signal="pressed" from="MineStreet" to="." method="_on_to_mine_street_pressed"]

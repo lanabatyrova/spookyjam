@@ -34,6 +34,8 @@ func _on_pressed() -> void:
 		4:
 			if !GameState.spoken_today["juniper"]:
 				Dialogic.start("res://Timelines/Loop 4/hallway_j_4.dtl")
+				GameState.mark_characters_as_spoken(["juniper"])
+				get_parent().get_parent().update_day(GameState.current_day)
 		8:
 			if !GameState.spoken_today["juniper"]:
 				Dialogic.start("res://Timelines/Loop Epilogue/hallway_jnbv_epilogue.dtl")

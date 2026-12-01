@@ -5,9 +5,12 @@ join Lizzy (Close Up) righter [animation="Bounce In"]
 Dagger: Lizzy… a serendipitous entrance...
 update Dagger left [length="0.8" move_time="1.5"]
 Dagger: I was just observing the epitaphs on the tombstones--
-Lizzy: Yes, yes I know, I know.
-Lizzy: Death is the thing that separates loved ones, yadda yadda.
-Dagger: ...
+if {current_decision} == true:
+	Lizzy: Yes, yes I know, I know.
+	Lizzy: Death is the thing that separates loved ones, yadda yadda.
+else:
+	Lizzy: Dagger, I really don't have time for your monologuing right now.
+...
 Dagger: You seem somewhat perturbed.
 Lizzy: I’ve had to relive the same day like four times, so yeah, I’m a little annoyed.
 Lizzy: like the first time we had this conversation I felt a little bad, but now I’m like, whatever.

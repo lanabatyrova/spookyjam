@@ -21,6 +21,9 @@
 [ext_resource type="Texture2D" uid="uid://cxfjan4xcesx5" path="res://assets/Locations/Hover Doors/lost_found_hover.png" id="12_ktaeo"]
 [ext_resource type="BitMap" uid="uid://c7tiquv58c8q6" path="res://assets/Locations/Hover Doors/lost_found_nobelt - Copy.png" id="13_ktaeo"]
 [ext_resource type="Script" uid="uid://bnk43un6n8thw" path="res://Scenes/Hallway/lost_found.gd" id="14_ophm4"]
+[ext_resource type="Script" uid="uid://ckrdmsynysdyk" path="res://Scenes/Hallway/lost_found_no_belt.gd" id="15_2cxof"]
+[ext_resource type="Texture2D" uid="uid://bs0nvjexl8nu6" path="res://assets/Locations/Hover Doors/lost_found_nobelt.png" id="15_n0xpe"]
+[ext_resource type="Texture2D" uid="uid://53sxusbndvsg" path="res://assets/Locations/Hover Doors/lost and found hover.png" id="16_3hinq"]
 
 [node name="Node2D" type="Node2D" unique_id=1270136042]
 script = ExtResource("1_dulhp")
@@ -80,6 +83,17 @@ texture_hover = ExtResource("12_ktaeo")
 texture_click_mask = ExtResource("13_ktaeo")
 script = ExtResource("14_ophm4")
 
+[node name="LostFoundNoBelt" type="TextureButton" parent="." unique_id=395092698]
+offset_left = 88.00001
+offset_top = 252.0
+offset_right = 1210.0
+offset_bottom = 2252.0
+scale = Vector2(0.25544176, 0.25544176)
+texture_normal = ExtResource("15_n0xpe")
+texture_hover = ExtResource("16_3hinq")
+texture_click_mask = ExtResource("13_ktaeo")
+script = ExtResource("15_2cxof")
+
 [node name="Belt" type="TextureButton" parent="." unique_id=377350806]
 visible = false
 offset_left = 103.00001
@@ -110,5 +124,6 @@ texture_hover = ExtResource("12_dulhp")
 
 [connection signal="pressed" from="OfficeDay/Mr Bright" to="OfficeDay/Mr Bright" method="_on_pressed"]
 [connection signal="pressed" from="LostFound" to="LostFound" method="_on_pressed"]
+[connection signal="pressed" from="LostFoundNoBelt" to="LostFoundNoBelt" method="_on_pressed"]
 [connection signal="pressed" from="Belt" to="Belt" method="_on_pressed"]
 [connection signal="pressed" from="leave" to="." method="_on_leave_pressed"]

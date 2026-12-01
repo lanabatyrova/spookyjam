@@ -1,8 +1,8 @@
 [background arg="res://assets/Locations/school outside.png" fade="0.5" wait="true"]
 join Lizzy (Animated) right [mirrored="true"]
-join Barb (Animated) left
 
 Barb: Lizzy, wait.
+join Barb (Animated) left [animation="Slide From Left"]
 
 update Lizzy (Animated) [mirrored="true"]
 
@@ -159,8 +159,8 @@ Barb: ...
 
 Barb: whatever.
 Barb: it’s your funeral.
-leave --All-- [animation="Fade Out" length="0.3"]
+leave --All-- [animation="Fade Out" length="2.0"]
 
 
-[background arg="#000000ff" fade="5.0" wait="true"]
+[background arg="#000000ff" fade="2.0" wait="true"]
 jump midpoint_2/

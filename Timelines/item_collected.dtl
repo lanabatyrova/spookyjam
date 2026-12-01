@@ -1,4 +1,3 @@
-{collected_item_name}
 if {collected_item_name} == "Portable Sewing Kit":
 	VO: Man… Barb’s grad dress ended up being totaled. Maybe if she had this she could’ve done some last minute adjustments.
 	VO: I guess that’s one good thing about being in a time loop, third... or fourth or fifth time’s the charm.
@@ -16,9 +15,11 @@ elif {collected_item_name} == "Belt":
 elif {collected_item_name} == "Annotated Pocket Shakespeare":
 	VO: What in the world is this?
 elif {collected_item_name} == "Acceptance Letter":
-	join Item (Acceptance Letter Closed) center [animation="Fade In Up" wait="true"]
 	VO: VO\: Huh, Juniper isn’t here.
 	VO: Wait, what’s this.
+	join "Strike Ball" (Acceptance Letter Closed) center [animation="Fade In Up" wait="true"]
+	[wait_input]
+	update "Strike Ball" (Acceptance Letter open) [animation="Heartbeat"]
 	VO: An opened letter addressed to Juniper...? From Emmerdale.
 	VO: It’s probably her rejection letter.
 	VO: ...

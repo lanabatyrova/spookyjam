@@ -28,7 +28,7 @@ func _on_school_pressed() -> void:
 
 
 func update_day(day: int, is_night):
-	night.visible = is_night
+	night.visible =  day in[1,2,3] && is_night
 
 
 func _on_texture_button_pressed() -> void:

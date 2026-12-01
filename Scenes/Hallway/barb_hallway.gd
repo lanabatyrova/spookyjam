@@ -34,10 +34,10 @@ func _on_pressed() -> void:
 						Dialogic.start("res://Timelines/Loop 3/midpoint_3.dtl")
 						await Dialogic.timeline_ended
 						get_parent().get_parent().update_day(GameState.current_day)
-			elif is_convinceable():
-				Dialogic.start("res://Timelines/Loop 3/hallway_b_3.dtl")
-			else:
-				Dialogic.start("res://Timelines/not_ready_vo.dtl")
+			#elif is_convinceable():
+				#Dialogic.start("res://Timelines/Loop 3/hallway_b_3.dtl")
+			#else:
+				#Dialogic.start("res://Timelines/not_ready_vo.dtl")
 		8:
 			if !GameState.spoken_today["barb"]:
 				Dialogic.start("res://Timelines/Loop Epilogue/hallway_jnbv_epilogue.dtl")

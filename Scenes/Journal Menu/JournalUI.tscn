@@ -18,6 +18,11 @@
 [ext_resource type="Script" uid="uid://dryk6xouh5y0d" path="res://Scenes/Journal Menu/minigame_wrong_button.gd" id="11_qbbbw"]
 [ext_resource type="Texture2D" uid="uid://bc0qiealr1xqi" path="res://assets/Journal Overlays/close_x.png" id="14_46go2"]
 [ext_resource type="Texture2D" uid="uid://31ic8wksuf5u" path="res://assets/Journal Overlays/close_x_hover.png" id="15_g0eq8"]
+[ext_resource type="Texture2D" uid="uid://fr0578byryf1" path="res://assets/People/Barb_1.png" id="19_f6y2s"]
+[ext_resource type="Texture2D" uid="uid://cma3l10yvy1jg" path="res://assets/People/Barb_1_Hover.png" id="20_ct14t"]
+[ext_resource type="BitMap" uid="uid://c2ppsa32t31mx" path="res://assets/People/Barb_1_bitmap.png" id="21_wfjpg"]
+[ext_resource type="Script" uid="uid://dcp3dx2knhfih" path="res://Scenes/Hallway/barb_hallway.gd" id="22_yflon"]
+[ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="23_clic3"]
 
 [node name="JournalUi" type="Control" unique_id=1935407484]
 layout_mode = 3
@@ -89,6 +94,30 @@ scale = Vector2(0.874059, 0.83407784)
 text = "wrong"
 script = ExtResource("11_qbbbw")
 
+[node name="BarbButton" type="Node2D" parent="." unique_id=1081541568]
+position = Vector2(-9.1552734e-05, 0)
+
+[node name="BarbButton" type="TextureButton" parent="BarbButton" unique_id=1577278692]
+offset_left = 316.00012
+offset_top = 185.00002
+offset_right = 1115.0001
+offset_bottom = 1977.0
+scale = Vector2(0.2079453, 0.2079453)
+texture_normal = ExtResource("19_f6y2s")
+texture_hover = ExtResource("20_ct14t")
+texture_click_mask = ExtResource("21_wfjpg")
+script = ExtResource("22_yflon")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="BarbButton" unique_id=1021521537]
+position = Vector2(398.00003, 333)
+scale = Vector2(0.21943472, 0.2151177)
+sprite_frames = ExtResource("23_clic3")
+animation = &"Barb"
+autoplay = "Barb"
+frame = 1
+frame_progress = 0.3938357
+
 [connection signal="pressed" from="CanvasLayer/CloseButton" to="CanvasLayer/CloseButton" method="_on_pressed"]
 [connection signal="pressed" from="CanvasLayer/Minigame Test Button" to="CanvasLayer/Minigame Test Button" method="_on_pressed"]
 [connection signal="pressed" from="CanvasLayer/Minigame Wrong Button" to="CanvasLayer/Minigame Wrong Button" method="_on_pressed"]
+[connection signal="pressed" from="BarbButton/BarbButton" to="BarbButton/BarbButton" method="_on_pressed"]

@@ -18,7 +18,7 @@ func _update_hover_state():
 
 func _on_pressed() -> void:
 	if(GameState.is_minigame):
-		if(GameState.current_day == 5 || GameState.current_day == 6):
+		if(GameState.current_day == 5  && GameState.dialogue_facts["juniper_minigame_5_done"] || GameState.current_day == 6):
 			Dialogic.VAR.set_variable("is_success", true)
 			Dialogic.VAR.set_variable("current_item", "d_zombie_plan")
 			MinigameManager.use_convincer("info_5")
