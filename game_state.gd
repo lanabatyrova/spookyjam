@@ -52,7 +52,8 @@ var facts = {
 var dialogue_facts = {
 	"example": false, #testing
 	"example_2": -1, #0 = burgers, 1 = fries, 2 = pizza
-	"v_car": false
+	"v_car": false,
+	"d_monologue_1": false
 }
 
 var objectives = {

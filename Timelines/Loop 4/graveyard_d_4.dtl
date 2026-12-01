@@ -5,24 +5,28 @@ join Lizzy (Close Up) right [animation="Fade In"]
 Dagger: Lizzy… a serendipitous entrance...
 Lizzy: Yeah. Yeah.
 ...
-- I don't have time for this.
-	Lizzy: Save your wounded soul routine for someone who cares.
-- "I was just observing the epitaphs[br]on the tombstones that call this place home"
-	Lizzy: "and it struck me,"
-	...
-	- "how death is an inevitability..."
-		Lizzy: "for humanity..."
+if {current_decision} == true:
+	- I don't have time for this.
+		Lizzy: Save your wounded soul routine for someone who cares.
+	- "I was just observing the epitaphs[br]on the tombstones that call this place home"
+		Lizzy: "and it struck me,"
 		...
-		- "but for those cursed with cruel mistress"
-			Lizzy: "of immortality!"
-			Lizzy: "it rips loved ones from your arms and stakes you in the heart!"
+		- "how death is an inevitability..."
+			Lizzy: "for humanity..."
 			...
-	[wait time="1.0"]
-	Dagger: How did you—
-	Dagger: Have I said this before?
-	Lizzy: You really need to get new material.
-	...
+			- "but for those cursed with cruel mistress"
+				Lizzy: "of immortality!"
+				Lizzy: "it rips loved ones from your arms and stakes you in the heart!"
+				...
+		[wait time="1.0"]
+		Dagger: How did you—
+		Dagger: Have I said this before?
+		Lizzy: You really need to get new material.
+		...
+else:
+	Lizzy: Oh, save your wounded soul routine for someone who cares!
 [wait time="1.0"]
+...
 Dagger: is something on your mind?
 update Lizzy [animation="Bounce" mirrored="true"]
 Lizzy: You don't even know the half of it!

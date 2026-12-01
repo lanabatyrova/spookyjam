@@ -23,9 +23,11 @@ func _on_pressed() -> void:
 				Dialogic.start("res://Timelines/Loop 1/graveyard_d_1.dtl")
 		3:
 			if !GameState.spoken_today["dagger"]:
+				Dialogic.VAR.set_variable("current_decision", GameState.dialogue_facts["d_monologue_1"])
 				Dialogic.start("res://Timelines/Loop 3/graveyard_d_3.dtl")
 		4:
 			if !GameState.spoken_today["dagger"]:
+				Dialogic.VAR.set_variable("current_decision", GameState.dialogue_facts["d_monologue_1"])
 				Dialogic.start("res://Timelines/Loop 4/graveyard_d_4.dtl")
 		5:
 			if !GameState.spoken_today["dagger"]:
