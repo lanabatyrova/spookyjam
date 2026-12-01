@@ -1,6 +1,6 @@
 [background scene="res://Reversed_Opening.tscn" fade="0.0"]
 [wait time="0.5"]
-audio music "res://audio/Music/Lizzy Springs theme backwards 3.wav"
+audio music "res://audio/Music/Lizzy Springs theme backwards 3.wav" [loop="false"]
 [wait time="8.0"]
 [background arg="#000000ff" fade="0.0"]
 audio music -

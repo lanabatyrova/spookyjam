@@ -17,14 +17,13 @@
 script = ExtResource("1_q5pyb")
 
 [node name="Day" type="Sprite2D" parent="." unique_id=601241766]
-position = Vector2(580, 320)
-scale = Vector2(0.6055556, 0.6055556)
+position = Vector2(576, 324)
+scale = Vector2(0.6, 0.6)
 texture = ExtResource("1_q6fts")
 
 [node name="Night" type="Sprite2D" parent="." unique_id=485710094]
-visible = false
-position = Vector2(580, 320)
-scale = Vector2(0.6055556, 0.6055556)
+position = Vector2(576, 324)
+scale = Vector2(0.5999999, 0.6)
 texture = ExtResource("2_q5pyb")
 
 [node name="Counsellors" type="TextureButton" parent="." unique_id=1726713964]
@@ -53,8 +52,8 @@ offset_bottom = 1015.0
 texture_hover = ExtResource("8_wg5yp")
 
 [node name="BarbButton" type="Node2D" parent="." unique_id=1436488488]
-position = Vector2(-164.99998, 18.999998)
-scale = Vector2(0.8801743, 0.8801743)
+position = Vector2(-192, 31)
+scale = Vector2(0.7897687, 0.7897687)
 
 [node name="BarbButton" type="TextureButton" parent="BarbButton" unique_id=1994766829]
 offset_left = 316.00012
