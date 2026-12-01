@@ -44,7 +44,9 @@ func morning_branch():
 				await Dialogic.timeline_ended
 				if ProgressionTracker.is_requirement_met("3A"):
 					Dialogic.start("res://Timelines/Loop 3/midpoint_3.dtl")
-					await Dialogic.timeline_ended
+					var emitted_signal
+					while (emitted_signal != "midpoint_updated"):
+						emitted_signal = await Dialogic.signal_event
 					get_parent().get_parent().update_day(GameState.current_day)
 					
 		4:

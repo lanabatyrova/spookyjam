@@ -4,7 +4,6 @@ join Dagger (Close Up) left [animation="Fade In"]
 join Lizzy (Close Up) right [animation="Fade In"]
 Dagger: Lizzy… a serendipitous entrance...
 Lizzy: Yeah. Yeah.
-...
 if {current_decision} == true:
 	- I don't have time for this.
 		Lizzy: Save your wounded soul routine for someone who cares.
@@ -24,6 +23,7 @@ if {current_decision} == true:
 		Lizzy: You really need to get new material.
 		...
 else:
+	Dagger: I was just observing the epitaphs--
 	Lizzy: Oh, save your wounded soul routine for someone who cares!
 [wait time="1.0"]
 ...

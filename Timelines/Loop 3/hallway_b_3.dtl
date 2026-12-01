@@ -18,7 +18,7 @@ Barb: I don't know what I expected.
 update Barb [extra_data="hide Eyes/Roll"]
 Lizzy: I swear I'm telling the truth!
 leave --All-- [animation="Fade Out" length="0.3"]
-[wait time="0.3"]
+[wait time="0.5"]
 
 
 jump minigame_b_3/
