@@ -6,7 +6,12 @@
 [ext_resource type="Texture2D" uid="uid://drynu6vsd0b38" path="res://assets/Locations/Hover Doors/counselors door closed.png" id="3_cr4ki"]
 [ext_resource type="Texture2D" uid="uid://cxcwk8w2uorbf" path="res://assets/Locations/Hover Doors/counselors door hover.png" id="4_yo01e"]
 [ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="6_yo01e"]
+[ext_resource type="Texture2D" uid="uid://fr0578byryf1" path="res://assets/People/Barb_1.png" id="8_n28wb"]
 [ext_resource type="Texture2D" uid="uid://d4ngvknpa6v76" path="res://assets/Locations/Hover Doors/go up.png" id="8_wg5yp"]
+[ext_resource type="Texture2D" uid="uid://cma3l10yvy1jg" path="res://assets/People/Barb_1_Hover.png" id="9_3vefk"]
+[ext_resource type="BitMap" uid="uid://c2ppsa32t31mx" path="res://assets/People/Barb_1_bitmap.png" id="10_qamsl"]
+[ext_resource type="Script" uid="uid://bxj6m3aul0d27" path="res://Scenes/Transition Locations/barb_upstairs_button.gd" id="11_4t7yl"]
+[ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="12_k3cxv"]
 
 [node name="Node2D" type="Node2D" unique_id=1870836424]
 script = ExtResource("1_q5pyb")
@@ -47,5 +52,30 @@ offset_right = 2724.0
 offset_bottom = 1015.0
 texture_hover = ExtResource("8_wg5yp")
 
+[node name="BarbButton" type="Node2D" parent="." unique_id=1436488488]
+position = Vector2(-164.99998, 18.999998)
+scale = Vector2(0.8801743, 0.8801743)
+
+[node name="BarbButton" type="TextureButton" parent="BarbButton" unique_id=1994766829]
+offset_left = 316.00012
+offset_top = 185.00002
+offset_right = 1115.0001
+offset_bottom = 1977.0
+scale = Vector2(0.2079453, 0.2079453)
+texture_normal = ExtResource("8_n28wb")
+texture_hover = ExtResource("9_3vefk")
+texture_click_mask = ExtResource("10_qamsl")
+script = ExtResource("11_4t7yl")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="BarbButton" unique_id=1466633687]
+position = Vector2(398.00003, 333)
+scale = Vector2(0.21943472, 0.2151177)
+sprite_frames = ExtResource("12_k3cxv")
+animation = &"Barb"
+autoplay = "Barb"
+frame = 1
+frame_progress = 0.3938357
+
 [connection signal="pressed" from="Counsellors" to="." method="_on_counsellors_pressed"]
 [connection signal="pressed" from="Downstairs" to="." method="_on_downstairs_pressed"]
+[connection signal="pressed" from="BarbButton/BarbButton" to="BarbButton/BarbButton" method="_on_pressed"]
