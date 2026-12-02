@@ -1,11 +1,14 @@
 join Lizzy (Close Up) center [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5" wait="true"]
 VO: what the hell?
+audio ringtone "res://audio/Phone ringing sound.mp3"
 
 [phone ringing]
 
 
 Lizzy: Juniper!
+audio ringtone -
+audio "res://audio/Phone Close.mp3"
 update Lizzy midright [length="0.1" move_time="0.2"]
 join Juniper (Phone) left
 Juniper: Hey Lizzy. Sorry about...
@@ -18,19 +21,19 @@ Juniper: You have to trust me.
 Juniper: ...
 Juniper: Don’t you trust me, Lizzy?
 ...
-- No.
+- [VO] No.
 	...
-	- I want to trust her.
+	- [VO] I want to trust her.
 		...
-		- She's my best friend.
+		- [VO] She's my best friend.
 			...
-- Yes.
+- [VO] Yes.
 	...
-	- I do trust her.
+	- [VO] I do trust her.
 		...
-		- So why do i get the feeling....
+		- [VO] So why do i get the feeling....
 			...
-			- Something terrible is going on?
+			- [VO] Something terrible is going to happen?
 				...
 update Lizzy [mirrored="true"]
 Lizzy: I...
@@ -40,6 +43,7 @@ update Lizzy [mirrored="true" extra_data="hide Brows/Default, show Brows/Up"]
 Lizzy: Uh,
 Lizzy: Next time?
 Juniper: Goodbye, Lizzy.
+audio "res://audio/Phone Close.mp3"
 leave Juniper
 Lizzy: Juniper!
 update Lizzy center [extra_data="show Brows/Default, hide Brows/Up, hide Eyes/Side"]

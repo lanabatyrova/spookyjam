@@ -244,11 +244,11 @@ texture = ExtResource("9_eg12h")
 visible = false
 texture = ExtResource("10_c8rb0")
 
-[node name="Wide side" type="Sprite2D" parent="Eyes" unique_id=653079332]
+[node name="Wide_side" type="Sprite2D" parent="Eyes" unique_id=653079332]
 visible = false
 texture = ExtResource("11_tewwe")
 
-[node name="Wide front" type="Sprite2D" parent="Eyes" unique_id=30632058]
+[node name="Wide_front" type="Sprite2D" parent="Eyes" unique_id=30632058]
 visible = false
 texture = ExtResource("12_eoduw")
 
@@ -260,7 +260,7 @@ texture = ExtResource("13_cwcio")
 visible = false
 texture = ExtResource("14_2jfx6")
 
-[node name="Half side" type="Sprite2D" parent="Eyes" unique_id=1744438439]
+[node name="Half_side" type="Sprite2D" parent="Eyes" unique_id=1744438439]
 visible = false
 texture = ExtResource("15_ywo4b")
 

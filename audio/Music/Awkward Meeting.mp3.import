@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cpv5qeuol23m2"
+path="res://.godot/imported/Awkward Meeting.mp3-71217d05bb59584f5ba7974d498da8ee.mp3str"
+
+[deps]
+
+source_file="res://audio/Music/Awkward Meeting.mp3"
+dest_files=["res://.godot/imported/Awkward Meeting.mp3-71217d05bb59584f5ba7974d498da8ee.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

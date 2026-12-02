@@ -35,7 +35,41 @@
 [ext_resource type="Texture2D" uid="uid://ci6p7r5xcpbaj" path="res://sprites/Juniper/Face/Juniper brows confused.png" id="17_p5cq4"]
 [ext_resource type="Texture2D" uid="uid://dj5jjbilueoce" path="res://sprites/Juniper/Face/Juniper brows concerned.png" id="18_shs6g"]
 [ext_resource type="Texture2D" uid="uid://dh053qcp0md17" path="res://sprites/Juniper/Face/Juniper mouth unamused.png" id="22_r5ono"]
+[ext_resource type="Texture2D" uid="uid://jr4ty8sjqan8" path="res://sprites/Juniper/Face/Juniper eyes glowy.png" id="24_2mcyr"]
+[ext_resource type="Texture2D" uid="uid://dyk20326cuynk" path="res://sprites/Juniper/Crying/juniper crying 1.png" id="25_i3ni8"]
+[ext_resource type="Texture2D" uid="uid://6ss5gc0rshql" path="res://sprites/Juniper/Crying/juniper crying 2.png" id="26_pjle1"]
+[ext_resource type="Texture2D" uid="uid://dg5q4eu7sb6o2" path="res://sprites/Juniper/Crying/juniper crying 3.png" id="27_n110j"]
+[ext_resource type="Texture2D" uid="uid://dcqajvevknceo" path="res://sprites/Juniper/Crying/Juniper brows sad twitch1.png" id="28_n110j"]
+[ext_resource type="Texture2D" uid="uid://crdp0idqf83xi" path="res://sprites/Juniper/Crying/Juniper brows sad twitch2.png" id="29_2ao6s"]
 [ext_resource type="Texture2D" uid="uid://cpver5fea367c" path="res://sprites/Juniper/Face/Juniper hair front.png" id="29_ahfpq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_i3ni8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_pjle1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_n110j")
+}],
+"loop": 1,
+"name": &"crying",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_n110j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_2ao6s")
+}],
+"loop": 1,
+"name": &"eyebrows",
+"speed": 5.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -159,7 +193,7 @@ texture = ExtResource("9_shs6g")
 [node name="3" type="Sprite2D" parent="Arms_L" unique_id=865655662]
 texture = ExtResource("10_rt3dn")
 
-[node name="Arms crossed" type="Sprite2D" parent="." unique_id=1382518488]
+[node name="Arms_crossed" type="Sprite2D" parent="." unique_id=1382518488]
 visible = false
 texture = ExtResource("11_6l2ou")
 
@@ -191,6 +225,25 @@ texture = ExtResource("9_i3js5")
 [node name="Closed" type="Sprite2D" parent="Eyes" unique_id=1045552801]
 visible = false
 texture = ExtResource("4_pd1j0")
+
+[node name="Glowy" type="Sprite2D" parent="Eyes" unique_id=1892409373]
+visible = false
+texture = ExtResource("24_2mcyr")
+
+[node name="Crying" type="Node2D" parent="." unique_id=155346494]
+
+[node name="Tears" type="AnimatedSprite2D" parent="Crying" unique_id=1018028197]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5xotu")
+animation = &"crying"
+autoplay = "crying"
+frame_progress = 0.8187057
+
+[node name="Brows" type="AnimatedSprite2D" parent="Crying" unique_id=1283858336]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5xotu")
+animation = &"eyebrows"
+autoplay = "eyebrows"
 
 [node name="Mouth" type="Node2D" parent="." unique_id=666397480]
 

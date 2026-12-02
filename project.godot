@@ -59,6 +59,7 @@ directories/dch_directory={
 "etc": "res://Characters/etc.dch"
 }
 directories/dtl_directory={
+"CommunityCenter_1": "res://Timelines/Loop 1/CommunityCenter_1.dtl",
 "Credits": "res://Timelines/Loop Epilogue/Credits.dtl",
 "Grad Poster": "res://Scenes/Transition Locations/Grad Poster.dtl",
 "Noah_Basement": "res://Scenes/Basement/Noah_Basement.dtl",
@@ -70,6 +71,7 @@ directories/dtl_directory={
 "Testing Timeline": "res://Timelines/Testing Timeline.dtl",
 "Theme Song": "res://Scenes/Previously On/Theme Song.dtl",
 "basement_n_4": "res://Timelines/Loop 4/basement_n_4.dtl",
+"belt_inspection": "res://Timelines/belt_inspection.dtl",
 "corkboard": "res://Scenes/Hallway/Corkboard/corkboard.dtl",
 "diner_j_4": "res://Timelines/Loop 4/diner_j_4.dtl",
 "diner_jb_1": "res://Timelines/Loop 1/diner_jb_1.dtl",
@@ -161,6 +163,7 @@ directories/dtl_directory={
 "rewind": "res://Timelines/rewind.dtl",
 "scratch pad": "res://Timelines/Loop 7/scratch pad.dtl",
 "scratch_pad": "res://scratch_pad.dtl",
+"sewing_kit_inspection": "res://Timelines/sewing_kit_inspection.dtl",
 "street_j_5": "res://Timelines/Loop 5/street_j_5.dtl",
 "test_game_timeline": "res://Timelines/test/test_game_timeline.dtl",
 "test_timeline_d3": "res://Timelines/test/test_timeline_d3.dtl",
@@ -220,6 +223,12 @@ audio/channel_defaults={
 "volume": 0.0
 },
 "music": {
+"audio_bus": "",
+"fade_length": 0.0,
+"loop": true,
+"volume": 0.0
+},
+"ringtone": {
 "audio_bus": "",
 "fade_length": 0.0,
 "loop": true,

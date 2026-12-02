@@ -18,5 +18,5 @@ func _on_pressed() -> void:
 		GameState.inventory["sewing_kit"] = true
 		get_parent().update_day(get_parent().current_day)
 	else:
-		Dialogic.start("res://Timelines/unnecessary_item.dtl")
+		Dialogic.start("res://Timelines/sewing_kit_inspection.dtl")
 	

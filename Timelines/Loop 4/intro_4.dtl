@@ -6,6 +6,8 @@ audio "res://audio/Phone ringing sound.mp3"
 [phone ringing]
 [wait time="2.1"]
 VO: barb...?
+audio ringtone -
+audio "res://audio/Phone Close.mp3"
 join Barb (Phone) left
 update Lizzy midright [move_time="0.4"]
 

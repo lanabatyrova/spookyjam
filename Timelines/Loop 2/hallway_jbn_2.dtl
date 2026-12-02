@@ -11,7 +11,6 @@ Lizzy: Public Display of Affection?
 update Barb [animation="Tada" wait="true" mirrored="true" extra_data="show Face/Blush1"]
 Barb: Ugh, you know I didn’t mean that.
 
-
 Juniper: Just make sure you get back in time. You don’t want to miss it.
 
 do GameState.mark_characters_as_spoken(["barb", "noah", "juniper"])

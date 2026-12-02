@@ -6,14 +6,17 @@ if {collected_item_name} == "Portable Sewing Kit":
 elif {collected_item_name} == "Allergy Meds":
 	VO: Noah always forgets to bring his allergy meds to school... I should grab these just in case.
 elif {collected_item_name} == "Belt":
-	VO: Hmm, this is my belt.
 	VO: This would be great for Noah’s machine.
 	VO: ...
 	VO: A genuine leather belt…
 	VO: ...
 	VO: [sigh] It’s for the greater good.
 elif {collected_item_name} == "Annotated Pocket Shakespeare":
-	VO: What in the world is this?
+	VO: Huh. What's this?
+	VO: The Complete works of shakespeare?
+	VO: ...
+	VO: Wow, this this is heavily annotated.
+	VO: Not a casual fan.
 elif {collected_item_name} == "Acceptance Letter":
 	VO: VO\: Huh, Juniper isn’t here.
 	VO: Wait, what’s this.

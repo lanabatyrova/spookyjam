@@ -119,7 +119,7 @@ update Noah [animation="Bounce"]
 Noah: Real jobs are for chumps.
 Noah: I plan on being unemployed forever!!!!!!!
 Barb: Aren't you busy like, dying or something, hospital boy?
-Lizzy: I know defeating King Fear or whatever was supposedly an important step in defeating the vampire lords, but what am I supposed to do?
+Lizzy: I know defeating King Fear or what ever was supposedly an important step in defeating the vampire lords, but what am I supposed to do?
 Lizzy: Wait for them to come to me?
 Juniper: Hm. You can’t really send out an ad in the paper.
 Barb: Maybe you can ask your hot vampire boyfriend.
@@ -127,7 +127,7 @@ update Lizzy [animation="Bounce"]
 update Lizzy [animation="Shake X"]
 Lizzy: he’s not my boyfriend.
 update Barb [mirrored="false" extra_data="show Eyes/Roll"]
-Barb: Sure, whatever.
+Barb: Sure, what ever.
 Barb: What you do in your own time is your own business, we don’t care.
 update Barb [extra_data="hide Eyes/Roll"]
 Noah: It kinda sounds like you care.
@@ -143,7 +143,7 @@ update Lizzy [extra_data="show Eyes/Half, hide Eyes/Default"]
 Lizzy: he said something about werewolves and vampires not working out together and the vanished dramatically.
 Lizzy: It’s really hard to end a conversation on the high ground with that guy.
 Barb: So... he’s potentially available?
-update Lizzy [animation="Shake X" length="1.0" extra_data="hide Eyes/Half, show Eyes/Side"]
+update Lizzy [animation="Shake X" length="1.0" extra_data="hide Eyes/Half, show Eyes/Side" mirrored="false"]
 Lizzy: Ew. Don’t even think about it.
 Noah: Your last boyfriend ended up being a shapeshifter, Barb. I thought that would’ve thrown you off supernatural creatures.
 update Barb [animation="Bounce"]
@@ -195,7 +195,7 @@ Noah: I'll make sure there’s never a dull moment.
 update Lizzy [mirrored="true"]
 ....
 Juniper: I didn’t get into Emmerdale.
-update Lizzy [mirrored="false"]
+update Lizzy [mirrored="true"]
 update Barb [extra_data="show Brows/Up, hide Brows/Default"]
 …
 update Lizzy [animation="Bounce"]
@@ -250,9 +250,10 @@ Barb: Ugh. It’s so hard to chase your dreams.
 Barb: Us splitting up means that tomorrow is even more important!
 Barb: Juniper, please tell me you managed to get a better date than Noah.
 Noah: That's just being mean for no reason.
-Juniper: We're just going as friends, incase you were worried.
-Barb: I'm always worried for my friend's love life.
-Noah: Like you've got a better date than me. I'm the best.
+Juniper: We're going as just friends,
+Juniper: in case you were worried.
+Barb: I'm always worried.
+Noah: Like you've got a better date than me, Barb. I'm the best.
 Barb: I'm going with Dave.
 Barb: Yeah. Hot Dave.
 Lizzy: Isn't he in the year below us?
@@ -260,22 +261,20 @@ Barb: The pool is very limited so we all have to make compromises.
 Barb: His brother is totally cool to go with you, Lizzy.
 Lizzy: I'll pass...
 Barb: What ever.
-Lizzy: Speaking of, my mom offered to drive all of us tomorrow.
-Lizzy: To graduation not the dance.
-Lizzy: since they're in the same place.
-update Barb [animation="Bounce" mirrored="true"]
-Barb: I’m still taking my Limo.
+update Barb [animation="Bounce"]
+Barb: It doesn't really matter who I go to the dance with,
+Barb: I'll be securing my image by pulling up to the doors in my limo.
 Barb: My new dress isn't as glamorous so I’ll just have to make do in other ways.
-Noah: I’ll take that ride.
-Noah: Not the limo.
+Noah: I still don't know why you need to take a Limo.
+Noah: everything is within walking distance.
 Barb: You weren't invited anyway!
 update Noah [animation="Shake X"]
 Noah: Heywaitdon'thangup—
 leave Noah
 Barb: Men!
-Juniper: That's really nice of your mom.
-Lizzy: she felt bad abandonning me for a week to go relax in the tropics.
-Lizzy: and she wouldn't let me borrow the car.
+Lizzy: he has a point, Barb.
+Barb: Don't test me, Lizzy.
+VO: woof.
 leave --All-- [animation="Fade Out" length="0.4"]
 [background arg="#000000ff" fade="0.5" wait="true"]
 jump prologue_4/

@@ -58,7 +58,7 @@
 "image": "\"res://sprites/Lizzy/Lizzy_half_wolf.png\""
 },
 "mirror": false,
-"offset": Vector2(0, 0),
+"offset": Vector2(0, -20),
 "scale": 0.75,
 "scene": ""
 },

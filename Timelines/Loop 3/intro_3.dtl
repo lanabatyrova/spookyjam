@@ -1,11 +1,12 @@
 join Lizzy (Close Up) center [animation="Fade In"]
+audio music "res://audio/Music/bensound-troublingunknown.mp3" [fade="0.5" volume="-10.0"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5" wait="true"]
 Lizzy: -AaAAAAAAAAHHHHHHHHHH-
 ...
-update Lizzy (Close Up) center [length="2.0" wait="true" extra_data="show Loop3, hide Hips"]
+update Lizzy (Close Up) center [length="2.0" wait="true" extra_data="show Loop3, hide ArmsR, hide ArmL"]
 VO: My guts are still firmly inside of me, where they belong.
 VO: I guess that’s one of the advantages of being stuck in a time loop.
-update Lizzy [extra_data="hide Loop3, show Side"]
+update Lizzy [extra_data="hide Loop3, show ArmsR, show ArmL"]
 VO: Attacking Lady MacDeath directly won’t get me anywhere...
 VO: Well.
 VO: I’m out of ideas.
@@ -13,13 +14,15 @@ VO: I’m out of ideas.
 join "Strike Ball" (Shakespeare) midleft
 VO: Oh, hey, I still have this heavily annotated book.
 VO: Maybe I could ransom it.
-audio "res://audio/Phone ringing sound.mp3"
+audio ringtone "res://audio/Phone ringing sound.mp3"
 
 
 [PHONE RINGING]
 leave "Strike Ball"
 VO: Valerie’s calling me?
 VO: I didn't think she'd ever use her phone again after the thing with the phone ghost.
+audio ringtone -
+audio "res://audio/Phone Close.mp3"
 join Valerie (Phone) left
 update Lizzy midright [length="0.2" move_time="0.2"]
 Valerie: Elizabeth, it’s Valerie.
@@ -41,6 +44,8 @@ Lizzy: I'm not that good at coming up with new ideas.
 Valerie: Meet me in the library. I’m giving you permission to skip your final exam.
 leave Valerie [animation="Slide Out Down"]
 Lizzy: Oh, don’t worry, I don’t need your permission.
+[phone click]
+audio "res://audio/Phone Close.mp3"
 VO: ...
 VO: She hung up.
 VO: Her phone etiquette is terrible.

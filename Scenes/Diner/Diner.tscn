@@ -86,8 +86,8 @@ flip_h = true
 script = ExtResource("8_jhg32")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="BarbButton" unique_id=1489017567]
-position = Vector2(456.99997, 404.99997)
-scale = Vector2(0.21993922, 0.24352174)
+position = Vector2(452.00003, 401.00003)
+scale = Vector2(0.21032259, 0.2381176)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Barb"
 autoplay = "Barb"
@@ -127,8 +127,8 @@ texture_click_mask = ExtResource("7_cmmlo")
 script = ExtResource("6_7cxi7")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="JuniperButton" unique_id=2134687398]
-position = Vector2(270, 413)
-scale = Vector2(0.23280297, 0.24372162)
+position = Vector2(269, 413)
+scale = Vector2(0.22990374, 0.23909442)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Juniper"
 autoplay = "Juniper"

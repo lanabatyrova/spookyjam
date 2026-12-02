@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bwf0et55cy5e7"
+path="res://.godot/imported/Under Construction.mp3-4843434a2c8cf9da6351f1b759b0af60.mp3str"
+
+[deps]
+
+source_file="res://audio/Music/Under Construction.mp3"
+dest_files=["res://.godot/imported/Under Construction.mp3-4843434a2c8cf9da6351f1b759b0af60.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -2,9 +2,9 @@ do GameState.learn_fact("j_past_adventures")
 do GameState.start_minigame()
 audio music "res://audio/Character Sounds/main menu backtrack 2.wav" [volume="-5.0" loop="true"]
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="1.0" transition="Push Up"]
-join Juniper (Animated) left
-join Lizzy (Animated) right
-join Foreground (Tv Overlay Mm) center [animation="Fade In" length="0.8" wait="true" z_index="1"]
+join Juniper (Animated) left [extra_data="show Brows/Concerned, hide Brows/Default, show Mouth/Unamused, hide Mouth/Default, show Arms_L/1, hide Arms_L/3"]
+join Lizzy (Animated) right [extra_data="show Mouth/2, hide Mouth/Default, show Eyes/Side"]
+join "black screen" (Tv Overlay) center [animation="Fade In" length="0.8" wait="true" z_index="1"]
 [wait time="1.5"]
 VO: Come on, Lizzy. Everything has led to this.
 VO: She’s your best friend.
@@ -220,24 +220,23 @@ if {is_success} == true:
 		update Minigame (5c) center
 		Juniper: That's it.
 		Juniper: If you're going to continue interfering...
+		update Juniper [extra_data="show Eyes/Closed"]
 		Juniper: I have no choice but to stop you.
-		Barb: What does she mean by that?
+		update Juniper [extra_data="hide Eyes/Closed, show Eyes/Glowy"]
 		VO: uh oh.
 		VO: that doesn't sound good.
-		
+		Barb: um, anybody else see her eyes glowing?
 		join Foreground (Mine/1) midright [animation="Slide In Down"]
 		[background arg="#ffffffff" fade="0.0"]
 		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
 		update Foreground [animation="Tada" repeat="3"]
 		Lizzy: Juniper!!
-		
 		update Foreground (Mine/2) midright [animation="Tada" repeat="3" fade="Fade Cross"]
 		[background arg="#ffffffff" fade="0.0"]
 		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
 		Barb: She's going to kill us!
 		Noah: Relax, she's not going to kill us,
 		Noah: just trap us in this scary mine.
-		
 		update Foreground (Mine/3) midright [animation="Tada" fade="Fade Cross" fade_length="0.4" move_time="0.2"]
 		[background arg="#ffffffff" fade="0.0"]
 		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
@@ -247,13 +246,13 @@ if {is_success} == true:
 		update Foreground (Mine/4) midright [animation="Tada" length="0.7" repeat="6" fade="Fade Cross" fade_length="0.3"]
 		[background arg="#ffffffff" fade="0.0"]
 		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
-		<Empty Text Event>
 		VO: I need more power!
 		VO: Graaahhhh
 		[background arg="#ffffffff" fade="0.0"]
 		[background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5" wait="true"]
 		update Lizzy (Full Wolf)
 		[wolf howl]
+		[wait_input]
 		update Foreground (Mine/5) midright [animation="Tada" length="1.0" repeat="6" fade="Fade Cross" fade_length="0.6"]
 		leave Foreground [animation="Fade Out Down"]
 		update Lizzy [animation="Tada" repeat="3"]

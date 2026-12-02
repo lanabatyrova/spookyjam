@@ -1,12 +1,15 @@
+[background scene="res://Scenes/Midpoint_Transition.tscn" fade="0.0"]
+[wait time="6.0"]
 [background scene="res://Scenes/Cutscenes/Library_Talking.tscn" arg="res://assets/Locations/library_day1.png" fade="0.5"]
 join Valerie (Close Up) left [animation="Fade In"]
-join Lizzy (Close Up) right [animation="Fade In" wait="true"]
+join Lizzy (Close Up) right [animation="Fade In" wait="true" extra_data="show Eyes/Side"]
 Valerie: Ah, Elizabeth, how was your last day of highschool?
 Valerie: Some of the visiting students were grumbling about an exam?
 Lizzy: It was pretty brutal.
 Valerie: Hm. Well, academics will only get you so far in your, shall I say, career.
 Valerie: It was wise of you to focus on baseball.
 Valerie: Speaking of, I circled the most useful classes in the fax I sent you. History, naturally, is my most recommended.
+...
 update Lizzy [mirrored="true"]
 [wait time="2.0"]
 update Lizzy
@@ -21,82 +24,114 @@ Lizzy: Am I doomed to make every waking moment about killing some old dudes?
 Valerie: The vampire lords aren’t some old dudes.
 Valerie: They’re also old dudettes.
 Lizzy: You must’ve had dreams outside of prophecies and the keepers.
+..
 update Valerie [mirrored="true"]
 [wait time="2.0"]
-update Valerie [mirrored="false"]
-join "Strike Ball" (Watch) center [animation="Fade In Up"]
+update Valerie [mirrored="true"]
+join "Strike Ball" (Watch) midleft [animation="Fade In Up"]
 Valerie: This watch belonged to my great-great-grandmother, back when the Keep was first started.
-Valerie: The eldest of every generation inherits that responsibility. This watch is a symbol of the struggle between light and darkness,
-Valerie: And of course, helps me get to appointments on time.
+update Lizzy [mirrored="true"]
+Valerie: The eldest of every Keeper family generation inherits the responsibility of stopping the forces of evil.
+Valerie: This watch is a symbol of the struggle between light and darkness,
+Valerie: And of course, 
+Valerie: it helps me get to appointments on time.
 Valerie: Plus it’s been known to be quite lucky.
-update Lizzy [mirrored="false"]
 Lizzy: Yeah the watch is cool and all, but...
 Lizzy: Didn’t you want to do literally anything else?
 Valerie: Hm.
 leave "Strike Ball" [animation="Fade Out Down" length="0.3"]
-Valerie: ...
+...
 [wait time="1.0"]
 Valerie: No.
 update Lizzy [animation="Shake X"]
-Lizzy: So you’re entirely happy doing exactly what you’re doing and you’re going to do it for the rest of your life?
+Lizzy: So you’re happy doing exactly what you’re doing and doing it for the rest of your life?
+Valerie: If I'm correct in the meaning of that sentence,
 Valerie: Yes.
 update Lizzy [mirrored="true"]
 Lizzy: I don’t know why I bothered asking.
 update Valerie [mirrored="true"]
-Valerie: ...
-Valerie: There was a time in my life where I questioned what I was doing, if it was worth continuing my family’s duty.
+...
+Valerie: There was a time where I questioned my destiny.
+update Lizzy [mirrored="true"]
 Valerie: The Keep has it’s fair share of problems.
-update Valerie [mirrored="false"]
-Valerie: I believe it was my questioning that allowed me to break the rules and start working with you.
+update Valerie [mirrored="true"]
 Valerie: Originally I was sent to Vermilion to observe and if necessary, eliminate threats to humanity, at my discretion.
 update Lizzy [mirrored="false"]
 Lizzy: Uh... Thanks for not...
 Lizzy: killing me?
 update Valerie midleft [move_time="0.3"]
-Valerie: You’re doing so much good here, all of you, Juniper, Barb, and even Noah.
-Valerie: Without you and your friends, the Vermilion Event Horizon would have swallowed up half the country by now.
+Valerie: You’re doing so much good here,
+Valerie: all of you,
+Valerie: Juniper,
+Valerie: Barb.
+...
+Lizzy: and Noah?
+Valerie: and even Noah.
+Valerie: Without you and your friends,
+Valerie: the Vermilion Event Horizon would have infected half the country by now.
 update Lizzy [animation="Shake X" length="1.0" mirrored="false"]
-Lizzy: But what do I tell my parents? Sorry mom, I can’t go to Emmerdale because I have to stop Dracula from killing the president?
+Lizzy: But what do I tell my parents?
+Lizzy: Sorry mom, I can’t go to Emmerdale because I have to stop Dracula from killing the president?
 update Valerie left [move_time="0.3"]
-Valerie: I see. You’re worried about losing touch with everyone.
+Valerie: I see.
+Valerie: You’re worried about not going to Emmerdale,
+Valerie: and as a result, losing touch with everyone.
 update Lizzy [animation="Shake X" mirrored="true"]
-Lizzy: Not, but I guess that’s a little on my mind.
-Valerie: They care for you deeply, Elizabeth.
+Lizzy: I guess that’s a little on my mind.
+Valerie: Your friends care for you deeply, Elizabeth.
 Valerie: Juniper isn’t the type of person to abandon those she loves.
 Valerie: Barb is fiercely loyal
-Valerie: and Noah is enrolling in VCR’s arts program, so you’ll have a familiar face.
+Valerie: and Noah,
+Valerie: isn't he enrolling in VCR’s arts program?
+Valerie: you’ll have a familiar face.
 Lizzy: He's actually taking a gap year.
-Valerie: Hm.
+Valerie: Oh.
 Valerie: Really?
+Valerie: is that wise?
+Lizzy: he's following his heart.
 Valerie: He'll be in town at least.
-Valerie: Besides, situations like these are exactly why portable telephones and electronic mail was made—even if I disagree with the discarding of paper post.
-update Lizzy [animation="Bounce" repeat_forever="true" mirrored="false"]
+Valerie: Situations like these are exactly why portable telephones and electronic mail was invented,
+Valerie: even if I disagree with the discarding of paper post.
+update Lizzy [animation="Bounce" repeat_forever="true" mirrored="true"]
 Lizzy: But Emmerdale is half way across the United States!
-Lizzy: What if they need me. I can’t kill a vampire through the computer. Not yet anyway.
-Lizzy: What if some crazed frogman attacks Barb or Juniper sees a vision about impending doom and I’m too busy writing an essay about an old book nobody reads anymore—
+Lizzy: What if they need me.
+Lizzy: I can’t kill a vampire through the computer. Not yet anyway.
+Lizzy: What if some crazed frogman attacks Barb,
+Lizzy: or Juniper sees a vision about impending doom and I’m too busy writing an essay about an old book nobody reads anymore—
 update Valerie center [move_time="0.1"]
 [wait time="0.1"]
 update Lizzy [animation="Bounce"]
-Valerie: Lizzy!
-Valerie: Things are comfortable right now.
-Valerie: And I’m sure we could spend another two or three years operating exactly as we are now, hunting vampires, saving people...
+Valerie: Elizabeth!
+Valerie: You are comfortable right now.
+Valerie: And I’m sure we could spend another two or three years operating exactly as we are now,
+Valerie: going to school, hunting vampires, saving people...
 update Valerie left [move_time="0.5"]
 Valerie: but there wouldn’t be anything to challenge us.
-Valerie: We’d be stuck viewing the world through the lens of highschool student and a young, but experienced assistant librarian,
-Valerie: when it’s so much bigger than that.
-Lizzy: As soon as I’ve got the whole monster hunting thing figured out, I gotta refigure it all out again.
+Valerie: We’d be stuck viewing the world through the lens of highschool student and a young,
+Valerie: but experienced,
+Valerie: assistant librarian.
+Valerie: the world is so much bigger than that.
+Lizzy: Great.
+Lizzy: as soon as I got this whole monster hunting and werewolf thing figured out,
+Lizzy: somethings gotta go and change it up again.
+Lizzy: it took me long enough to adjust to moving here in the first place.
 Lizzy: This sucks!
+Valerie: Give yourself more credit.
 Valerie: You’re more capable than you think.
 join Juniper (Close Up) rightmost [animation="Slide From Right" mirrored="true"]
-Juniper: Lizzy, Barb’s locked herself in the school bathroom and won't come out.
+Juniper: Lizzy,
+Juniper: Barb’s locked herself in the school bathroom and won't come out.
 Juniper: You have to use your werewolf strength to bust down the door!
 update Lizzy [animation="Bounce" mirrored="true"]
 Lizzy: okay!
 Valerie: it would be best if you didn't damage school property.
 Valerie: Remember the school play?
+Valerie: we don't want too many questions we can't answer.
 update Lizzy [mirrored="false"]
-Lizzy: Oh, I'll be careful. Wink.
-Juniper: Did you just say wink?
+Lizzy: Oh, I'll be careful.
+Lizzy: Wink.
+Valerie: Did you just say wink?
+Lizzy: maybe.
 Valerie: Sigh.
 update Lizzy [mirrored="true"]
 update Juniper [mirrored="false"]
@@ -113,14 +148,15 @@ Juniper: Barb, I brought Lizzy.
 Juniper: She's going to rip the door down.
 Barb: WHAT!
 Barb: are you crazy?
-Lizzy: or am I sane enough to see how ridiculous it is to lock yourself in the first floor girls bathroom.
+Lizzy: or am I sane enough to see how ridiculous it is to lock yourself in the second floor girls bathroom.
 Lizzy: It's so gross in there.
-Barb: its where I belong.
+Juniper: what would Mr. Bright think?
+Barb: it's where I belong.
 Lizzy: juniper, why is she in there? She seems more humbled than usual.
 Juniper: i have no idea, she won't tell me.
 Lizzy: typical.
 Barb: just leave me to die.
-Lizzy: ...
+...
 Lizzy: is this because we didnt get dresses?
 Barb: DON'T say the D word.
 Lizzy: didn't?
@@ -136,14 +172,12 @@ Barb: dont laugh.
 Lizzy: i cant promise that.
 update Juniper [animation="Bounce"]
 Juniper: Lizzy.
-update Lizzy [mirrored="false"]
+
 Lizzy: fine, i wont laugh.
 Lizzy: Werewolf's honor.
-update Lizzy [mirrored="true"]
+
 Barb: okay.
 Barb: I'm coming out.
-Lizzy: finally amirite haha...
-Juniper: shhh
 [background arg="res://assets/Locations/Girls_Bathroom_Open.png" fade="0.5" wait="true"]
 join Barb (Close Up) midleft [animation="Fade In Up" length="3.0" wait="true"]
 join "Strike Ball" (Barb Ripped Dress) midleft [z_index="1"]
@@ -152,30 +186,41 @@ Lizzy: uh.. did a wild animal tear into that?
 update Barb [animation="Shake X" length="1.5" mirrored="true"]
 update "Strike Ball" (Barb Ripped Dress) midleft [z_index="1" mirrored="true"]
 Barb: i tried putting it on and.. it..
-barb: [sniff]
+Barb: [sniff]
 Juniper: i mean.
 Juniper: It's not so bad.
 update Lizzy [animation="Bounce"]
 Lizzy: are you kidding that things shredded motza!
 update Barb [mirrored="false"]
 leave "Strike Ball" [animation="Fade Out Down"]
-Barb: i might as well jump off a bridge now.
-Lizzy: Barb, you are the most capable person I know
+Barb: i might as well drown myself in a bath tub right freaking now.
+Lizzy: Barb, you are the most capable person I know.
+...
 Lizzy: when it comes to fashion.
-Lizzy: You could pull of a paper bag and make it look cute.
-Are you seriously telling me that you’re going to let a ruined dress mess up your entire grad dance?
+Juniper: You could pull of a paper bag and make it look cute.
+Lizzy: Are you seriously telling us you’re going to let a ruined dress mess up your entire grad dance?
 update Barb [mirrored="true"]
 Barb: Uh, yeah?
+Barb: this dress was half the reason I wanted to go.
+Barb: to show off it off!
 Lizzy: Well, the Barb I know, doesn’t give up.
-Juniper: You’ve got the most school spirit out of all of us.
+Lizzy: remember the time you almost exploded?
+Lizzy: did you give up then?
+Lizzy: even when all of us thought you were totally going to die?
+Barb: no.
+Barb: I didn't.
+Juniper: barb, you are a trendsetter.
 Juniper: Any dress would be lucky to have you wearing it.
 update Barb [mirrored="false"]
-Barb: ...
+...
 update Barb [mirrored="true"]
 Barb: I am pretty fashion forward.
-Lizzy: Yeah, yeah!
-Barb: Maybe I could pull something together.
-Barb: Or we could all go dress shopping together. Then we could all match.
+Lizzy: Yeah.
+Lizzy: yeah!
+Barb: I could probably pull something together.
+Barb: Or,
+Barb: ohmygosh,
+Barb: we could all go dress shopping together!
 Lizzy: uh, I don’t think I.. Um
 update Juniper [animation="Bounce"]
 Juniper: that sounds like a great idea.
@@ -183,7 +228,7 @@ update Lizzy [animation="Shake X" length="1.0"]
 Lizzy: [whisper] juniper??
 Juniper: [whisper] it’ll make her feel better.
 update Barb [mirrored="false"]
-Barb: okay, follow my lead. I don’t want you two embarassing me.
+Barb: okay, let me do the talking. I don’t want you two embarassing me.
 leave --All-- [animation="Fade Out"]
 [background arg="#000000ff" fade="0.5" wait="true"]
 

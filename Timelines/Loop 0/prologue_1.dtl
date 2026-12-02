@@ -1,6 +1,8 @@
 [background arg="res://assets/Locations/Lizzy_Bedroom_Day.png" fade="2.0" wait="true"]
 [wait time="2.0"]
 audio "res://audio/Alarm and Click.mp3" [volume="-0.8"]
+audio music "res://audio/Music/bensound-newdawn.mp3" [fade="0.8" volume="-10.0"]
+audio -
 [alarm beeping]
 join Lizzy (Animated) center [animation="Fade In" extra_data="hide Mouth/Default, hide Eyes/Default, show Mouth/Closed, show Eyes/Half,  "]
 VO: Ugh. I so don’t want to get up.
@@ -29,6 +31,7 @@ VO: You've faced demons from hell.
 VO: How hard is one math exam going to be?
 VO: I'm gonna crush this!!
 leave Lizzy [animation="Fade Out"]
+audio music "res://audio/Music/Giant Wyrm.mp3" [fade="0.6" volume="-10.0"]
 [background arg="#000000ff" fade="0.5" wait="true"]
 You have two hours to complete the exam.
 Once you're finished, make sure you put on your name at the top right.
@@ -38,6 +41,7 @@ VO: oh boy.
 VO: uh....
 [One horrible exam later...]
 [background scene="res://Scenes/Cutscenes/Hallway_To_Scale.tscn" fade="0.0"]
+audio music "res://audio/Music/Water Prelude.mp3" [volume="-15.0"]
 join Barb (Animated) lefter [animation="Fade In" z_index="1" extra_data="show Eyes/Side"]
 join Juniper (Animated) midleft [animation="Fade In" wait="true" mirrored="true"]
 [wait time="0.2"]
@@ -99,6 +103,7 @@ update Lizzy [extra_data="show Eyes/Side, show Mouth/Default, hide Mouth/2"]
 
 
 Lizzy: I’m going to be totally honest, I think my mom started marking your messages as spam since you sent so many.
+update Barb [extra_data="hide Brows/Up, show Brows/Default"]
 
 
 Barb: I expected this of Lizzy, but you too, Juniper? You’re psychic!
@@ -120,8 +125,8 @@ Juniper: It really isn’t, but okay.
 
 Barb: If it doesn’t go picture perfectly I’m disowning all of you.
 
-join Noah (Animated) righter [animation="Slide From Right" wait="true" mirrored="true" extra_data="Show ArmR/Pointing, hide ArmR/Down"]
-update Lizzy midright [mirrored="true" move_time="0.3"]
+join Noah (Animated) righter [animation="Slide From Right" wait="true" mirrored="true" extra_data="show ArmR/Pointing, hide ArmR/Down"]
+update Lizzy midright [mirrored="true" move_time="0.3" extra_data="hide Brows/Down"]
 update Barb [extra_data="hide Brows/Up, show Brows/Default"]
 
 Noah: Heeey laaadies, did I hear something about grad?
@@ -130,6 +135,7 @@ update Juniper [mirrored="false" extra_data="hide Eyes/Side"]
 Juniper: Please never say ladies like that ever again.
 
 Noah: Yeah, I don’t know why I went with that.
+update Noah [extra_data="hide ArmR/Pointing, show ArmR/Down"]
 
 
 Barb: Noah, you have your grad outfit picked out already, right?
@@ -162,21 +168,22 @@ Barb: I’m meeting Mona to go over the limo situation and by the time we meet b
 
 leave Barb [animation="Slide To Right" length="1.5" wait="true"]
 [wait time="0.5"]
-Noah: Wait, you guys are taking a limo to grad? Isn’t it just at the school?
+Noah: Wait, you guys are taking a limo to grad?
 Lizzy: We try not to ask too many questions.
-Juniper: She just wants tomorrow to be worth remembering. I can’t say I blame her optimistic spirit.
+Juniper: She just wants tomorrow to be worth remembering.
 Noah: Oh, it’ll be a night to remember...
 Noah: Now, if you’ll excuse me, I’ve got to go into the basement for no reason what-so-ever.
-update Noah [mirrored="false"]
+update Noah [mirrored="true"]
 leave Noah [animation="Slide To Right" length="0.3" wait="true"]
 [wait time="0.5"]
 update Lizzy [mirrored="false"]
 Lizzy: I guess we’ve gotta add finding dresses to our evening plans.
 Juniper: My mother probably has something we can borrow.
-Juniper: If not, we can make a statement by going in our regular clothes as a commentary on the unreasonable expectation for women to perform femininity.
+Juniper: If not, we can make a statement by going in our regular clothes,
+Juniper: as a commentary on the unreasonable expectation for women to perform femininity.
 Lizzy: Took the words right out of my mouth.
 Juniper: I’m going to go find Barb and makes sure she’s not too upset. Meet in the library in like an hour?
-Lizzy: Sounds good. Don’t go easier on her! Let her stew a bit! She could use it.
+Lizzy: Don’t go easier on her! Let her stew a bit!
 leave --All-- [animation="Fade Out" length="0.4"]
 [background arg="#000000ff" fade="0.5" wait="true"]
 jump prologue_2/

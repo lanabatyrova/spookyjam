@@ -5,10 +5,13 @@ VO: Dagger told me some pretty heavy stuff just now...
 VO: I’m not really sure what to do with that information,
 VO: Especially since he won’t remember telling me.
 VO: ...
+audio ringtone "res://audio/Phone ringing sound.mp3"
 
-[Cellphone ringing]
+[Phone ringing]
 update Lizzy midright [move_time="0.5"]
-join Noah (Phone) left [animation="Bounce In" length="1.0"]
+audio ringtone -
+audio "res://audio/Phone Close.mp3"
+join Noah (Phone) left [length="1.0"]
 Noah: Lizzy!
 update Noah [animation="Bounce" repeat="3"]
 Noah: Oh my god! The time loop is real!
@@ -23,6 +26,7 @@ Noah: Asking for a friend.
 Lizzy: What did you do.
 Noah: Oh, nothing too crazy.
 Noah: I gotta go real quick.
+audio "res://audio/Phone Close.mp3"
 
 [phone click]
 leave Noah [animation="Bounce Out" wait="true"]

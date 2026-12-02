@@ -67,7 +67,7 @@
 "image": ""
 },
 "mirror": true,
-"offset": Vector2(190, 50),
+"offset": Vector2(180, 53),
 "scale": 0.9,
 "scene": "res://Characters/Layered Portraits/layered_portrait_juniper.tscn"
 },
