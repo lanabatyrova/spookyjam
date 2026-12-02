@@ -7,13 +7,13 @@ VO: Be realistic, Lizzy. I probably just passed out and Dagger carried me home.
 VO: He always does that stupid romantic crap. I’ll have to chew him out for it later.
 VO: I better hurry to graduation before everyone dies from being eaten by zombies!
 leave Lizzy [animation="Fade Out"]
-[background arg="res://assets/Locations/diner_day.png" fade="0.5" wait="true"]
-join Item (Postcard Front) center
+[background arg="res://assets/Locations/Diner_Day_V2.png" fade="0.5" wait="true"]
+join "Strike Ball" (POSTCARD delivered) center
 VO: Wait...
 VO: This is the same postcard I got yesterday...
+update "Strike Ball" (POSTCARDFRONT)
 leave Postcard
-VO: Why would mom send an identical message?
 VO: Also wait, shouldn’t they be back by now?
 VO: Something weird is going on.
-VO: If I wasn’t used to dealing with weird things on an almost weekly schedule, I’d be concerned!
+VO: good thing I'm used to weird stuff happening on a weekly basis.
 [background fade="0.5"]

@@ -77,15 +77,16 @@ join "King Fear" center [animation="Slide In Up" length="0.7"]
 "King Fear": King Fear\: Tonight is the day you die Springs!! Now is the winter of your discontent!
 join Lizzy (Animated) rightmost [animation="Slide From Right" z_index="1"]
 Lizzy: Here goes nothing
+join "Strike Ball" (Strike Ball Mini) center [animation="Slide From Right" length="0.4" wait="true" mirrored="true"]
 update "King Fear" left [animation="Heartbeat" length="1.0"]
-[wait time="1.7"]
+leave "Strike Ball" [animation="Instant Out"]
+[wait time="0.5"]
 "King Fear": [aa=0.1]Urghh
-[wait time="1.8"]
 [wait time="1.3"]
 leave "King Fear" [animation="Slide Out Down" wait="true"]
 join "Lady MacDeath" leftmost
 "Lady MacDeath": My King! NOOOOO
-join Noah (Full Body) midright [animation="Fade In Up" length="0.2"]
+join Noah (Animated) midright [animation="Fade In Up" length="0.2"]
 [wait time="1.0"]
 Noah: Whoa, killer throw!
 leave --All-- [animation="Fade Out" length="0.4"]
@@ -95,12 +96,12 @@ join "Lady MacDeath" (FullBody LM) right [animation="Fade In"]
 join Dagger left [animation="Fade In" wait="true" mirrored="true"]
 "Lady MacDeath": Come now, Dagger. We have much work ahead if we are to deliver Elizabeth Springs to her retribution.
 update Dagger lefter [mirrored="false" move_time="0.5" move_ease="out"]
-Dagger: ...
+...
 leave --All-- [animation="Fade Out"]
 [wait time="0.5"]
 [background scene="res://Scenes/Cutscenes/Library_Talking.tscn" fade="0.5" wait="true"]
-join Lizzy center [animation="Zoom In"]
-Lizzy (Talking): So, what? I’ve got five more to go?
+join Lizzy (Close Up) center
+Lizzy: So, what? I’ve got five more to go?
 Lizzy: Piece of cake.
 [background arg="#000000ff" fade="0.5"]
 leave Lizzy [animation="Fade Out" wait="true"]

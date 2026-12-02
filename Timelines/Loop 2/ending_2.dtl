@@ -3,12 +3,6 @@ join Lizzy (Animated) center [animation="Fade In" length="0.9" extra_data="show 
 audio music "res://audio/Music/Celtic Impulse.mp3" [volume="-10.0"]
 VO: Alright, time to stop this thing once and for all.
 VO: I hope i'm not too late.
-update Lizzy [extra_data="show Eyes/Wide"]
-VO: Huh. What's this?
-VO: The Complete works of shakespeare?
-VO: ...
-VO: Wow, this this is heavily annotated.
-VO: Not a casual fan.
 join "Lady MacDeath" left [animation="Fade In" length="3.0" wait="true" extra_data="show Mouth/Smile wide, show Eyes/Side"]
 update Lizzy right [animation="Bounce" wait="true" extra_data="show Eyes/Side, hide Eyes/Wide"]
 "Lady MacDeath": Elizabeth Springs, how wonderful for you to make an appearance-
@@ -19,8 +13,8 @@ Lizzy: What?
 Lizzy: I just found it on the ground-
 update "Lady MacDeath" [extra_data="show Mouth/Smile wide, Show Arms/Up, hide Arms/Down, show Brows/Default, hide Brows/Up"]
 "Lady MacDeath": I will not let your vile lies poison my ears!
-Lizzy: Whatever. I didn't come here to talk about this book.
-Lizzy: It's time to put an end to your time loop plot! Im sick of doing the same math exam over and over again!
+Lizzy: What ever. I didn't come here to talk about this book.
+Lizzy: It's time to put an end to your time loop plot! I'm sick of doing the same math exam over and over again!
 update "Lady MacDeath" [extra_data="show Brows/Down, hide Brows/Default, show Arms/Down, hide Arms/Up"]
 "Lady MacDeath": Time.. loop?
 "Lady MacDeath": What in the hell are you speaking of child?
@@ -31,10 +25,13 @@ Lizzy: The time loop.
 Lizzy: I came here to foil your plan.
 update "Lady MacDeath" [extra_data="hide Brows/Down, show Brows/Default, hide Arms/Down, show Arms/Up, show Mouth/Smile wide"]
 "Lady MacDeath": Ohohoho… My plan is far from foiled furry foe, it has just begun!!
-"Lady MacDeath": By the power of this great sword, I banish you to bitter death!
 audio "res://audio/Sound Effects/daviddumaisaudio-super-long-unsheathing-sword-scrape-185436.mp3" [volume="-5.0"]
+join "Strike Ball" (Sword 1) midleft [animation="Slide In Down" z_index="-1"]
+"Lady MacDeath": By the power of this great sword, I banish you to bitter death!
 "Lady MacDeath": Have at ye.
 audio "res://audio/Sound Effects/olivia_parker-sword-demo-310500.mp3" [volume="-5.0"]
+update "Strike Ball" (Sword 2) midright [animation="Tada"]
+update "Strike Ball" (Sword 1)
 update "Lady MacDeath" center [animation="Bounce" length="1.0" wait="true"]
 update Lizzy rightmost [animation="Shake X" wait="true"]
 Lizzy: You'll never win!
@@ -45,10 +42,12 @@ VO: okay, I'm confused.
 VO: she's super determined to kill me with this sword-
 audio "res://audio/Sound Effects/universfield-sword-blade-slicing-flesh-352708.mp3" [volume="-10.0"]
 update "Lady MacDeath" right [animation="Tada" wait="true"]
+update "Strike Ball" (Sword 2) righter
+join  center
 update Lizzy [animation="Shake X" length="1.0" wait="true" repeat="2"]
 audio music "res://audio/Supernatural Radio A.mp3" [volume="-10.0"]
 Lizzy: Ough.....
-join Dagger left [animation="Slide From Left" wait="true" mirrored="true"]
+join Dagger left [animation="Slide From Left" wait="true" mirrored="true" extra_data="show Eyes/Side"]
 Dagger: Lizzy!!
 "Lady MacDeath": VICTORY!!!
 "Lady MacDeath": Now you will watch as your friends and family are devoured by zombies.
@@ -56,13 +55,11 @@ Dagger: Lizzy!!
 leave "Lady MacDeath" [animation="Fade Out" wait="true"]
 leave Dagger [animation="Fade Out" wait="true"]
 Lizzy: AhhHhHhhh
-leave Lizzy [animation="Fade Out Down" length="3.0" wait="true"]
+leave --All-- [animation="Fade Out Down" length="3.0"]
 [background arg="res://assets/to be continued.png" fade="2.0" wait="true"]
 [wait time="1.9"]
 [background arg="#000000ff" fade="2.0" wait="true"]
-[background fade="0.4"]
 do GameState.learn_fact("d_zombie_plan")
 do GameState.learn_fact("m_suspicion")
 do GameState.next_day()
-set {Interaction} = 3.0
 jump rewind/

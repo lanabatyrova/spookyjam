@@ -154,8 +154,8 @@ texture_click_mask = ExtResource("5_myi71")
 script = ExtResource("4_myi71")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="JuniperButton" unique_id=1183450353]
-position = Vector2(837, 359)
-scale = Vector2(0.24498194, 0.2484691)
+position = Vector2(836.00006, 359)
+scale = Vector2(0.24289526, 0.24376643)
 sprite_frames = ExtResource("20_r6jel")
 animation = &"Juniper"
 autoplay = "Juniper"

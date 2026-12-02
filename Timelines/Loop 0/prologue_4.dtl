@@ -1,31 +1,41 @@
-[later]
 [background arg="res://assets/Locations/street night new.png" fade="1.0"]
+audio music "res://audio/Character Sounds/main menu backtrack 1.wav" [fade="1.3" volume="-10.0" loop="true"]
+join Barb leftmost [animation="Fade In" mirrored="true"]
 join Juniper left [animation="Fade In" length="1.0" mirrored="true"]
-join Lizzy right [animation="Fade In" length="1.0" wait="true"]
-Lizzy: hey, Juniper. I am really sorry you didn’t get in. I know it meant a lot to you.
-update Juniper [mirrored="false"]
-Juniper: it’s okay, honestly. I’d rather be here with you and where I can help the most.
-Lizzy: The stuff I was saying earlier, about the prophecy, I’m mostly fine with it. You don’t have to worry about me or anything.
+join Lizzy right [animation="Fade In" length="1.0" extra_data="show Eyes/Side"]
+Barb: Bye.
+leave Barb [animation="Slide To Left"]
+
+VO: I should probably say something to Juniper before she leaves.
+Lizzy: hey, Juniper. I am really sorry you didn’t get into Emmerdale. I know it meant a lot to you.
+update Juniper [mirrored="true"]
+
+Juniper: it’s okay, honestly.
+Juniper: I’d rather be here with you and where I can help the most.
+Lizzy: The stuff I was saying earlier, about the prophecy,
+Lizzy: I’m mostly fine with it.
+Lizzy: You don’t have to worry about me.
 Juniper: I do.
-Juniper: And it’s okay.
 Juniper: If you’re taking care of everyone, who’s taking care of you?
-update Lizzy [mirrored="true"]
-Lizzy: ...
-update Lizzy [mirrored="false"]
+update Lizzy [mirrored="false" extra_data="hide Eyes/Side"]
+...
+update Lizzy [mirrored="false" extra_data="show Eyes/Side"]
 Lizzy: Yeah…
 Juniper: I’ll see you tomorrow.
 Lizzy: See you tomorrow.
+...
 update Juniper offleft [mirrored="true" move_time="2.0"]
 [wait time="2.0"]
 VO: man, I’m a terrible friend, celebrating Juniper’s misfortune.
-update Lizzy midright [move_time="0.5"]
+update Lizzy midright [move_time="0.5" extra_data="hide Eyes/Side, show Eyes/Wide"]
 VO: oh hey, she dropped something.
-join "Strike Ball" (Silver) center [animation="Slide In Up" length="0.6" wait="true"]
+join "Strike Ball" (Silver) midright [animation="Slide In Up" length="0.6" wait="true"]
 
 VO: this looks important. I better give it back to her.
-leave Item [animation="Fade Out Down" wait="true"]
-update Lizzy left [move_time="0.5"]
+leave "Strike Ball" [animation="Fade Out Down" wait="true"]
+update Lizzy left [move_time="0.5" extra_data="hide Eyes/Wide, show Eyes/Side"]
 Lizzy: Juniper!
+audio music "res://audio/Music/Love Song.mp3" [fade="1.2" volume="-10.0"]
 join Dagger lefter [animation="Slide From Left" mirrored="true"]
 update Lizzy right [animation="Bounce" move_time="0.2"]
 Dagger: Elizabeth.
@@ -66,6 +76,7 @@ leave Lizzy [animation="Slide To Left" length="1.0" wait="true"]
 leave --All-- [animation="Instant Out" length="0.1"]
 [background arg="#000000ff" fade="0.5" wait="true"]
 [wait time="1.0"]
+audio music "res://audio/Stay the Course.mp3" [fade="1.1" volume="-10.0"]
 [background arg="res://assets/Locations/graveyard_night.png" fade="0.5" wait="true"]
 join Lizzy (Half Wolf) center [animation="Slide From Left" length="1.0" mirrored="true"]
 
@@ -82,8 +93,9 @@ update Dagger [animation="Shake X" length="0.3" mirrored="true"]
 [evil laughter]
 update Lizzy [animation="Bounce"]
 Lizzy: I knew it. I knew she was behind this.
-join "Lady MacDeath" right [animation="Slide From Right" wait="true" mirrored="true"]
-update Dagger center [move_time="0.2"]
+join "Lady MacDeath" midright [animation="Slide From Right" wait="true" mirrored="true"]
+update Dagger midleft [move_time="0.2"]
+update Lizzy left [z_index="1" move_time="0.2"]
 "Lady MacDeath": Why hello Elizabeth Springs, what a pleasant surprise.
 "Lady MacDeath": Dagger my darling, you shouldn’t have.
 Lizzy: You did this on purpose?
@@ -111,7 +123,7 @@ do GameState.next_day()
 do SaveManager.auto_save()
 leave --All-- [animation="Fade Out" length="0.2"]
 [background arg="#000000ff" fade="0.2" wait="true"]
-[background arg="res://assets/to be continued.png" fade="7.0"]
+[background arg="res://assets/to be continued.png" fade="7.0" wait="true"]
 [wait time="1.0"]
 jump rewind/
 do

@@ -238,6 +238,7 @@ visible = false
 [node name="Talking" type="AnimatedSprite2D" parent="Animated" unique_id=825434253]
 sprite_frames = ExtResource("3_h8l3m")
 animation = &"Noah Default"
+autoplay = "Noah Default"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/Talking" unique_id=630356572]
 libraries/ = SubResource("AnimationLibrary_0w2nv")

@@ -67,12 +67,11 @@ texture_click_mask = ExtResource("10_qamsl")
 script = ExtResource("11_4t7yl")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="BarbButton" unique_id=1466633687]
-position = Vector2(398.00003, 333)
-scale = Vector2(0.21943472, 0.2151177)
+position = Vector2(395.05243, 331.7427)
+scale = Vector2(0.20724562, 0.21452944)
 sprite_frames = ExtResource("12_k3cxv")
 animation = &"Barb"
 autoplay = "Barb"
-frame = 1
 frame_progress = 0.3938357
 
 [connection signal="pressed" from="Counsellors" to="." method="_on_counsellors_pressed"]

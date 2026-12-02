@@ -1,16 +1,17 @@
+audio music "res://audio/Music/bensound-newdawn.mp3" [volume="-15.0"]
 join "black screen" center [animation="Instant In" z_index="5"]
 [background scene="res://Scenes/Lake/Lake_Night_Sitting.tscn" fade="0.0"]
 join background center
-join etc center [z_index="1"]
+join etc center [z_index="2"]
 join Foreground (Lake Sitting Overlay) center [animation="Instant In" z_index="4"]
-join Barb (L7_Sitting) right [animation="Instant In" z_index="2" extra_data="hide Legs/2, show Sitting, show Legs/3, hide Body, show Eyes/Side"]
-join Noah (L7_Sitting) right [animation="Instant In" z_index="1" extra_data="hide Body/Legs, show Body/Sitting"]
-join Lizzy (L7_Sitting) right [animation="Instant In" z_index="1" extra_data="hide Legs/Legs2, show Sitting, show Eyes/Side, show ArmL/Ripped, hide ArmL/1, show ArmsR/Ripped, hide ArmsR/1"]
-join Juniper (L7_Sitting) right [animation="Instant In" z_index="2" extra_data="hide Body/Legs, show Body/Sitting"]
+join Barb (L7_Sitting) right [animation="Instant In" z_index="2" extra_data="hide Legs/2, show Sitting, hide Legs, hide Body, show Sitting, show Eyes/Side"]
+join Noah (L7_Sitting) right [animation="Instant In" z_index="1" extra_data="hide Body/Legs"]
+join Lizzy (L7_Sitting) right [animation="Instant In" z_index="1" extra_data="hide Legs/Legs2, show Eyes/Side, show ArmL/Ripped, hide ArmL/1, show ArmsR/Ripped, hide ArmsR/1"]
+join Juniper (L7_Sitting) right [animation="Instant In" z_index="2" extra_data="hide Body/Legs"]
 join Valerie (L7_Sitting) right
-join Dagger (L7_Sitting) left [animation="Instant In" extra_data="hide Body/Legs, show Body/Sitting, show Eyes/Side"]
+join Dagger (L7_Sitting) left [animation="Instant In" z_index="1" extra_data="hide Body/Legs, show Eyes/Side"]
 join Knightmare (L7_Standing) left
-leave "black screen" [animation="Fade Out" length="0.6" wait="true"]
+leave "black screen" [animation="Fade Out" length="0.3" wait="true"]
 
 
 Noah: The lake was a great choice, Lizzy.
@@ -122,10 +123,38 @@ label C1
 	Lizzy: us being television characters non withstanding.
 	set {Choices.C_2} += 1.0
 	jump C1
+- Why didn't you tell you mom? | [if {Choices.C_3} == 0.0] [else="hide"]
+	Lizzy: she's clairvoyant too, righ?
+	Lizzy: couldn't she have helped you out?
+	Juniper: she's actually not clairvoyant anymore.
+	Juniper: not after having me.
+	Barb: what?
+	Juniper: my family's clairvoyancy is passed down to the first born child.
+	Juniper: by having me, she gave up her power.
+	Juniper: I couldn't ask her for help.
+	Juniper: I've already let her down too much.
+	Noah: what are you talking about?
+	Noah: your mom and dad are super proud of you dude.
+	Lizzy: yeah!
+	Lizzy: why wouldn't they be?
+	Lizzy: you help save the world!
+	Lizzy: or I guess,
+	Lizzy: television world.
+	VO: this is going to take some time getting used to.
+	Juniper: My mother feels I'm not using my gift to it's fullest potential.
+	Juniper: this would only make her more upset about it.
+	Valerie: Your mother is a reasonable woman, Juniper.
+	Valerie: i have no doubt the loss of her power took a toll on her...
+	Valerie: but she knew what having you would do.
+	Valerie: she made her choice.
+	Juniper: I guess so...
+	set {Choices.C_3} += 1.0
+	jump C1
 Noah: oh my god, barb!
 Barb: huh?
 set {Choices.C_1} = 0
 set {Choices.C_2} = 0
+set {Choices.C_3} = 0
 Noah: you achieved your dream.
 Noah: you're an actorrrrr.
 Barb: ugh, you're so...
@@ -297,5 +326,6 @@ Lizzy: and what ever happens... happens.
 ....
 Juniper: yeah. Okay.
 do GameState.next_day()
-join "black screen" center [animation="Fade In" length="2.1"]
+join "black screen" center [animation="Fade In" length="2.0" wait="true"]
 leave --All--
+jump Opening/

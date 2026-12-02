@@ -18,7 +18,7 @@
 [ext_resource type="Script" uid="uid://lrkki6l17hps" path="res://Scenes/Library/noah_library.gd" id="8_hi2wh"]
 [ext_resource type="BitMap" uid="uid://kkiegcjf5lvx" path="res://assets/People/Dagger_1_bitmap.png" id="9_re8ce"]
 [ext_resource type="Script" uid="uid://b0udjftf53w77" path="res://Scenes/Library/dagger_library.gd" id="10_bybqk"]
-[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="10_re8ce"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="10_re8ce"]
 [ext_resource type="Texture2D" uid="uid://o5cpumsbnc5y" path="res://assets/People/Noah_1.png" id="11_06v86"]
 [ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="11_t63kn"]
 [ext_resource type="Script" uid="uid://my8fu5o6jxvf" path="res://Scenes/Library/lady_library.gd" id="12_rjhi6"]
@@ -74,26 +74,26 @@ texture_hover = ExtResource("5_06v86")
 position = Vector2(137, 6)
 
 [node name="ValerieButton" type="TextureButton" parent="ValerieButton" unique_id=938164549]
-offset_left = 386.0
-offset_top = 178.0
-offset_right = 1142.0
-offset_bottom = 2183.0
-scale = Vector2(0.20878348, 0.20878348)
+offset_left = 373.0
+offset_top = 154.0
+offset_right = 1179.0
+offset_bottom = 2188.0
+scale = Vector2(0.223599, 0.223599)
 texture_normal = ExtResource("3_3kh1m")
 texture_hover = ExtResource("16_uc0od")
 texture_click_mask = ExtResource("17_1b55p")
 script = ExtResource("4_3kh1m")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="ValerieButton" unique_id=164693813]
-position = Vector2(463.99997, 388)
-scale = Vector2(0.21302685, 0.24351646)
+position = Vector2(463, 389)
+scale = Vector2(0.2254465, 0.23769242)
 sprite_frames = ExtResource("18_uc0od")
 animation = &"Val"
 autoplay = "Val"
 
 [node name="ValGlasses" type="Sprite2D" parent="ValerieButton" unique_id=1987201869]
-position = Vector2(464, 379)
-scale = Vector2(0.2179701, 0.22690135)
+position = Vector2(462.5643, 382.86963)
+scale = Vector2(0.22755724, 0.2266592)
 texture = ExtResource("15_1b55p")
 
 [node name="Knightmare" type="Node2D" parent="." unique_id=1354160869]
@@ -145,8 +145,8 @@ texture_click_mask = ExtResource("13_luw7s")
 script = ExtResource("8_hi2wh")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="NoahButton" unique_id=1336191423]
-position = Vector2(134, 387.00003)
-scale = Vector2(0.23446569, 0.23407252)
+position = Vector2(167, 396)
+scale = Vector2(0.21866028, 0.23232245)
 sprite_frames = ExtResource("18_uc0od")
 animation = &"Noah"
 autoplay = "Noah"
@@ -166,8 +166,8 @@ texture_click_mask = ExtResource("21_7pdhs")
 script = ExtResource("6_1rjaq")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="BarbButton" unique_id=1426607741]
-position = Vector2(276, 372)
-scale = Vector2(0.23278828, 0.23358172)
+position = Vector2(273, 369)
+scale = Vector2(0.2257213, 0.2300946)
 sprite_frames = ExtResource("18_uc0od")
 animation = &"Barb"
 autoplay = "Barb"

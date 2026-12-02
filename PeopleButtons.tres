@@ -24,11 +24,11 @@
 [resource]
 animations = [{
 "frames": [{
-"duration": 7.0,
-"texture": ExtResource("1_4g61k")
-}, {
 "duration": 0.5,
 "texture": ExtResource("2_ivhxd")
+}, {
+"duration": 7.0,
+"texture": ExtResource("1_4g61k")
 }],
 "loop": 1,
 "name": &"Barb",

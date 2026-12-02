@@ -1,35 +1,38 @@
 [background arg="#000000ff" fade="0.5"]
 audio music "res://audio/Character Sounds/main menu backtrack 1.wav"
-join Juniper (Animated) left [animation="Fade In" length="2.0"]
+join Juniper (Animated) left [animation="Fade In" length="2.0" extra_data="show Brows/Concerned, hide Brows/Default, show Mouth/Unamused, hide Mouth/Default, show Arms_L/1, hide Arms_L/3, show Eyes/Glowy"]
 join Lizzy (Full Wolf) right [animation="Fade In" length="2.0"]
 Lizzy: You mean so much to me Juniper, and to see you in pain like this...
-Juniper: ....
-update Juniper [animation="Shake X" length="1.0" wait="true"]
+....
+update Juniper [animation="Shake X" length="1.0" wait="true" extra_data="show Eyes/Closed, hide Eyes/Glowy, hide Arms_L/1, hide Arms_R, show Arms_crossed, show Crying/Brows, hide Brows/Concerned"]
 Juniper: Oh my god.
 Juniper: I... oh god what have I...
-update Juniper [animation="Shake X" length="2.0" repeat_forever="true" mirrored="false"]
-update Lizzy center [animation="Tada" wait="true" move_time="0.5" extra_data="show Hips"]
+update Juniper [animation="Shake X" length="2.0" repeat_forever="true" mirrored="false" extra_data="hide Eyes/Closed, show Crying/Tears"]
+update Lizzy center [animation="Tada" wait="true" move_time="0.5"]
 leave Juniper [animation="Instant Out"]
 update Lizzy (Juniper Hug) [fade="Fade Cross"]
 Lizzy: It's okay. You're okay.
 [wait time="2.0"]
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.0"]
 update Juniper leftmost [move_time="0.2"]
-update Lizzy lefter [move_time="0.2" extra_data="show Hips"]
+update Lizzy lefter [move_time="0.2"]
 join Noah (Mine) midright [animation="Fade In Up" wait="true" mirrored="true"]
 audio music -
 
 
 Noah: So, that just happened.
 update Lizzy (Animated) left [animation="Bounce" length="0.0" move_time="0.2" extra_data="show ArmL/Ripped, hide ArmL/1, show ArmsR/Ripped, hide ArmsR/1"]
-join Juniper (Animated) leftmost [animation="Fade In Up" length="0.3"]
-join Barb (Animated) center [animation="Fade In Up" mirrored="true"]
+join Juniper (Animated) leftmost [animation="Fade In Up" length="0.3" extra_data="show Mouth/Unamused, hide Mouth/Default, hide Eyes/Closed, show Arms_L/3, show Arms_R, hide Arms_crossed, show Brows/Default"]
+join Barb (Animated) center [animation="Fade In Up" mirrored="true" extra_data="show Eyes/Side"]
 Barb: Just because you know you’re in a TV show doesn’t mean you need to pull out the cliche dialogue.
 Barb: also, wow,
+update Barb [extra_data="show Face/Blush1"]
 Barb: Lizzy, your sleeves are totally ripped.
 Lizzy: that usually happens when I go full wolf.
 VO: good thing I have about ten of these jackets.
 Noah: I think it looks great.
+update Barb [extra_data="show Face/Blush2, hide Eyes/Side"]
+Barb: it's like, fine.
 Lizzy: How about we continue this conversation somewhere less...
 Lizzy: Underground.
 Juniper: I'd like that.

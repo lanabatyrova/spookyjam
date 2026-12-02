@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://k7qj1mow5nsh"]
+
+[ext_resource type="Script" uid="uid://cfwf5d8exox4f" path="res://addons/dialogic/Modules/LayeredPortrait/custom_layered_portrait.gd" id="1_uubi5"]
+[ext_resource type="Texture2D" uid="uid://kh2il3wl8k43" path="res://sprites/Noah/Phone/Noah_Phone_base.png" id="2_j6tdx"]
+[ext_resource type="SpriteFrames" uid="uid://cam2xgmhnyfre" path="res://Characters/Layered Portraits/new_sprite_frames.tres" id="3_8coc3"]
+[ext_resource type="Texture2D" uid="uid://biiq37l3j6s6v" path="res://sprites/Noah/Phone/Noah_Phone.png" id="3_8y12w"]
+[ext_resource type="Texture2D" uid="uid://bkiqew8k2ej8w" path="res://sprites/Noah/Phone/Noah_Phone_Barb.png" id="4_8y12w"]
+
+[sub_resource type="Animation" id="Animation_jnfwn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_h8l3m"]
+resource_name = "Talking"
+length = 0.73333335
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8y12w"]
+_data = {
+&"RESET": SubResource("Animation_jnfwn"),
+&"Talking": SubResource("Animation_h8l3m")
+}
+
+[node name="LayeredPortrait" type="CanvasGroup" unique_id=2053526886]
+script = ExtResource("1_uubi5")
+
+[node name="Base" type="Sprite2D" parent="." unique_id=611197807]
+texture = ExtResource("2_j6tdx")
+
+[node name="Layer1" type="Sprite2D" parent="." unique_id=394433847]
+texture = ExtResource("3_8y12w")
+
+[node name="Barb" type="Sprite2D" parent="." unique_id=1512271929]
+visible = false
+texture = ExtResource("4_8y12w")
+
+[node name="Animated" type="Node2D" parent="." unique_id=554398711]
+visible = false
+
+[node name="Talking" type="AnimatedSprite2D" parent="Animated" unique_id=1939534475]
+sprite_frames = ExtResource("3_8coc3")
+animation = &"Noah Phone"
+autoplay = "Noah Phone"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/Talking" unique_id=1157202065]
+libraries/ = SubResource("AnimationLibrary_8y12w")
+autoplay = &"Talking"
+
+[node name="Layer2" type="Sprite2D" parent="Animated" unique_id=1865406041]

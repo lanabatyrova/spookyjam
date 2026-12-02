@@ -15,6 +15,7 @@ func _on_community_center_enter_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Community Center.tscn")
 
 
+
 func _on_to_school_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/School_Outside.tscn")
 

@@ -5,7 +5,10 @@ Lizzy: Right when Dagger and I were starting to get into the groove of a good co
 Lizzy: ...
 Lizzy: This time loop is really effecting Juniper.
 Lizzy: I need to do something fast.
-[Ring ring]
+audio ringtone "res://audio/Phone ringing sound.mp3"
+[phone ringing]
+audio ringtone -
+audio "res://audio/Phone Close.mp3"
 
 join Dagger (Phone) left
 Dagger: Elizabeth, I bring an important message.
@@ -20,14 +23,23 @@ Lizzy: How about we save this conversation for when we aren't trying to stop you
 Dagger: She's not my boss, but yes, I agree.
 Dagger: I wouldn't normally share such personal information, but here is my Lady's telephone number.
 Lizzy: Wait, hold on, let me grab a piece of paper.
-Dagger: 732. 737. 8257.
-Lizzy: ...
-Lizzy: okay. Got it.
+audio -
+...
+Dagger: her number is seven three two seven three seven eight two five seven.
+Lizzy: could you repeat the last nine digits?
+Dagger: sorry, I will slow down.
+Dagger: seven. three. two.
+Lizzy: okay.
+Dagger: seven. three. seven.
+Lizzy: got it.
+Dagger: eight. two. five. seven.
+Lizzy: nice.
 Dagger: You can use it to locate her secret tomb, unknown to even me. She keeps her landline ringer on very high,  mostly because nobody calls her, and she enjoys the dulcet tones.
 
 Lizzy: Thanks. I guess I'll just punch in the number when we're in the graveyard
 
 Dagger: Farewell, my deepest regret…
+audio "res://audio/Phone Close.mp3"
 leave Dagger [animation="Fade Out Down"]
 Lizzy: Yeahh. You gotta stop doing that.
 leave Lizzy [animation="Fade Out Down"]

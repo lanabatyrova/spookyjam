@@ -65,6 +65,7 @@ texture = ExtResource("2_1k2d5")
 hframes = 2
 
 [node name="Animated" type="Node2D" parent="." unique_id=1121316128]
+visible = false
 
 [node name="Talking" type="AnimatedSprite2D" parent="Animated" unique_id=1217418946]
 sprite_frames = SubResource("SpriteFrames_vgl7g")

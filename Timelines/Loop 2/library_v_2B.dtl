@@ -7,11 +7,15 @@ Valerie: Do what you do best.
 Lizzy: Break stuff.
 Valerie: ...
 Valerie: Maybe not that.
-Lizzy: Thanks, Val,
+VO: hmm...
+VO: I should confront Lady MacDeath.
+VO: she won't be expecting that!
 Lizzy: I think I might have a plan...
 Valerie: ...
 Valerie: just don't do anything foolish.
 Valerie: Please.
+Lizzy: I never do.
+VO: time to kick Lady MacDeath's ass!
 do GameState.mark_characters_as_spoken(["valerie"])
 leave --All-- [animation="Fade Out"]
 [background fade="0.5"]
