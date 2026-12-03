@@ -70,6 +70,7 @@ directories/dtl_directory={
 "Testing": "res://Scenes/Previously On/Testing.dtl",
 "Testing Timeline": "res://Timelines/Testing Timeline.dtl",
 "Theme Song": "res://Scenes/Previously On/Theme Song.dtl",
+"Timelines/testtest_timeline": "res://Timelines/testtest_timeline.dtl",
 "basement_n_4": "res://Timelines/Loop 4/basement_n_4.dtl",
 "belt_inspection": "res://Timelines/belt_inspection.dtl",
 "corkboard": "res://Scenes/Hallway/Corkboard/corkboard.dtl",
@@ -168,7 +169,6 @@ directories/dtl_directory={
 "test_game_timeline": "res://Timelines/test/test_game_timeline.dtl",
 "test_timeline_d3": "res://Timelines/test/test_timeline_d3.dtl",
 "test_timeline_d5": "res://Timelines/test/test_timeline_d5.dtl",
-"testtest_timeline": "res://Timelines/testtest_timeline.dtl",
 "unnecessary_item": "res://Timelines/unnecessary_item.dtl"
 }
 layout/style_directory={

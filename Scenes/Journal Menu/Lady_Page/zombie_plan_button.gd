@@ -11,7 +11,7 @@ func _process(delta: float) -> void:
 	pass
 
 func _update_hover_state():
-	if !GameState.is_minigame || MinigameManager.convincers["info_5"] && GameState.current_day == 5 || GameState.current_day == 6:
+	if !GameState.is_minigame || MinigameManager.convincers["info_5"] && (GameState.current_day == 5 || GameState.current_day == 6):
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 	else:
 		mouse_filter = Control.MOUSE_FILTER_STOP

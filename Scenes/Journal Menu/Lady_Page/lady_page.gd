@@ -21,5 +21,6 @@ func update_facts(facts):
 	hates_shakespeare.visible = facts["m_shakespeare_hate"]
 	lady_phone.visible = facts["m_phone"]
 	lady_name.visible = facts["m_name"]
-	time_loop.visible = facts["m_suspition"]
+	time_loop.visible = facts["m_suspicion"]
+	print("Absolved? ",facts["m_absolved"])
 	time_loop_scribble.visible = facts["m_absolved"]
