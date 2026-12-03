@@ -38,18 +38,18 @@ Juniper: Yeah, I don't really...
 update Juniper [extra_data="hide Eyes/Side"]
 Juniper: That seems kinda far fetched, even for you, Lizzy.
 Lizzy: No, actually it isn't,
-audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3"
+audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [fade="0.3" volume="0.0"]
 Lizzy: You see I've got hard proof-
 ...
 [wait time="1.0"]
-audio music -
+audio music - [fade="-0.1"]
 Juniper: I think I’m just going to go home.
 Lizzy: Oh.
 Juniper: See you tomorrow.
 leave Juniper [animation="Fade Out"]
 Lizzy: Uh. Okay.
 Lizzy: Sure.
-[wait_input]
+....
 VO: Huh...
 VO: I guess I have to get her next time around.
 leave --All-- [animation="Fade Out Down"]

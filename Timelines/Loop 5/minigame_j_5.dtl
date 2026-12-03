@@ -1,12 +1,12 @@
 do GameState.start_minigame()
 [background arg="res://assets/Locations/street night cropped.png" fade="1.0" transition="Simple Fade"]
-update Juniper (Serious) center [mirrored="true" fade="Fade Cross" fade_length="0.9" move_time="1.0"]
+update Juniper (Animated) center [mirrored="true" fade="Fade Cross" fade_length="0.9" move_time="1.0" extra_data="show Mouth/Unamused, hide Mouth/Default, show Brows/Concerned, hide Brows/Default"]
 join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="-1"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
-[wait time="1.5"]
+[wait time="0.5"]
 Lizzy: I know it sounds crazy, but trust me.
 Lizzy: I can prove it.
-Juniper: ...
+...
 label Journal Select
 do MenuManager.open_journal()
 [wait_input]
@@ -61,8 +61,10 @@ if {is_success} == true:
 		update Minigame (Strike3)
 	[wait time="1.5"]
 else:
-	Juniper: …
+	update Juniper [extra_data="show Eyes/Side"]
+	…
 	VO: This isn’t getting through to her.
+	update Juniper [extra_data="hide Eyes/Side"]
 
 set {is_success} = false
 if {strikes_number} < 3.0:

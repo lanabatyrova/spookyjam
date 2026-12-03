@@ -1,5 +1,5 @@
 do GameState.start_minigame()
-[background arg="res://assets/Minigame/Minigame_1.png" fade="1.0" transition="Push Up"]
+[background arg="res://assets/Locations/tomb.png" fade="1.0" transition="Push Up"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
 join "Lady MacDeath" center [mirrored="true"]
 [wait time="1.5"]
@@ -11,7 +11,7 @@ do MenuManager.open_journal()
 if {is_success} == true:
 	do MinegameTest.update_background("strikes_number")
 	if {current_item} == "pocket_shakespeare":
-		Lizzy: i found this heavily annotated shakespeare book in the graveyard in one of the loops.
+		Lizzy: i found this heavily annotated shakespeare book.
 		"Lady MacDeath": I was looking for that.
 		Lizzy: I've read some of the notes and you've really torn old Willy S apart.
 		"Lady MacDeath": I loath the man.
@@ -67,9 +67,8 @@ if {is_success} == true:
 		[background arg="res://assets/Minigame/Minigame_4.png" fade="0.0" transition="Simple Fade"]
 	[wait time="1.5"]
 else:
-	"Lady MacDeath": And this is supposed to mean something to me because....?
-	Lizzy: Uh... I was just testing to see if you're paying attention.
-	[V.O] I'll have to try something else.
+	"Lady MacDeath": I will rend you limb from limb!
+	VO: Hm. I don't think she liked that very much.
 set {is_success} = false
 if {strikes_number} < 3.0:
 	jump Journal Select

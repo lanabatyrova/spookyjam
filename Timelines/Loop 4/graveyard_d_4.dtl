@@ -1,5 +1,6 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
 audio music "res://audio/Music/Love Song.mp3" [volume="-15.0" loop="true"]
+
 join Dagger (Close Up) left [animation="Fade In"]
 join Lizzy (Close Up) right [animation="Fade In"]
 Dagger: Lizzy… a serendipitous entrance...
@@ -25,10 +26,11 @@ if {current_decision} == true:
 else:
 	Dagger: I was just observing the epitaphs--
 	Lizzy: Oh, save your wounded soul routine for someone who cares!
-[wait time="1.0"]
+
 ...
+[wait time="1.0"]
 Dagger: is something on your mind?
-update Lizzy [animation="Bounce" mirrored="true"]
+update Lizzy [animation="Bounce" mirrored="true" extra_data="show Eyes/Side"]
 Lizzy: You don't even know the half of it!
 ...
 [wait time="1.0"]
@@ -39,8 +41,8 @@ Lizzy: junk.
 ...
 [wait time="1.0"]
 Dagger: you could've left vermilion hills a long time ago, Lizzy.
-update Dagger midleft [mirrored="true" move_time="0.3"]
-Dagger: you chose to stay.
+update Dagger midleft [mirrored="true" move_time="0.3" extra_data="show Eyes/Side"]
+Dagger: but you chose to stay.
 Dagger: To protect the people who call this humble town their home.
 Dagger: what mayor Silver did to you was selfish and irresponsible.
 update Lizzy [mirrored="true"]
@@ -49,81 +51,176 @@ Lizzy: also he apologized a lot before he, you know, died.
 Lizzy: and I actually love being a werewolf.
 Lizzy: It's awesome.
 update Dagger [mirrored="false"]
-Dagger: when I was turned into a vampire, I hated who I had become.
-Dagger: i was impulsive, impatient, angry...
-Dagger: but what I didn't understand at the time was that it didn't change aspects of who I was.
-Dagger: the change ripped away the walls and safe guards I had built up for the years.
-Dagger: i was starting fresh, with a lust for blood.
-Lizzy: that sounds rough.
+Dagger: when I was turned into a vampire,
+Dagger: i became impulsive, impatient, angry...
+Dagger: all the things I loathed in others.
+Dagger: but the change didn't give me those traits.
+Dagger: it had just ripped away the walls I'd built up for the years,
+Dagger: where I let the resentment grow.
+Dagger: i was starting fresh,
+Dagger: with a lust for blood.
+Lizzy: that sounds... intense.
 Dagger: yes.
 Dagger: It was.
-Lizzy: why did Lady MacDeath turn you?
+- how did you become a vampire?
 Lizzy: if you don't mind me asking.
 Dagger: not at all.
-Dagger: it's a story I'm all too at peace with.
-Dagger: after I'd finished high school, I decided to go into psychology. I wished to become a psychiatrist to help mend my family's estranged nature.
-Dagger: my older brother, Henry, was the pride and joy of my mother and father, while I was barely thought of.
-Dagger: going into psychology I naturally knew that i had developed a complex about it.
-Lizzy: at least you were a little self aware.
-Dagger: my chums and I decided to celebrate our new admission to the most prestigious university in the country.
+Dagger: It's a story I have made peace with.
+Dagger: I will start from the beginning.
+[background arg="res://assets/bgs/black screen.png" fade="0.0"]
+join "black screen" (50% black) center [animation="Instant In"]
+join Foreground (Lighting/Spotlight) midright [animation="Instant In" z_index="1"]
+audio "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+join "black screen" (50% black) midleft [animation="Instant In"]
+update Lizzy (Animated) [mirrored="true" z_index="-2"]
+update Dagger (Animated) left [mirrored="true" z_index="2"]
+audio music "res://audio/Music/Night of Chaos.mp3"
+Dagger: After I'd finished secondary school, I decided to go into psychology.
+VO: okay, at least he's starting relatively early.
+Dagger: I wished to help mend my family's estranged relationships.
+Dagger: my older brother, Marco, was the pride and joy of my mother and father, while I was barely thought of.
+Dagger: that's why I worked extra hard to get into the most pretigious university in the country.
 Lizzy: emmerdale?
 Dagger: oh.
-Dagger: No, im not talking about america.
-Dagger: I'm from Italy.
-Lizzy: sorry what.
-Lizzy: you're italian??
-Lizzy: how didn't i know this?
+Dagger: No, not America.
+Dagger: Italy.
+leave Foreground [animation="Instant Out"]
+leave "black screen" [animation="Instant Out"]
+[background arg="res://assets/Scene_Overlay.png" fade="0.5"]
+audio music ""
+update Lizzy (Close Up) [mirrored="true" z_index="0"]
+update Dagger (Close Up)
+Lizzy: sorry, what?
+Dagger: I was born in Florence.
+Lizzy: you're italian?
+Dagger: Yes.
+Dagger: my mortal name used to be Giovanni D'Angelo.
+Lizzy: I mean, I always figured Dagger was some sort of nickname.
+Dagger: yes, my Lady bequeathed to me the name "Dagger" so I would find it easier to leave my old life behind.
+Dagger: and embrace my new vampire one.
+Lizzy: but you don't sound italian, you sound,
+Lizzy: i don't know, british maybe?
+Lizzy: not like Valerie, but similar.
 Dagger: my accent has waned due to my thespian training.
+VO: thespian?
 Dagger: but that's not important to the story.
-Dagger: we celebrated by going out to the theatre, to see Midsomer Nights Dream.
-Dagger: what we didn't know was that this was King Fear's vampire trope and everyone who attended was their prey.
-join "King Fear" center [animation="Fade In" length="0.7" z_index="1"]
-Lizzy: that sounds terrifying.
+[background arg="res://assets/bgs/black screen.png" fade="0.0"]
+join "black screen" (50% black) center [animation="Instant In"]
+join Foreground (Lighting/Spotlight) midright [animation="Instant In" z_index="1"]
+audio "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+join "black screen" (50% black) center [animation="Instant In"]
+update Lizzy (Animated) [mirrored="true" z_index="-2"]
+update Dagger (Animated) left [mirrored="true" z_index="2"]
+audio music "res://audio/Music/Night of Chaos.mp3"
+Dagger: Once we were accepted into the University of Bologna,
+Dagger: we celebrated by going out to see a traveling theatre company, who'd come from Spain.
+Dagger: We'd never seen a shakespeare play, though I'd heard my brother speak highly of them.
+Dagger: the one that was performed that night was a Midsummer Night's Dream.
+Lizzy: I know that one, it's about these two super divorced fairies.
+Lizzy: and a guy turns into an ass.
+Dagger: yes. Though I never saw how it turned out for him.
+Dagger: as this particular theatre company belonged to King Fear and Lady MacDeath,
+Dagger: and the auidence was their prey.
+Lizzy: That can't be good for business.
+Lizzy: if you kill everyone who sees your play.
 Dagger: yes.
-Dagger: it was.
-leave "King Fear"
-Lizzy: so, wait, why did they chose to turn you?
-Dagger: as the vampires attacked the audience during the fifth act, I escaped under the stage.
-Dagger: lady MacDeath pursued me,
-Dagger: I didn't get very far before she was upon me and started draining me of blood...
-Lizzy: ...
-Dagger: i started mumbling my wants and fears and regrets, you know the type of thing you start saying when you're about to die.
-Dagger: she heard me say that I was alone in my life. That my parents didn't love me.
-Dagger: she stopped drinking and opened her palm, pressing her blood, my blood, into my mouth.
-Dagger: as soon as the blood touched my lips...
+Dagger: but also, they did take our money before killing us.
+Dagger: besides, Vampires do not care much for finances.
+Lizzy: wait,
+Lizzy: if you were "the prey" why did they chose to turn you?
+Dagger: well, it wasn't a group decision.
+Dagger: during the fifth act, the vampires grew impatient and attacked us,
+Dagger: i was helpless as my best friend, Bruno, was ripped to shreds.
+Dagger: Using the spike of fear, I crawled my way to the Orchestra Pit.
+Dagger: that's where the live music is played.
+Dagger: back in the 1880's, nearly all music was live.
+VO: wow he's so old.
+Dagger: Little did I know, as I stumbled blindly, covered in Bruno's blood,
+Dagger: I was pursued, by...
+Dagger: Lady MacDeath.
+Dagger: breathless, i began to flag.
+Dagger: my legs weakened beneath me,
+Dagger: and suddenly, she was upon me,
+Dagger: Trapping me in a deadly embrace and sinking her fangs into my neck.
+VO: this is a lot of unnecessary detail.
+Dagger: as she drained my blood, my life flashed before my eyes.
+Dagger: I began babbling about my regrets, fears,
+Dagger: I spoke of Marco and my parents, begging for them to save me, to love me like they loved my brother.
+Dagger: she stopped drinking my blood and set me on the floor, gently, as if I was a wounded bird she found in the woods.
+Dagger: my vision had grown dark, but I saw her face, clear and bright as a full moon.
+Dagger: she looked at me with love,
+Dagger: love I'd never experienced in my life.
+Dagger: when she opened the skin of her palm and pressed her hand into my mouth...
+Dagger: i drank her blood—the blood she'd taken from me—
 update Dagger [animation="Tada"]
-Dagger: i couldn't stop myself.
-Dagger: after I was turned, she told King Fear that I was her new protege, because having all of the young handsome men played by old wrinkly vampires was getting boring.
-Lizzy: so you became a member of the trope?
+Dagger: a feeling like no other rushed through me.
+Dagger: it was like I was on the edge of a cliff staring into an abyss.
+Dagger: in my heart I knew I was going to jump, but I also knew it wasn't going to hurt,
+Dagger: but things would never be the same.
+VO: that's exactly what it felt like to turn into a werewolf for the first time.
+VO: I'd been scared, sure,
+VO: but it also felt...
+VO: Natural.
+Dagger: after I was turned, she told King Fear that I was her new protege,
+Dagger: because having all of the young handsome men played by old wrinkly vampires was getting boring.
+Lizzy: so you became a member of the troupe?
+Lizzy: even after they'd killed all your friends?
 Dagger: yes.
+Dagger: becoming a vampire makes things like that...
+Dagger: well,
+Dagger: nonimportant.
+Dagger: but performing in the theatre company, it boosted my ego.
 Dagger: for many years we traveled and performed.
 Dagger: i made quite the romeo.
 Lizzy: yeah, I'm sure.
-Lizzy: did you family wonder what happened to you?
-Dagger: they didn't need to.
-Dagger: the first thing I did as a vampire...
+Dagger: I eventually learned to hold onto my humanity,
+Dagger: refusing to take part in the audience slaughter.
+Dagger: instead choosing to feed on rats and other creatures in alleys or in the woods.
+Lizzy: didn't you family wonder what happened to you?
+Lizzy: didn't they try to find you?
+Dagger: they thought me a murderer...
+Lizzy: oh.
+Dagger: you see, Lizzy.
+Dagger: My first kill as a vampire wasn't a helpless audience member.
 update Dagger left [move_time="0.5"]
-Dagger: the first thing I did was kill my brother.
-Lizzy: ...
+Dagger: my first kill was my brother, Marco.
 Lizzy: what?
-Lizzy: why?
-Dagger: at first I went to see him to make amends, and to say goodbye.
-Dagger: news of the theatre massacre was spreading and King Fear wanted to leave the city.
-Dagger: but Henry refused to listen to me.
-Dagger: He continued to push my insecurities, telling me I was nothing but dirt on his heel.
-Dagger: the anger overtook me.
+Dagger: the night of my turning, I knew i could never return to my life,
+Dagger: so I wished to start my new chapter as a fresh man.
+Dagger: King Fear and the rest of the troupe wished to leave fairly soon.
+Dagger: I went to see Marco in his expensive city apartment he afforded with his high paying salary and rich wife he married.
+Dagger: I wished to say good bye.
+Dagger: to make ammends.
+Dagger: but Marco refused to hear what I was saying.
+Dagger: he told me I was nothing but dirt on his heel, that joining this theatre troupe was spitting in the face of everything my parents had done to give us the life we had.
+Dagger: the growing anger overtook me.
+Dagger: and with the vampire hunger pounding in my ears...
 update Dagger [animation="Tada"]
-Dagger: my resentment ran deeper than I admitted even to myself.
-Dagger: killing him was the most satisfying thing I've ever done.
-Dagger: but also my deepest regret.
-Lizzy: ...
+Dagger: I drained every drop of blood he had.
+Dagger: and from that killing,
+Dagger: i became a full vampire.
+Dagger: I know you must find me a monster for this deed.
+Lizzy: It's pretty brutal, but
+Lizzy: I figured you'd killed a lot more people actually.
+Dagger: well, self control was never my strong suit.
+Dagger: in my times of desperation I did drain a few people here or there.
+Dagger: but I always felt terrible afterwards.
+leave Foreground [animation="Instant Out"]
+leave "black screen" [animation="Instant Out"]
+[background arg="res://assets/Scene_Overlay.png" fade="0.5"]
+audio music ""
+update Lizzy (Close Up) [mirrored="true" z_index="0"]
+update Dagger (Close Up)
 VO: Oh, Dagger...
-VO: What do I even say to that?
-- friends dead
-	Lizzy: I'm sorry that all your friends died.
-- (((ANOTHER CHOICE TO PUT HERE))))
-Dagger: I've made my peace.
-leave --All-- [animation="Fade Out"]
+VO: What do I even say to this?
+VO: I can't imagine losing Juniper, Noah, or Barb.
+VO: it would eat me up inside.
+Lizzy: I'm sorry that all your friends died.
+Lizzy: and also that you killed your brother.
+Lizzy: and you ate all those other people.
+VO: smooth, Lizzy.
+VO: real smooth.
+Dagger: I've made peace with it.
 audio music - [fade="0.3"]
 
 do GameState.learn_fact("d_brother_death")

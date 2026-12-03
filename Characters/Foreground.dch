@@ -62,6 +62,15 @@
 "scale": 1,
 "scene": ""
 },
+"Lighting/Spotlight": {
+"export_overrides": {
+"image": "\"res://assets/effects/Spotlight.png\""
+},
+"mirror": false,
+"offset": Vector2(-80, 0),
+"scale": 1.0,
+"scene": ""
+},
 "Mine/1": {
 "export_overrides": {
 "image": "\"res://assets/Minigame/Juniper_Minigame/1.png\""

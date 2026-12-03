@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://djt58vnmgbb0t" path="res://sprites/Barb/Arms/barb arm 2_L.png" id="3_ptfsg"]
 [ext_resource type="Texture2D" uid="uid://bo5us3r4en27r" path="res://sprites/Barb/Body/Barb leg 1.png" id="3_r6u08"]
 [ext_resource type="Texture2D" uid="uid://bsk54prxj7oy5" path="res://sprites/Barb/Barb_Default_Blinking.png" id="3_saijx"]
-[ext_resource type="Texture2D" uid="uid://bmjrj1jfkrn52" path="res://sprites/Barb/Face/barb eyes.png" id="3_sb8hu"]
+[ext_resource type="Texture2D" uid="uid://dymjopvpe1hcf" path="res://sprites/Barb/Face/barb eyes.png" id="3_sb8hu"]
 [ext_resource type="SpriteFrames" uid="uid://cam2xgmhnyfre" path="res://Characters/Layered Portraits/new_sprite_frames.tres" id="3_vma3l"]
 [ext_resource type="Texture2D" uid="uid://cuxrabsi7js3g" path="res://sprites/Barb/Body/Barb body.png" id="4_0f7mw"]
 [ext_resource type="Texture2D" uid="uid://cmgot68b02vgm" path="res://sprites/Barb/Face/barb closed eyes.png" id="4_qwbwn"]
@@ -221,7 +221,6 @@ autoplay = "default"
 frame_progress = 0.5028882
 
 [node name="Blinking" type="AnimatedSprite2D" parent="." unique_id=1057327873]
-visible = false
 sprite_frames = SubResource("SpriteFrames_vgl7g")
 animation = &"Barb blinking new"
 autoplay = "Barb blinking new"

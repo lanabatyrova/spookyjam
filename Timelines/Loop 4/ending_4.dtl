@@ -1,8 +1,8 @@
-join Lizzy (Animated) right [animation="Fade In"]
+update Lizzy (Animated) right [mirrored="true" animation="Instant In"]
 [background arg="res://assets/Locations/graveyard_night.png" fade="0.5"]
-join Dagger (Animated) left [animation="Fade In"]
+update Dagger (Animated) left [animation="Instant In"]
 [wait time="1.0"]
-join "Lady MacDeath" center [animation="Fade In Up"]
+join "Lady MacDeath" center [animation="Instant In" extra_data="show Eyes/Side"]
 update Lizzy righter [move_time="0.5"]
 update Dagger lefter [move_time="0.5"]
 

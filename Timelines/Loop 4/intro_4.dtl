@@ -1,7 +1,7 @@
 join Lizzy (Close Up) center [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5" wait="true"]
 VO: okay, this is really starting to test my patience.
-audio "res://audio/Phone ringing sound.mp3"
+audio ringtone "res://audio/Phone ringing sound.mp3"
 
 [phone ringing]
 [wait time="2.1"]
@@ -9,7 +9,7 @@ VO: barb...?
 audio ringtone -
 audio "res://audio/Phone Close.mp3"
 join Barb (Phone) left
-update Lizzy midright [move_time="0.4"]
+update Lizzy midright [move_time="0.4" extra_data="show Eyes/Side"]
 
 Lizzy: y’ello?
 Barb: Lizzy, oh my god. This time loop thing is real?

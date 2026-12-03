@@ -22,9 +22,9 @@ if {is_success} == true:
 		Noah: is it?
 		Lizzy: That's not important.
 		Lizzy: You ran out of yours,
-		Lizzy: but actually you dropped the bottle and all of them fell down the sink a few days ago.
-		Noah: ...
-		Noah: Did my brother tattle?
+		Lizzy: but actually you dropped the bottle and all of them fell down the toilet.
+		...
+		Noah: lucky guess.
 	elif {current_item} == "belt":
 		Lizzy: your machines fan belt may look like its in pristine condish, but actually it isn't!
 		Lizzy: Check for yourself, the material is cheap fake leather.
@@ -109,6 +109,8 @@ Lizzy: Anyway, you should probably join them when you get the chance.
 Lizzy: I'm hoping to talk to Juniper about this soon, but she's been really slippery.
 Noah: Aye aye, captain!
 Noah: Let me just hide this thing somewhere else first, since apparently the basement is the school's new hot tourist destination.
+Noah: i can't really blame them.
+Noah: it's awesome down here.
 
 do GameState.end_minigame()
 leave --All-- [animation="Fade Out Down"]

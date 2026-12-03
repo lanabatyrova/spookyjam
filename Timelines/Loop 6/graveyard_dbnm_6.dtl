@@ -1,9 +1,9 @@
-audio music "res://audio/Oppressive Gloom.mp3" [volume="-0.9"]
-join Dagger (Night) leftmost [animation="Fade In Up" length="0.3" z_index="1" mirrored="true"]
+audio music "res://audio/Music/Darkening Developments.mp3" [volume="-10.0"]
+join Dagger (Night) lefter [animation="Fade In Up" length="0.3" z_index="1" mirrored="true" extra_data="show Eyes/Side"]
 [background arg="res://assets/Locations/graveyard_night.png" fade="0.5"]
-join Lizzy (Night) center [animation="Fade In Up" length="0.3"]
-join Noah (Night) right [animation="Fade In Up" length="0.3" z_index="3" mirrored="true"]
-join Barb (Night) rightmost [animation="Fade In Up" length="0.3" wait="true" z_index="2" mirrored="true"]
+join Lizzy (Night) center [animation="Fade In Up" length="0.3" extra_data="show Eyes/Side"]
+join Noah (Night) right [animation="Fade In Up" length="0.3" z_index="1" mirrored="true"]
+join Barb (Night) righter [animation="Fade In Up" length="0.3" wait="true" z_index="2" mirrored="true" extra_data="show Eyes/Side"]
 Dagger: You're here.
 Dagger: And you've brought...
 Dagger: Friends.
@@ -17,56 +17,69 @@ Lizzy: Hopefully when we deal with Lady MacTime Loop she should go back to norma
 Barb: MacTime Loop?
 Barb: You couldn’t think of anything better?
 Noah: yeah, like Lady Mac...
-Noah: ...
+...
 Noah: I got nothing.
 Lizzy: See?
 Lizzy: It's not easy coming up with this stuff.
-Barb: Whatever.
+Barb: What ever.
 Dagger: As much as I enjoy witnessing your friendship banter,
 Dagger: We are wasting time.
 Lizzy: Right. Follow me.
 Dagger: Lead the way.
 update Lizzy righter [mirrored="true" move_time="0.2"]
-update Barb left [mirrored="false" move_time="0.2"]
-update Noah center [mirrored="false" move_time="0.2"]
-[Click]
+update Barb left [mirrored="true" move_time="0.2"]
+update Dagger lefter
+update Noah midleft [mirrored="true" move_time="0.2"]
+VO: alright, time to put in her number.
+audio "res://audio/Phone Close.mp3"
+
+audio ringtone "res://audio/Music/lady Macdeath rington.wav"
+audio music -
+
+[signal arg="move"]
+[background scene="res://Scenes/Cutscenes/Graveyard Movement.tscn" fade="0.0"]
 [Phone ringing]
+
 Lizzy: It's ringing.
-Noah: ....
-Dagger: ....
+....
+....
 Dagger: My vampire hearing is picking up the ringing from over here.
 Lizzy: I have super hearing too.
 Barb: Dog hearing.
 Noah: Wolf hearing.
 Lizzy: Normal super hearing.
-Barb: So you can't hear dog whistles??
+Barb: ugh, tell me when you find it, this place is gross.
 update Barb [mirrored="true"]
-Lizzy: I mean, I guess I can.
-Barb: Dog hearing.
 leave Barb [animation="Slide To Left" length="0.8"]
 Lizzy: Fine.
 Lizzy: Yes.
 Lizzy: I have dog hearing.
 
+audio "res://audio/Phone Close.mp3"
+audio ringtone -
 [Phone clicks]
 Lizzy: Oh she just picked up-
-join "Lady MacDeath" (Phone) center [animation="Slide In Up" length="0.3" z_index="5"]
+update Lizzy [mirrored="true"]
+
+join "Lady MacDeath" (Phone) midright [animation="Slide In Up" length="0.3" z_index="5"]
 
 "Lady MacDeath": Accursed knave, how in the blazes did you acquire my personal information!!
 "Lady MacDeath": I'll skin you alive and then send your loved ones pieces of your meat.
 leave "Lady MacDeath" [animation="Slide Out Down" length="0.3"]
+audio "res://audio/Phone Close.mp3"
 [click]
-
-Lizzy: ...
+audio music "res://audio/Music/bensound-troublingunknown.mp3" [volume="-10.0"]
+update Lizzy [mirrored="false"]
+...
 Noah: She must really value her privacy.
-join Barb left [animation="Slide From Left" length="0.8"]
+join Barb midleft [animation="Slide From Left" length="0.8"]
+update Noah midright [mirrored="true"]
 
 Barb: Hey, Um, sorry to interupt the phone call buddies or whatever,
 Barb: but this tombstone is like totally loose!
-Barb: When I went to sit on it I almost broke my arm.
-Barb: Do the graveyard staff do any maintenance.
+Barb: When I went to sit on it I almost broke my nail.
 Noah: You were sitting on a tombstone?
-Noah: It's that like,
+Noah: Isn't that like,
 Noah: super disrespectful?
 Barb: Um? Why would they care?
 Barb: They're dead.
@@ -94,25 +107,30 @@ Barb: I'm holding you to that.
 Dagger: Let’s go now, before my Lady gets wise to the plan.
 audio music "res://audio/Stay the Course.mp3"
 [background arg="res://assets/Locations/tomb.png" fade="1.0"]
-join "Lady MacDeath" leftmost [animation="Fade In" length="1.0" wait="true"]
-join Lizzy center [move_time="0.5"]
+join "Lady MacDeath" lefter [animation="Fade In" length="1.0" extra_data="show Eyes/Side"]
+join Lizzy (Half Wolf) center [move_time="0.5" extra_data="show Eyes/Side"]
 join Noah right [mirrored="true" move_time="0.5"]
-join Barb righter [mirrored="true" move_time="0.5"]
-join Dagger rightmost [move_time="0.5"]
+join Barb righter [mirrored="true" move_time="0.5" extra_data="show Eyes/Side"]
+join Dagger rightmost [z_index="-1" move_time="0.5"]
 
 
 Lizzy: Lady MacDeath!
 "Lady MacDeath": Uh, what?
 "Lady MacDeath": Elizabeth Springs and your other busy body friends,
-"Lady MacDeath": though I notice a lack of the tall one fashionable one, I've always liked her best.
+"Lady MacDeath": though I notice a lack of the fashionable one.
+"Lady MacDeath": she is my favorite of you worms. always liked her best.
 Barb: I'm fashionable!
 "Lady MacDeath": with those shoes and jacket?
 Barb: unbelievable! You're like one million years old.
 "Lady MacDeath": What are you doing here? How did you find my secret lair?
+
 Lizzy: We called your landline.
 "Lady MacDeath": That was you?
+"Lady MacDeath": damn you!
 "Lady MacDeath": I should’ve known!
 "Lady MacDeath": I was going to save your destruction for later tonight when my plan comes to pass...
+audio "res://audio/Sound Effects/daviddumaisaudio-super-long-unsheathing-sword-scrape-185436.mp3" [volume="-10.0"]
+join "Strike Ball" (Sword 1) left
 update "Lady MacDeath" [animation="Shake X" length="1.0"]
 "Lady MacDeath": But this opportunity is so delicious—
 update Dagger midleft [move_time="0.2"]
@@ -122,6 +140,7 @@ Dagger: My Lady, wait.
 "Lady MacDeath": What are you doing here?
 Lizzy: He’s here to stop your manipulation of time and space.
 Lizzy: It’s starting to piss me off!
+leave "Strike Ball"
 "Lady MacDeath": Time...
 "Lady MacDeath": And space?
 "Lady MacDeath": ...
@@ -149,4 +168,7 @@ VO: Great.
 VO: If I can convince her we’re in a time loop, maybe she can help us figure out who’s really behind it.
 
 leave --All-- [animation="Fade Out Down"]
+join "Lady MacDeath" center
+[wait time="1.0"]
+[wait time="1.0"]
 jump minigame_m_6/
