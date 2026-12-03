@@ -39,7 +39,7 @@ var facts = {
 	"n_detention": true,
 	"d_brother_death": false,
 	"d_zombie_plan": false,
-	"m_suspition": false, # lmd is causing the loop?
+	"m_suspicion": false, # lmd is causing the loop?
 	"m_absolved": false, #no she's not
 	"m_shakespeare_hate": false,
 	"m_phone": false, #LMD phone number

@@ -18,7 +18,7 @@
 [ext_resource type="Script" uid="uid://lrkki6l17hps" path="res://Scenes/Library/noah_library.gd" id="8_hi2wh"]
 [ext_resource type="BitMap" uid="uid://kkiegcjf5lvx" path="res://assets/People/Dagger_1_bitmap.png" id="9_re8ce"]
 [ext_resource type="Script" uid="uid://b0udjftf53w77" path="res://Scenes/Library/dagger_library.gd" id="10_bybqk"]
-[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="10_re8ce"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="10_re8ce"]
 [ext_resource type="Texture2D" uid="uid://o5cpumsbnc5y" path="res://assets/People/Noah_1.png" id="11_06v86"]
 [ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="11_t63kn"]
 [ext_resource type="Script" uid="uid://my8fu5o6jxvf" path="res://Scenes/Library/lady_library.gd" id="12_rjhi6"]
@@ -131,7 +131,7 @@ animation = &"Dagger"
 autoplay = "Dagger"
 
 [node name="NoahButton" type="Node2D" parent="." unique_id=1428700369]
-position = Vector2(852, 12)
+position = Vector2(852, 31)
 
 [node name="NoahButton" type="TextureButton" parent="NoahButton" unique_id=915545700]
 offset_left = 66.0
@@ -152,7 +152,7 @@ animation = &"Noah"
 autoplay = "Noah"
 
 [node name="BarbButton" type="Node2D" parent="." unique_id=423985096]
-position = Vector2(572, 21)
+position = Vector2(590, 65)
 
 [node name="BarbButton" type="TextureButton" parent="BarbButton" unique_id=506002566]
 offset_left = 191.99997
