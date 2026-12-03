@@ -35,4 +35,5 @@ elif {collected_item_name} == "Acceptance Letter":
 	VO: ...
 	VO: I need to ask her about it.
 elif {collected_item_name} == "Pocket Watch":
-	VO: This is a really nice watch.
+	VO: Valerie's family heirloom.
+	VO: I hope I don't lose it.

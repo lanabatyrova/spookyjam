@@ -1,5 +1,5 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
-join Lizzy (Close Up) right [animation="Fade In"]
+join Lizzy (Close Up) right [animation="Fade In" extra_data="show Eyes/Side"]
 Lizzy: VALERIE!
 join Valerie (Close Up) left [animation="Fade In Up"]
 Valerie: Ah, Elizabeth, how was your last day of highschool?
@@ -96,16 +96,18 @@ Valerie: and I went kicking and screaming,
 Valerie: but eventually,
 Valerie: I saw reason.
 Valerie: He sat me down and gave me this.
-join "Strike Ball" (Watch) center [animation="Fade In Up"]
+join "Strike Ball" (Watch) midleft [animation="Fade In Up"]
 Valerie: This watch belonged to my great-great-grandmother, back when the Keep was first started.
 Valerie: It's a symbol of the struggle between light and darkness.
 Valerie: and why I had to join the Keepers.
-leave "Strike Ball" [animation="Fade Out Down" length="0.3"]
+
 Lizzy: The watch is nice and all, but you told me this last time too.
-Valerie: I want you to hold onto it for me,
+Valerie: I want you to hold onto it for me.
+Lizzy: Listen, I—
 Valerie: just until graduation.
 Valerie: then you can give it back.
-Lizzy: I....
+Lizzy: oh, okay.
+leave "Strike Ball" [animation="Fade Out Down" length="0.3"]
 set {collected_item_name} = "Pocket Watch"
 do GameState.pick_up_item("pocket_watch")
 Lizzy: Thanks.
