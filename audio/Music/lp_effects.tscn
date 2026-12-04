@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://dwev5pitrvul0"]
+
+[ext_resource type="Script" uid="uid://cfwf5d8exox4f" path="res://addons/dialogic/Modules/LayeredPortrait/custom_layered_portrait.gd" id="1_uubi5"]
+[ext_resource type="Texture2D" uid="uid://bt82pn20pdd8s" path="res://assets/effects/lights base.png" id="2_o1y3s"]
+[ext_resource type="Texture2D" uid="uid://da4c5nvvhodjb" path="res://assets/effects/lights2_1.png" id="3_dv46k"]
+[ext_resource type="Texture2D" uid="uid://wj6c51n3sdau" path="res://assets/effects/lights2_3.png" id="4_2p6gx"]
+[ext_resource type="Texture2D" uid="uid://wy5tmw8ecajs" path="res://assets/effects/lights2_2.png" id="5_uaalh"]
+[ext_resource type="Texture2D" uid="uid://bmopnrakj45a0" path="res://assets/effects/lights2.png" id="6_lxal8"]
+[ext_resource type="Texture2D" uid="uid://bjf3gbmuygdxd" path="res://assets/effects/lights1.png" id="7_7ym2g"]
+[ext_resource type="Texture2D" uid="uid://co4rsak8p0x0i" path="res://assets/effects/lights3.png" id="8_nf7hj"]
+[ext_resource type="Texture2D" uid="uid://cret8vwgl7mxb" path="res://assets/effects/fog1.png" id="9_lxal8"]
+[ext_resource type="Texture2D" uid="uid://c1s4uhd2i0m8e" path="res://assets/effects/fog2.png" id="10_7ym2g"]
+[ext_resource type="Texture2D" uid="uid://cbv8c4oxacy6p" path="res://assets/effects/fog3.png" id="11_nf7hj"]
+[ext_resource type="Texture2D" uid="uid://741opxd6c0ym" path="res://assets/effects/fog4.png" id="12_uifh5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_dv46k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2p6gx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uaalh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2p6gx")
+}],
+"loop": 1,
+"name": &"Red",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_lxal8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_7ym2g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_nf7hj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_7ym2g")
+}],
+"loop": 1,
+"name": &"blue",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_lxal8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_7ym2g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_nf7hj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_uifh5")
+}],
+"loop": 0,
+"name": &"fog",
+"speed": 1.0
+}]
+
+[node name="LayeredPortrait" type="CanvasGroup" unique_id=905423550]
+script = ExtResource("1_uubi5")
+
+[node name="Layer1" type="Sprite2D" parent="." unique_id=1555883783]
+texture = ExtResource("2_o1y3s")
+
+[node name="Group1" type="Node2D" parent="." unique_id=282095847]
+
+[node name="Layer1" type="Sprite2D" parent="Group1" unique_id=1068780208]
+
+[node name="Layer2" type="Sprite2D" parent="Group1" unique_id=767317428]
+
+[node name="Animated" type="Node2D" parent="." unique_id=1657392048]
+visible = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Animated" unique_id=1797635490]
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/AnimatedSprite2D" unique_id=1825239983]
+
+[node name="Blue" type="AnimatedSprite2D" parent="." unique_id=868820577]
+sprite_frames = SubResource("SpriteFrames_5xotu")
+animation = &"blue"
+autoplay = "blue"
+frame = 1
+frame_progress = 0.10868172
+
+[node name="Red" type="AnimatedSprite2D" parent="." unique_id=984239508]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5xotu")
+animation = &"Red"
+autoplay = "Red"
+
+[node name="FOG" type="AnimatedSprite2D" parent="." unique_id=820691819]
+visible = false
+position = Vector2(-243, -59)
+scale = Vector2(0.41041666, 0.41041666)
+sprite_frames = SubResource("SpriteFrames_5xotu")
+animation = &"fog"
+autoplay = "fog"
+frame = 3
+frame_progress = 1.0

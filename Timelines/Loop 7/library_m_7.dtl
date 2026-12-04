@@ -6,7 +6,7 @@ Knightmare: ...
 VO: well, this is awkward.
 VO: what do you say to your worst enemy?
 label C1
-- How did Dagger and Lady Knightmare[br] even get into the library?[br]Last time I checked [br] vampires burn up in the sun. | [if {Choices.C_1} == 0.0] [else="hide"]
+- [VO] How did Dagger and Lady Knightmare[br] even get into the library?[br]Last time I checked [br] vampires burn up in the sun. | [if {Choices.C_1} == 0.0] [else="hide"]
 	Lizzy: So...
 	Lizzy: How did you and dagger get in here?
 	Lizzy: Isn't it like,
@@ -27,7 +27,7 @@ label C1
 	VO: at least she's semi-resonable.
 	set {Choices.C_1} += 1.0
 	jump C1
-- She seems really at [br] home in her new identity. [br] I wonder what inspired it? | [if {Choices.C_2} == 0.0] [else="hide"]
+- [VO] She seems really at [br] home in her new identity. [br] I wonder what inspired it? | [if {Choices.C_2} == 0.0] [else="hide"]
 	Lizzy: I have to ask, this whole knights costume—
 	Knightmare: It is not a costume, Elizabeth Springs. It is a way of life.
 	Lizzy: Uh,
@@ -39,7 +39,7 @@ label C1
 	Knightmare: Curiosity killed the dog.
 	Lizzy: ...
 	Lizzy: It's cat.
-	Lizzy: Curiosity killed that cat.
+	Lizzy: Curiosity killed the cat.
 	Knightmare: It does not matter.
 	Lizzy: c'mon, we like, came to an understanding earlier.
 	Lizzy: you can't reveal a crumb of backstory?

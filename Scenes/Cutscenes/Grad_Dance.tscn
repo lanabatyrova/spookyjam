@@ -1,0 +1,164 @@
+[gd_scene format=3 uid="uid://cbawl24akb7ea"]
+
+[ext_resource type="Script" uid="uid://blsjcvm6gvd78" path="res://addons/dialogic/Modules/Background/dialogic_background.gd" id="1_epvn2"]
+[ext_resource type="Texture2D" uid="uid://ceuohbufangc7" path="res://Temp Assets/school dance 3.png" id="2_poqgg"]
+[ext_resource type="Texture2D" uid="uid://cjwwprd60526x" path="res://assets/effects/dramatic lighting.png" id="3_n8ug6"]
+[ext_resource type="Texture2D" uid="uid://dw1cwqf4pj4qu" path="res://sprites/Extras/Barb_Dance_1.png" id="3_oyjoq"]
+[ext_resource type="Texture2D" uid="uid://cvotm12suqug1" path="res://sprites/Extras/Barb_Dance_2.png" id="4_roird"]
+[ext_resource type="Texture2D" uid="uid://b35xo5g3hwyw1" path="res://sprites/Extras/Lizzy_Dance_1.png" id="5_erquj"]
+[ext_resource type="Texture2D" uid="uid://mj8bj8oyqdsp" path="res://sprites/Extras/Lizzy_Dance_2.png" id="6_31fe0"]
+[ext_resource type="Texture2D" uid="uid://bjf3gbmuygdxd" path="res://assets/effects/lights1.png" id="8_36g02"]
+[ext_resource type="Texture2D" uid="uid://bmopnrakj45a0" path="res://assets/effects/lights2.png" id="9_bojl6"]
+[ext_resource type="Texture2D" uid="uid://co4rsak8p0x0i" path="res://assets/effects/lights3.png" id="10_62kq0"]
+[ext_resource type="Texture2D" uid="uid://da4c5nvvhodjb" path="res://assets/effects/lights2_1.png" id="11_qsfbu"]
+[ext_resource type="Texture2D" uid="uid://wy5tmw8ecajs" path="res://assets/effects/lights2_2.png" id="12_egxay"]
+[ext_resource type="Texture2D" uid="uid://wj6c51n3sdau" path="res://assets/effects/lights2_3.png" id="13_5l6la"]
+[ext_resource type="Texture2D" uid="uid://cret8vwgl7mxb" path="res://assets/effects/fog1.png" id="14_1duod"]
+[ext_resource type="Texture2D" uid="uid://c1s4uhd2i0m8e" path="res://assets/effects/fog2.png" id="15_vela4"]
+[ext_resource type="Texture2D" uid="uid://cbv8c4oxacy6p" path="res://assets/effects/fog3.png" id="16_g7c46"]
+[ext_resource type="Texture2D" uid="uid://741opxd6c0ym" path="res://assets/effects/fog4.png" id="17_csqx7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_oyjoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_roird")
+}, {
+"duration": 1.5,
+"texture": ExtResource("3_oyjoq")
+}, {
+"duration": 1.6,
+"texture": ExtResource("4_roird")
+}, {
+"duration": 0.5,
+"texture": ExtResource("3_oyjoq")
+}],
+"loop": 1,
+"name": &"B",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_erquj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_31fe0")
+}, {
+"duration": 1.5,
+"texture": ExtResource("5_erquj")
+}, {
+"duration": 0.5,
+"texture": ExtResource("6_31fe0")
+}, {
+"duration": 1.5,
+"texture": ExtResource("6_31fe0")
+}],
+"loop": 1,
+"name": &"L",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_36g02")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bojl6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_62kq0")
+}],
+"loop": 1,
+"name": &"Lights",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_qsfbu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_egxay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5l6la")
+}],
+"loop": 1,
+"name": &"Lights_2",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_1duod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_vela4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_g7c46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_csqx7")
+}],
+"loop": 0,
+"name": &"new_animation",
+"speed": 1.0
+}]
+
+[node name="Node2D" type="Node" unique_id=24868973]
+script = ExtResource("1_epvn2")
+metadata/_custom_type_script = "uid://blsjcvm6gvd78"
+
+[node name="SchoolDance3" type="Sprite2D" parent="." unique_id=1625409813]
+position = Vector2(568.00006, 332)
+scale = Vector2(0.6537037, 0.6537037)
+texture = ExtResource("2_poqgg")
+
+[node name="DramaticLighting" type="Sprite2D" parent="SchoolDance3" unique_id=1049602139]
+position = Vector2(123.909256, 30.594894)
+scale = Vector2(1.2407932, 1.2407931)
+texture = ExtResource("3_n8ug6")
+
+[node name="Dancing" type="Node2D" parent="SchoolDance3" unique_id=1354381898]
+position = Vector2(-151.44485, -33.65439)
+scale = Vector2(0.43561, 0.43561)
+
+[node name="Dancelights" type="AnimatedSprite2D" parent="SchoolDance3/Dancing" unique_id=1455822651]
+position = Vector2(75.38562, 609.16895)
+scale = Vector2(1.729644, 1.729644)
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"Lights"
+autoplay = "Lights"
+frame_progress = 0.067221195
+
+[node name="Dancelights2" type="AnimatedSprite2D" parent="SchoolDance3/Dancing" unique_id=71422793]
+position = Vector2(393.3138, 607.52954)
+scale = Vector2(1.729644, 1.729644)
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"Lights_2"
+autoplay = "Lights_2"
+frame_progress = 0.28093046
+flip_h = true
+
+[node name="Lizzy" type="AnimatedSprite2D" parent="SchoolDance3/Dancing" unique_id=1845304523]
+position = Vector2(608.8384, -24.475945)
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"L"
+autoplay = "L"
+frame_progress = 0.3901378
+
+[node name="Barb" type="AnimatedSprite2D" parent="SchoolDance3/Dancing" unique_id=959420804]
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"B"
+autoplay = "B"
+frame_progress = 0.02151466
+
+[node name="FOG" type="AnimatedSprite2D" parent="SchoolDance3/Dancing" unique_id=600523925]
+position = Vector2(523.24805, 73.74635)
+scale = Vector2(1.8300947, 1.8300946)
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"new_animation"
+autoplay = "new_animation"
+frame = 3
+frame_progress = 1.0

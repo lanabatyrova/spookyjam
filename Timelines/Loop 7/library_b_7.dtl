@@ -6,7 +6,7 @@ Lizzy: hey.
 ...
 VO: she's normally more talkative than this.
 VO: Juniper must be really affecting her.
-- I should comfort Barb, she looks [br]like she's having a tough time
+- [VO] I should comfort Barb, she looks [br]like she's having a tough time
 	Lizzy: How are you doing? Everything okay?
 	Lizzy: I'm here for you.
 	Barb: Are you trying to comfort me?
@@ -28,7 +28,7 @@ VO: Juniper must be really affecting her.
 	update Barb midright [animation="Tada" move_time="0.5"]
 	[wait time="3.0"]
 	update Barb center [move_time="0.4"]
-- emotional vulnerability [br] makes barb uncomfortable,[br] I should approach this [br] with a blase attitude.
+- [VO] emotional vulnerability [br] makes barb uncomfortable,[br] I should approach this [br] with a blase attitude.
 	Lizzy: what a wild tuesday.
 	...
 	Lizzy: you catch the big game?

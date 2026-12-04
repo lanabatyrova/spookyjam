@@ -133,6 +133,15 @@
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
+},
+"dance lights 2": {
+"export_overrides": {
+"image": "\"res://audio/Music/lp_effects.tscn\""
+},
+"mirror": false,
+"offset": Vector2(0, 200),
+"scale": 1.5,
+"scene": ""
 }
 },
 &"scale": 1.0

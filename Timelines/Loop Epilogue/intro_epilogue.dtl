@@ -1,4 +1,30 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+[alarm beeping]
 join Lizzy (Close Up) center
-Lizzy: i can't believe we did it.
-Lizzy: let's regroup later
+VO: oh no...
+VO: I thought I fixed this!
+[knocking on door]
+VO: huh?
+Lizzy: come in...?
+join Juniper (Close Up) left
+update Lizzy right [move_time="0.5" extra_data="show Eyes/Side"]
+Juniper: hey Lizzy.
+Juniper: everyone's downstairs.
+Juniper: also your parents are back.
+VO: oh thank god.
+Lizzy: morning, Juniper.
+Lizzy: did you sleep well?
+Lizzy: I haven't used those camping mattresses in forever, so I don't know how good they are.
+Juniper: yeah.
+Juniper: I had a dream.
+Juniper: it's been a while since I've done that.
+Lizzy: was it a good dream?
+Juniper: it was okay.
+Lizzy: I don't remember any of my dreams last night.
+Juniper: that means you didn't wake up in the middle of the night.
+Juniper: a full eight hours.
+Lizzy: no wonder I feel so restful.
+Juniper: I'll let you get ready.
+leave Juniper
+Lizzy: see you soon.
+leave --All--

@@ -2,11 +2,11 @@
 join Valerie (Close Up) left [animation="Fade In" extra_data="show Eyes/Wide, hide Brows/Default, show Brows/Down"]
 Valerie: Elizabeth.
 Valerie: Please help, they’re still fighting.
-join Lizzy (Close Up) right [animation="Fade In Up" length="0.2"]
+join Lizzy (Close Up) right [animation="Fade In Up" length="0.2" extra_data="show Eyes/Side"]
 Lizzy: Sorry, Val.
 Lizzy: They’ll wear each other out eventually.
 join Barb (Close Up) left [animation="Fade In Up" length="0.2"]
-join Noah (Close Up) right [animation="Fade In Up" length="0.2"]
+join Noah (Close Up) right [mirrored="true" animation="Fade In Up" length="0.2" extra_data="show Mouth/Pursed, show Animated/Pursed, hide Mouth/Default, show Brows/Concerned, hide Brows/Default"]
 update Valerie leftmost [move_time="0.2"]
 update Lizzy rightmost [move_time="0.2"]
 Barb: Well, Star Wars isn’t even a real sci-fi, it’s a fantasy—
@@ -14,9 +14,9 @@ Noah: They’re in space!
 Noah: How is that not science fiction?
 update Valerie left [move_time="0.2"]
 update Lizzy right [move_time="0.2"]
-update Barb leftmost [move_time="0.2"]
-update Noah rightmost [move_time="0.2"]
-Valerie: ...
+update Barb leftmost [move_time="0.2" extra_data="show Eyes/Side"]
+update Noah rightmost [move_time="0.2" extra_data="hide Brows/Concerned, show Brows/Default"]
+...
 Lizzy: Alright, listen up everybody.
 Barb: Lizzy, thank god,
 Barb: Can you tell Noah he’s being ridiculous.
@@ -25,15 +25,18 @@ Noah: Lizzy. Barb is out of hand!
 Noah: You gotta stop her.
 Lizzy: That’s not important right now.
 Lizzy: Dagger gave me Lady MacDeath’s phone number, so now we can locate her secret hidden underground lair.
+update Noah [extra_data="show Mouth/Default, hide Mouth/Pursed, hide Animated/Pursed"]
+Noah: wait that sounds awesome.
 Valerie: Underground vampire lair?
-Valerie: ...
+...
 Valerie: I think it’s best if I stay here.
 Valerie: To watch over the books, just in case.
 Lizzy: You’re not scared of Lady MacDeath are you?
+update Valerie [extra_data="hide Eyes/Wide, show Brows/Default, hide Brows/Down"]
 Valerie: No.
 Valerie: Nothing like that.
 Valerie: I would just... Prefer to stay here with my research materials.
-Barb: ...
+...
 Barb: You’re like a professional monster hunter, why are you such a chicken?
 Valerie: I’m not a monster hunter, I’m a monster researcher.
 Barb: Sure.
@@ -46,8 +49,8 @@ Barb: Totally not my fault.
 Lizzy: No this again...
 Valerie: Thank you, Elizabeth.
 Lizzy: Besides, Dagger is going to be there too. We’ll be fine.
-Valerie: ...
-Valerie: That doesn’t make me feel any better.
+...
+Valerie: That doesn’t disaude my worries.
 Lizzy: Okay people, let’s go!
 Noah: Wooooooo!!!
 Barb: Ugh.

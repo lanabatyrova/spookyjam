@@ -1,8 +1,15 @@
 [background arg="#000000ff" fade="0.0"]
+[background arg="res://assets/bgs/IMG_6445.png" fade="0.8" wait="true"]
+[wait time="7.0"]
+[background arg="#000000ff" fade="1.5" wait="true"]
+audio music "res://audio/Music/Al Sims.mp3" [volume="-10.0"]
 [background arg="res://Temp Assets/school dance 1.png" fade="1.0" wait="true"]
-join Barb right [mirrored="true" extra_data="hide ArmR, show Grad, hide Face, hide ArmL, hide Legs, hide Body, hide Hair, show Eyes,Side"]
+join "black screen" (50% black) center [animation="Fade In" length="0.7" z_index="-1"]
+join Lighting (dance lights) midleft [animation="Fade In" extra_data="hide Blue, show Red"]
+join Barb right [z_index="1" mirrored="true" extra_data="hide ArmR, show Grad, hide Face, hide ArmL, hide Legs, hide Body, hide Hair, show Eyes,Side"]
 Barb: Sigh.
-join Lizzy center [mirrored="true" extra_data="show Eyes/Side, show Grad, hide ArmL, hide Legs, hide Jacket, hide ArmsR, hide Face"]
+...
+join Lizzy center [z_index="1" mirrored="true" extra_data="show Eyes/Side, show Grad, hide ArmL, hide Legs, hide Jacket, hide ArmsR, hide Face"]
 Lizzy: why aren't you with your date, hot dave?
 update Barb [extra_data="show Eyes/Side"]
 Barb: hot dave and I had a falling out.
@@ -35,18 +42,15 @@ VO: i feel slightly less bad now
 	Barb: but i lead, because you've got two left feet.
 	Lizzy: aye aye, captain.
 	leave --All-- [animation="Fade Out Down"]
-	[background arg="#000000ff" fade="0.5" wait="true"]
-	audio music "res://audio/Hall of the Mountain King.mp3"
-	[background arg="res://Temp Assets/school dance 3.png" fade="0.0"]
-	join Lizzy midright [extra_data="show Eyes/Side, show Grad, hide ArmL, hide Legs, hide Jacket, hide ArmsR, hide Face"]
-	join Barb midleft [extra_data="hide ArmR, show Grad, hide Face, hide ArmL, hide Legs, hide Body, hide Hair, show Eyes,Side, show Grad/Blush3"]
-	update Lizzy [animation="Tada" repeat_forever="true"]
-	update Barb [animation="Tada" repeat_forever="true"]
+	[background arg="#000000ff" fade="1.4" wait="true"]
+	[background scene="res://Scenes/Cutscenes/Grad_Dance.tscn" fade="1.0"]
+	audio music "res://audio/Music/Alphaville - Forever Young (Official Video HD).mp3" [fade="1.2" volume="-10.0"]
+	
 	[wait time="10.0"]
-	leave --All--
-	audio music -
+	[wait_input]
 
 - [VO] she looks lonely all by herself.[br] I should try setting her up with Noah.
+	audio music "res://audio/Music/Sims House Party.mp3" [volume="-10.0"]
 	Lizzy: hey, it doesn't look like Noah is doing anything right now.
 	Lizzy: im sure juniper would be willing to lend him to you for one dance.
 	Barb: ew, I'd rather die.
@@ -56,7 +60,7 @@ VO: i feel slightly less bad now
 	Lizzy: I'll ask noah for you, so you're not embarassed.
 	Barb: no, that's worse.
 	Barb: I'll do it.
-	join Noah left
+	join Noah left [extra_data="show Grad, hide ArmL, hide ArmR, hide Body"]
 	Noah: hey I heard my name what's  up.
 	Lizzy: speak of the devil.
 	Lizzy: hey, noah, barb has something she wants to ask youn.
@@ -79,15 +83,16 @@ VO: i feel slightly less bad now
 	[wait time="5.0"]
 	VO: Awh, they're so cute.
 	leave --All--
-[background arg="#000000ff" fade="0.5" wait="true"]
-[background arg="res://Temp Assets/school dance 2.png" fade="0.0"]
+audio music "res://audio/Music/Sims House Party.mp3" [volume="-10.0"]
+[background arg="#000000ff" fade="1.2" wait="true"]
+[background arg="res://Temp Assets/school dance 2.png" fade="0.6"]
 join Lizzy (Close Up) right [extra_data="show Eyes/Side, show Grad, hide ArmL, hide Legs, hide Jacket, hide ArmsR, hide Face"]
 
 VO: i wonder where juniper is
 VO: i haven't seen her in a while.
 join Knightmare leftmost
-join Dagger left
-join Noah midleft [mirrored="true"]
+join Dagger left [extra_data="show Grad, hide ArmsR, hide ArmsL, hide Trenchcoat_behind, hide Trenchcoat_front"]
+join Noah midleft [mirrored="true" extra_data="show Grad, hide ArmL, hide ArmR, hide Body"]
 Noah: I challenge you to a keg stand!
 
 Knightmare: huzzah!

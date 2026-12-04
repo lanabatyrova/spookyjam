@@ -17,6 +17,15 @@
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
+"FOG": {
+"export_overrides": {
+"image": "\"res://audio/Music/lp_effects.tscn\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1.0,
+"scene": ""
+},
 "Lighting": {
 "export_overrides": {
 "image": "\"res://Design/lighting.png\""
@@ -25,6 +34,15 @@
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
+},
+"dance lights": {
+"export_overrides": {
+"image": ""
+},
+"mirror": false,
+"offset": Vector2(0, 400),
+"scale": 1.7,
+"scene": "res://audio/Music/lp_effects.tscn"
 }
 },
 &"scale": 1.0

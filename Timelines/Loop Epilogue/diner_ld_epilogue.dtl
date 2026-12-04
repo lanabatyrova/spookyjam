@@ -1,6 +1,6 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.0"]
 join Foreground (Diner Counter Day) rightmost [z_index="1"]
-join Dagger (Close Up) lefter
+join Dagger (Close Up) lefter [extra_data="hide Trenchcoat_front, hide Trenchcoat_behind, hide ArmsR/1, hide ArmsL/1, show ArmsR/2, show ArmsL/2"]
 join Knightmare (Close Up) midleft
 join Lizzy (Close Up) right [z_index="2" extra_data="show Eyes/Side"]
 Lizzy: you two look right at home behind the counter.

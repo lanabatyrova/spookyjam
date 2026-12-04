@@ -34,6 +34,8 @@
 [ext_resource type="Texture2D" uid="uid://bblqkrvbwx080" path="res://sprites/Noah/Face/noah mouth sad.png" id="23_8jqmc"]
 [ext_resource type="Texture2D" uid="uid://dfhujndtg5l67" path="res://sprites/Noah/Face/noah mouth scared.png" id="24_uqf8y"]
 [ext_resource type="Texture2D" uid="uid://lil7dx06tly2" path="res://sprites/Noah/Face/noah mouth pursed.png" id="25_3m43b"]
+[ext_resource type="Texture2D" uid="uid://dor50mb87ijh4" path="res://sprites/Noah/Face/noah mouth talking pursed 2.png" id="35_1m6rw"]
+[ext_resource type="Texture2D" uid="uid://bkfut8wqrekfv" path="res://sprites/Noah/Face/noah mouth talking pursed.png" id="35_ku8dx"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -97,6 +99,20 @@ _data = {
 &"RESET": SubResource("Animation_jnfwn"),
 &"Talking": SubResource("Animation_h8l3m")
 }
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_1m6rw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ku8dx")
+}],
+"loop": 1,
+"name": &"animated",
+"speed": 5.0
+}]
 
 [node name="LayeredPortrait" type="CanvasGroup" unique_id=1963196979]
 script = ExtResource("1_uubi5")
@@ -245,3 +261,10 @@ libraries/ = SubResource("AnimationLibrary_0w2nv")
 autoplay = &"Talking"
 
 [node name="Layer2" type="Sprite2D" parent="Animated" unique_id=711522311]
+
+[node name="Pursed" type="AnimatedSprite2D" parent="Animated" unique_id=1152370337]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5xotu")
+animation = &"animated"
+autoplay = "animated"
+frame_progress = 0.7356493
