@@ -44,6 +44,15 @@
 "scale": 0.75,
 "scene": ""
 },
+"Belt": {
+"export_overrides": {
+"image": "\"res://assets/Pickup Items/belt.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -150),
+"scale": 0.25,
+"scene": ""
+},
 "Daily Specials": {
 "export_overrides": {
 "image": "\"res://assets/Props/daily specials.png\""
@@ -69,6 +78,15 @@
 "mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1,
+"scene": ""
+},
+"Letter Closed Hold": {
+"export_overrides": {
+"image": "\"res://assets/Items/letter_closed.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -150),
+"scale": 0.2,
 "scene": ""
 },
 "POSTCARD delivered": {
@@ -123,6 +141,15 @@
 "mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1.0,
+"scene": ""
+},
+"Sewing Kit": {
+"export_overrides": {
+"image": "\"res://assets/Pickup Items/sewing_kit.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -190),
+"scale": 0.15,
 "scene": ""
 },
 "Shakespeare": {

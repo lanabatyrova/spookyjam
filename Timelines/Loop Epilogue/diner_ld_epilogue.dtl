@@ -72,8 +72,8 @@ label C1_choices
 	set {Choices.C_1} += 1.0
 	Lizzy: are you two going to grad?
 	Dagger: are we invited
-	Lizzy: absolutely.
-	Lizzy: i think it's going to be pretty wild.
+	Lizzy: sure, why not.
+	Lizzy: i think it's going to be pretty awesome.
 	Knightmare: i would be honored to attend the festival.
 	Lizzy: it's not really a festival...
 	Lizzy: more like a themed dance.
@@ -109,7 +109,7 @@ label C1_choices
 	Knightmare: i would love to engage your mother in combat to see if your natural strength has been passed on maternally.
 	Lizzy: uh, actually,
 	Lizzy: on second thought..
-	VO: it's probably best if they stay far away from eachother.
+	VO: it's probably best if they stay far away from each other.
 	jump C1
 
 label C1_after

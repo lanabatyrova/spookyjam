@@ -44,6 +44,7 @@
 [ext_resource type="Texture2D" uid="uid://c1lo6ptmmkjub" path="res://sprites/Lizzy/Face/IMG_6637.png" id="22_gw0kc"]
 [ext_resource type="Texture2D" uid="uid://c2p0xxse8nn4t" path="res://sprites/Lizzy/Lizzy_arm_bare.png" id="38_cn111"]
 [ext_resource type="Texture2D" uid="uid://cl2hyrgsuinpg" path="res://sprites/Lizzy/Lizzy_Sleeve.png" id="39_rp1t1"]
+[ext_resource type="Texture2D" uid="uid://cot7q4qud7c03" path="res://assets/Pickup Items/gradcap.png" id="45_6cbmr"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -353,3 +354,10 @@ texture = ExtResource("38_cn111")
 
 [node name="Sleeve" type="Sprite2D" parent="ArmsR/Ripped" unique_id=1892109204]
 texture = ExtResource("39_rp1t1")
+
+[node name="Cap" type="Sprite2D" parent="." unique_id=589805807]
+visible = false
+position = Vector2(-54, -703.99994)
+rotation = 0.046756864
+scale = Vector2(0.30351776, 0.22504696)
+texture = ExtResource("45_6cbmr")

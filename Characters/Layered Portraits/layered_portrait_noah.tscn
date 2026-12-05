@@ -36,6 +36,7 @@
 [ext_resource type="Texture2D" uid="uid://lil7dx06tly2" path="res://sprites/Noah/Face/noah mouth pursed.png" id="25_3m43b"]
 [ext_resource type="Texture2D" uid="uid://dor50mb87ijh4" path="res://sprites/Noah/Face/noah mouth talking pursed 2.png" id="35_1m6rw"]
 [ext_resource type="Texture2D" uid="uid://bkfut8wqrekfv" path="res://sprites/Noah/Face/noah mouth talking pursed.png" id="35_ku8dx"]
+[ext_resource type="Texture2D" uid="uid://cot7q4qud7c03" path="res://assets/Pickup Items/gradcap.png" id="37_4hom0"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -268,3 +269,10 @@ sprite_frames = SubResource("SpriteFrames_5xotu")
 animation = &"animated"
 autoplay = "animated"
 frame_progress = 0.7356493
+
+[node name="Cap" type="Sprite2D" parent="." unique_id=1231320489]
+visible = false
+position = Vector2(38, -689)
+rotation = 0.018500581
+scale = Vector2(0.3014398, 0.2377601)
+texture = ExtResource("37_4hom0")

@@ -1,12 +1,13 @@
 [background arg="res://assets/Locations/School/graduation.png" fade="0.0"]
-join Lizzy (Graduation) right [z_index="1"]
-join Barb (Graduation) righter [z_index="1" mirrored="true"]
-join Noah (Graduation) rightmost [mirrored="true"]
-join Valerie (Graduation) left [z_index="1"]
-join Mom (Graduation) lefter [z_index="1" mirrored="true"]
-join Dad (Graduation) leftmost [mirrored="true"]
+join Lizzy (Graduation) right [animation="Fade In Up" length="0.3" z_index="1" extra_data="show Cap"]
+join Barb (Graduation) righter [[animation="Fade In Up" length="0.3" z_index="1" mirrored="true" extra_data="show Cap"]
+join Noah (Graduation) rightmost [[animation="Fade In Up" length="0.3" mirrored="true" extra_data="show Cap"]
+join Valerie (Graduation) left [[animation="Fade In Up" length="0.3" z_index="1"]
+join Mom (Graduation) lefter [[animation="Fade In Up" length="0.3" z_index="1" mirrored="true"]
+join Dad (Graduation) leftmost [[animation="Fade In Up" length="0.3" mirrored="true"]
+join etc (Podium 1) center
 And now, a few words from this years Valedictorian, Juniper!
-join Juniper (Graduation) center [animation="Fade In"]
+join Juniper (Graduation) center [animation="Fade In" extra_data="show Cap"]
 Juniper: Thanks for making it out everyone.
 Noah: Whoooo
 Noah: Juniper for the win!
