@@ -1,3 +1,4 @@
 VO: This is a great belt.
 VO: maybe when this is all over...
 VO: I'll leave it for now.
+set {Choices.C_5} = 2.0

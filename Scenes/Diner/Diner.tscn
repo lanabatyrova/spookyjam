@@ -36,6 +36,8 @@
 [ext_resource type="Texture2D" uid="uid://bp1x25rh6pjun" path="res://assets/People/Val_1_Hover.png" id="34_hibcy"]
 [ext_resource type="Script" uid="uid://dfdnx43l2hm6s" path="res://Scenes/Library/valerie_library.gd" id="34_ywnvb"]
 [ext_resource type="Texture2D" uid="uid://7o5m76xhvn71" path="res://sprites/Val/Face/val glasses.png" id="36_ys6x5"]
+[ext_resource type="Texture2D" uid="uid://0j3uh7oghnxd" path="res://assets/conquestion.png" id="37_vdb52"]
+[ext_resource type="Script" uid="uid://b4626q4cljui4" path="res://Scenes/Diner/wherearethey.gd" id="38_ngijv"]
 
 [node name="Diner" type="Node2D" unique_id=1757622433]
 script = ExtResource("1_1iy0u")
@@ -56,6 +58,7 @@ scale = Vector2(0.6041666, 0.6083333)
 texture = ExtResource("3_kafqh")
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=1704070880]
+visible = false
 offset_left = 267.0
 offset_top = 90.0
 offset_right = 507.0
@@ -265,6 +268,16 @@ position = Vector2(-497.35492, 1012.4553)
 scale = Vector2(1.3520528, 1.4007981)
 texture = ExtResource("36_ys6x5")
 
+[node name="QuestionMark" type="TextureButton" parent="." unique_id=52647829]
+visible = false
+offset_left = 231.0
+offset_top = 234.0
+offset_right = 3828.0
+offset_bottom = 2651.0
+scale = Vector2(0.08814057, 0.13364004)
+texture_hover = ExtResource("37_vdb52")
+script = ExtResource("38_ngijv")
+
 [connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]
 [connection signal="pressed" from="RoomDoor" to="." method="_on_room_door_pressed"]
 [connection signal="pressed" from="BarbButton/BarbButton" to="BarbButton/BarbButton" method="_on_pressed"]
@@ -276,3 +289,4 @@ texture = ExtResource("36_ys6x5")
 [connection signal="pressed" from="Epilogue/Barb, Noah, and Juniper" to="Epilogue/Barb, Noah, and Juniper" method="_on_pressed"]
 [connection signal="pressed" from="Epilogue/Mom and Dad" to="Epilogue/Mom and Dad" method="_on_pressed"]
 [connection signal="pressed" from="Epilogue/ValerieButton" to="Epilogue/ValerieButton" method="_on_pressed"]
+[connection signal="pressed" from="QuestionMark" to="." method="_on_question_mark_pressed"]

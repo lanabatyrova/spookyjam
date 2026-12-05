@@ -97,6 +97,7 @@ directories/dtl_directory={
 "graveyard_d_4": "res://Timelines/Loop 4/graveyard_d_4.dtl",
 "graveyard_d_5": "res://Timelines/Loop 5/graveyard_d_5.dtl",
 "graveyard_dbnm_6": "res://Timelines/Loop 6/graveyard_dbnm_6.dtl",
+"graveyard_vbndm_7": "res://Timelines/Loop 7/graveyard_vbndm_7.dtl",
 "group Polaroid": "res://Scenes/Transition Locations/group Polaroid.dtl",
 "hallway_b_3": "res://Timelines/Loop 3/hallway_b_3.dtl",
 "hallway_j_4": "res://Timelines/Loop 4/hallway_j_4.dtl",
@@ -169,7 +170,8 @@ directories/dtl_directory={
 "test_game_timeline": "res://Timelines/test/test_game_timeline.dtl",
 "test_timeline_d3": "res://Timelines/test/test_timeline_d3.dtl",
 "test_timeline_d5": "res://Timelines/test/test_timeline_d5.dtl",
-"unnecessary_item": "res://Timelines/unnecessary_item.dtl"
+"unnecessary_item": "res://Timelines/unnecessary_item.dtl",
+"wherearethey": "res://Timelines/Loop 3/wherearethey.dtl"
 }
 layout/style_directory={
 "": "res://Default_Style.tres",

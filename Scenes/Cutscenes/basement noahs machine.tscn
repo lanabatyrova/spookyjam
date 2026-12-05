@@ -2,8 +2,28 @@
 
 [ext_resource type="Script" uid="uid://blsjcvm6gvd78" path="res://addons/dialogic/Modules/Background/dialogic_background.gd" id="1_4e3vp"]
 [ext_resource type="Texture2D" uid="uid://d17fpwoqrqn34" path="res://assets/ripped_belt.png" id="2_apqac"]
-[ext_resource type="Texture2D" uid="uid://hbmnotj4ag7" path="res://assets/Locations/Basement.png" id="2_r2ow4"]
+[ext_resource type="Texture2D" uid="uid://d13m51s5wg36t" path="res://assets/Locations/boilerroom glitter.png" id="2_co3sp"]
 [ext_resource type="Texture2D" uid="uid://cjmdkr4c8170p" path="res://assets/noah_destroyed_contraption.png" id="3_r2ow4"]
+[ext_resource type="Texture2D" uid="uid://c1s2a7jj5a6pp" path="res://assets/con1.png" id="4_co3sp"]
+[ext_resource type="Texture2D" uid="uid://dhmmx35r33ivm" path="res://assets/con2.png" id="5_vbxlk"]
+[ext_resource type="Texture2D" uid="uid://v38ldb0hi5q4" path="res://assets/con3.png" id="6_ubede"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1lroi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_co3sp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vbxlk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ubede")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
 
 [node name="DialogicBackground" type="Node" unique_id=621745587]
 script = ExtResource("1_4e3vp")
@@ -18,16 +38,25 @@ offset_right = 576.0
 offset_bottom = 363.0
 
 [node name="Basement" type="Sprite2D" parent="Control" unique_id=324616892]
-scale = Vector2(0.6530093, 0.6530093)
-texture = ExtResource("2_r2ow4")
+position = Vector2(32, 0)
+scale = Vector2(0.6160164, 0.6160164)
+texture = ExtResource("2_co3sp")
 
 [node name="NoahContraption" type="Sprite2D" parent="Control" unique_id=934771943]
-position = Vector2(191, -66)
+visible = false
+position = Vector2(118, -66)
 scale = Vector2(0.22835153, 0.2283515)
 texture = ExtResource("3_r2ow4")
 
+[node name="NoahDestroyedContraption" type="AnimatedSprite2D" parent="Control" unique_id=1887037008]
+position = Vector2(125, -65)
+scale = Vector2(0.2517115, 0.2517115)
+sprite_frames = SubResource("SpriteFrames_1lroi")
+autoplay = "default"
+
 [node name="RippedBelt" type="Sprite2D" parent="Control" unique_id=1053581139]
-position = Vector2(23.999992, 256.00003)
+visible = false
+position = Vector2(23.999992, 231.00003)
 rotation = -0.550405
 scale = Vector2(0.09054549, 0.09054549)
 texture = ExtResource("2_apqac")

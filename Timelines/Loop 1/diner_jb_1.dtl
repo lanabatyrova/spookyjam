@@ -1,13 +1,14 @@
 [background scene="res://Scenes/Cutscenes/Diner_Prologue.tscn" fade="0.5"]
-join Foreground center [animation="Fade In" z_index="1"]
-join Juniper (Close Up) midleft [animation="Fade In" length="0.3" z_index="-1"]
-join Barb (Close Up) lefter [animation="Fade In" length="0.3"]
-join Lizzy (Close Up) righter [animation="Slide From Right" length="0.8" wait="true" z_index="2"]
+join Foreground center [z_index="1"]
+join Lizzy (Close Up) righter [animation="Fade In" length="1.0" z_index="2" extra_data="show Eyes/Side"]
+join Barb (Close Up) lefter [animation="Fade In" length="1.0" extra_data="hide Legs, shoe Eyes/Side"]
+join Juniper (Close Up) midleft [animation="Fade In" length="1.0" z_index="-1" extra_data="hide Body/Legs"]
+join etc (Diner Legs 1) center [animation="Instant In" z_index="-2"]
 
 Barb: You’re out of jam.
 Lizzy: Hello to you too. Also I told you to stop taking those!
 Lizzy: They’re for paying customers only.
-Barb: You won’t have any paying customers if I review bomb you.
+Barb: You won’t have any paying customers if I send an anonymous tip to the health inspector.
 VO: Why do I even bother...
 Juniper: Are you feeling any better? You seem to be back to your old self.
 Lizzy: After the day I’ve had... It’s nice to see you two enjoying a quiet moment.

@@ -37,6 +37,7 @@ scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("1_6uvpq")
 
 [node name="Mr Bright" type="TextureButton" parent="OfficeDay" unique_id=84491466]
+visible = false
 offset_left = 174.19345
 offset_top = -396.4978
 offset_right = 937.1935
@@ -48,15 +49,12 @@ texture_click_mask = ExtResource("5_vc6jk")
 script = ExtResource("6_7y8d0")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="OfficeDay" unique_id=1672000606]
+visible = false
 position = Vector2(316.86633, -13.271933)
 scale = Vector2(0.37608382, 0.37608382)
 sprite_frames = ExtResource("6_vc6jk")
 animation = &"Bright"
 autoplay = "Bright"
-
-[node name="OfficeDaya2" type="Sprite2D" parent="OfficeDay" unique_id=1038406416]
-scale = Vector2(0.99999994, 0.99999994)
-texture = ExtResource("6_ci00b")
 
 [node name="OfficeNight" type="Node2D" parent="." unique_id=1572400876]
 visible = false
@@ -66,6 +64,32 @@ scale = Vector2(0.60277766, 0.60277766)
 [node name="OfficeNighta" type="Sprite2D" parent="OfficeNight" unique_id=473059327]
 scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("2_w8q14")
+
+[node name="Mr_Bright" type="Node2D" parent="." unique_id=1416388987]
+position = Vector2(578.00006, 321.00003)
+scale = Vector2(0.60277766, 0.60277766)
+
+[node name="Mr Bright" type="TextureButton" parent="Mr_Bright" unique_id=278756726]
+offset_left = 174.19345
+offset_top = -396.4978
+offset_right = 937.1935
+offset_bottom = 1637.5022
+scale = Vector2(0.37608382, 0.37608382)
+texture_normal = ExtResource("3_7y8d0")
+texture_hover = ExtResource("4_ci00b")
+texture_click_mask = ExtResource("5_vc6jk")
+script = ExtResource("6_7y8d0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Mr_Bright" unique_id=390426089]
+position = Vector2(316.86633, -13.271933)
+scale = Vector2(0.37608382, 0.37608382)
+sprite_frames = ExtResource("6_vc6jk")
+animation = &"Bright"
+autoplay = "Bright"
+
+[node name="OfficeDaya2" type="Sprite2D" parent="Mr_Bright" unique_id=1038406416]
+scale = Vector2(0.9999999, 0.9999999)
+texture = ExtResource("6_ci00b")
 
 [node name="Lostandfoundbelow" type="Sprite2D" parent="." unique_id=1037237561]
 position = Vector2(125.91614, 340.1764)
@@ -123,6 +147,7 @@ texture_hover = ExtResource("12_dulhp")
 [node name="Node2D" type="Node2D" parent="." unique_id=924122239]
 
 [connection signal="pressed" from="OfficeDay/Mr Bright" to="OfficeDay/Mr Bright" method="_on_pressed"]
+[connection signal="pressed" from="Mr_Bright/Mr Bright" to="Mr_Bright/Mr Bright" method="_on_pressed"]
 [connection signal="pressed" from="LostFound" to="LostFound" method="_on_pressed"]
 [connection signal="pressed" from="LostFoundNoBelt" to="LostFoundNoBelt" method="_on_pressed"]
 [connection signal="pressed" from="Belt" to="Belt" method="_on_pressed"]

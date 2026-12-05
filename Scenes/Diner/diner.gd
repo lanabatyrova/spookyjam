@@ -6,6 +6,7 @@ extends Node2D
 @onready var noah = $NoahButton
 @onready var evening = $DinerNight
 @onready var epilogue = $Epilogue
+@onready var question = $QuestionMark
 
 var current_day: int
 
@@ -25,6 +26,7 @@ func update_day(day: int):
 	noah.visible = day in [1,2] && GameState.midpoint_reached
 	evening.visible = GameState.midpoint_reached
 	epilogue.visible = day in [8]
+	question.visible = day in [3] && GameState.midpoint_reached
 
 func _on_door_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Street/Street.tscn")
@@ -34,3 +36,7 @@ func _on_room_door_pressed() -> void:
 
 func _on_texture_button_pressed() -> void:
 	Dialogic.start("res://Scenes/Diner/menu.dtl")
+
+
+func _on_question_mark_pressed() -> void:
+	Dialogic.start("res://Timelines/Loop 3/wherearethey.dtl")

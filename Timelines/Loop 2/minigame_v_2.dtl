@@ -6,6 +6,7 @@ audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-
 [wait time="1.5"]
 Lizzy: I have proof!
 Valerie: Alright then.
+...
 label Journal Select
 do MenuManager.open_journal()
 [wait_input]
@@ -69,7 +70,11 @@ Valerie: But I'll start researching right away.
 Lizzy: Good. For all we know you'll get reset again tomorrow and you'll have to start all over.
 Valerie: Well, at least you know how to convince me now.
 VO: Ugh. It'll be really annoying to have to do all that again. Oh well.
-Lizzy: Alright, you do your research thing, and call me if you find anything. I'm going to go do something less boring.
+Lizzy: Alright, you do your research thing, and call me if you find anything.
+Valerie: You know how I detest phones, Elizabeth.
+Lizzy: Fine, you can send me a letter if you want.
+Lizzy: I'm not picky.
+Lizzy: I'm gonna go do something less boring now.
 Valerie: Why do I get the feeling this something is going to be ill advised.
 Lizzy: No idea what you're talking about!
 do GameState.end_minigame()

@@ -4,7 +4,7 @@ audio music "res://audio/Character Sounds/main menu backtrack 2.wav" [volume="-5
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="1.0" transition="Push Up"]
 join Juniper (Animated) left [extra_data="show Brows/Concerned, hide Brows/Default, show Mouth/Unamused, hide Mouth/Default, show Arms_L/1, hide Arms_L/3"]
 join Lizzy (Animated) right [extra_data="show Mouth/2, hide Mouth/Default, show Eyes/Side"]
-join "black screen" (Tv Overlay) center [animation="Fade In" length="0.8" wait="true" z_index="1"]
+join background (Tv Overlay Mm) center [animation="Fade In" length="0.8" wait="true" z_index="2"]
 [wait time="1.5"]
 VO: Come on, Lizzy. Everything has led to this.
 VO: She’s your best friend.
@@ -18,7 +18,7 @@ if {is_success} == true:
 		Lizzy: Back in the diner, when we all shared our favourite Vermilion Hills weird moment, I couldn’t choose.
 		Lizzy: and you called it a cop out, but it’s true.
 		Lizzy: I wouldn’t trade any of them for the world.
-		Juniper: ...
+		...
 		Lizzy: the good.
 		Lizzy: the bad.
 		Lizzy: the sort of okay, but not really remarkable moments too.
@@ -39,12 +39,15 @@ if {is_success} == true:
 		Lizzy: But this isn’t living, Jay.
 		Lizzy: it’s having the same conversations over and over and over again. Experiencing the same stupid math exam.
 		Lizzy: That sounds incredibly lonely.
-		Juniper: ...
+		...
 		Juniper: You have no idea.
 	
 	
 	elif {current_item} == "noah":
-		join Noah center
+		join Noah center [z_index="3" mirrored="true"]
+		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
+		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"] 
 		Noah: Dude,
 		Noah: Real talk,
 		Noah: you've got to snap out of this.
@@ -70,7 +73,7 @@ if {is_success} == true:
 		...
 		Juniper: it’s coated in batter—
 		Noah: Yeah, I know, but it’s like, who figured that out?
-		Noah: like did this accidentally drop ice cream in the vat of oil and then it turned out okay?
+		Noah: like did someone accidentally drop ice cream in the vat of oil and then it turned out okay?
 		Noah: accidents and unexpected miracles!
 		Noah: can’t get that in a time loop.
 		...
@@ -79,9 +82,14 @@ if {is_success} == true:
 		Noah: and mars bars!
 		Noah: like, what?!
 		leave Noah
+		leave Foreground [animation="Instant Out"]
+		leave "black screen" [animation="Instant Out"]
 	
 	elif {current_item} == "barb":
-		join Barb center
+		join Barb center [z_index="3" mirrored="true"]
+		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
+		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"]  
 		Barb: Juniper, you know you’re acting super totally not okay right?
 		Barb: like my mom throwing away all of my dad's things when he filed for divorce because she cheated on him with her personal tennis trainer levels of not okay.
 		VO: Barb's mom cheated with her personal tennis trainer?
@@ -89,7 +97,7 @@ if {is_success} == true:
 		Juniper: This is all for a good reason—
 		Barb: Save the rationalizing crap for someone who doesn’t know how incredibly and infuriating compassionate you are.
 		Barb: everything you do and say drives me up the damn wall,
-		Barb: because everytime I’m like, she’s figuring it out.
+		Barb: because every time I’m like, she’s figuring it out.
 		Barb: she’s doing the right thing.
 		Barb: even if she doesn't get what she wants.
 		Barb: and make it look so effortless.
@@ -105,10 +113,15 @@ if {is_success} == true:
 		Barb: Get it together!
 		...
 		leave Barb
+		leave Foreground [animation="Instant Out"]
+		leave "black screen" [animation="Instant Out"]
 	
 	
 	elif {current_item} == "valerie":
-		join Valerie center
+		join Valerie center [z_index="3" mirrored="true"]
+		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
+		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"]  
 		Valerie: The only reason that you are taking this course of action is because you feel it necessary.
 		Valerie: and even with your clairvoyance, you do not know what the future holds.
 		Valerie: seeing a single piece of an impossibly large picture...
@@ -128,9 +141,14 @@ if {is_success} == true:
 		Lizzy: Well said, Val.
 		Juniper: ...
 		leave Valerie
+		leave Foreground [animation="Instant Out"]
+		leave "black screen" [animation="Instant Out"]
 	
 	elif {current_item} == "knightmare":
-		join Knightmare center
+		join Knightmare center [z_index="3"]
+		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
+		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"]  
 		Knightmare: You are a powerful psychic and a formidable foe. I’ve always deeply respected you out of all the annoying children.
 		...
 		Juniper: uh.
@@ -150,7 +168,7 @@ if {is_success} == true:
 		Knightmare: What would you say if I offered a position as my second in command?
 		Lizzy: Okay, wait, hang on—
 		Juniper: um.
-		join Dagger offright
+		join Dagger midright
 		Dagger: my... Lady?
 		Knightmare: oh do shut up right now, Dagger, can’t you see the goth and I are having a tender moment?
 		Lizzy: you consider this tender?
@@ -158,9 +176,14 @@ if {is_success} == true:
 		...
 		leave Dagger
 		leave Knightmare
+		leave Foreground [animation="Instant Out"]
+		leave "black screen" [animation="Instant Out"]
 	
 	elif {current_item} == "dagger":
-		join Dagger center
+		join Dagger center [z_index="3"]
+		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
+		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"]
 		Dagger: Juniper,
 		Dagger: Lizzy has shared with me how much she cares for you.
 		Dagger: How much you support your friends. Your family. Your town.
@@ -182,6 +205,8 @@ if {is_success} == true:
 		Dagger: What is immortality if not reliving the same moment over and over again?
 		...
 		leave Dagger
+		leave Foreground [animation="Instant Out"]
+		leave "black screen" [animation="Instant Out"]
 	
 	elif {current_item} == "j_bffs":
 		Lizzy: When I first moved here, you were the one that made me feel welcomed.
@@ -203,7 +228,7 @@ if {is_success} == true:
 	join "Strike Ball" leftmost [animation="Zoom In" length="9.0"]
 	leave "Strike Ball" [animation="Slide To Right" length="1.1" wait="true"]
 	if {strikes_number} == 1.0:
-		join Minigame (1C) center
+		join Minigame (1C) center [z_index="4"]
 	elif {strikes_number} == 2.0:
 		update Minigame (2c) center
 		Juniper: Stop.
@@ -270,16 +295,13 @@ if {is_success} == true:
 		Juniper: We’re in a TV show called Lizzy Springs Monster Hunter and Werewolf,
 		Juniper: And after this episode...
 		Juniper: There’s nothing.
-		join Valerie righter
-		Valerie: Hm.
-		leave Valerie
-		join Barb offright
-		Barb: Um, I think I’d  know if we were in a TV show.
+		join Barb righter
+		Barb: Um, I think I’d know if we were in a TV show.
 		leave Barb
 		Juniper: I’ve been rewinding the season, keeping us one episode before the finale.
 		Juniper: If you stop me now, you’ll be killing everyone.
-		join Knightmare midleft
-		Knightmare: Rewinding the tape?
+		join Knightmare righter
+		Knightmare: Rewinding?
 		Knightmare: Psychic tall one, how do you go about doing such a thing?
 		Lizzy: Please don’t be getting any ideas, Knightmare.
 		...
@@ -292,7 +314,7 @@ set {is_success} = false
 if {strikes_number} < 7.0:
 	jump Journal Select
 update Minigame (7c) [animation="Tada" length="0.3" wait="true" repeat="5"]
-join "black screen" center [animation="Instant In" z_index="2"]
+join "black screen" center [animation="Instant In" z_index="3"]
 
 [background fade="0.0"]
 audio music - [fade="4.0"]

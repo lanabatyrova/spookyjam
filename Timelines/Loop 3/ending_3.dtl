@@ -1,38 +1,63 @@
-join Lizzy right [animation="Fade In Up"]
+[background arg="#000000ff" fade="1.6" wait="true"]
+audio music "res://audio/Music/Giant Wyrm.mp3" [fade="0.6" volume="-20.0"]
 [background scene="res://Scenes/Cutscenes/basement noahs machine.tscn" fade="0.5"]
-join Barb (Animated) left [animation="Fade In Up"]
+join "Strike Ball" (Ruined Belt Found) center [animation="Instant In"]
+join Lizzy (Animated) right [animation="Fade In Up" extra_data="show Eyes/Side"]
+Lizzy: Damn it.
+Lizzy: He must already be in the hospital.
+join Barb (Animated) left [animation="Fade In Up" extra_data="show Eyes/Side"]
 Barb: Um, what the hell is this?
-join Item center
+Lizzy: Noah's glitter machine.
+Lizzy: I thought I could catch him before it exploded.
+update Lizzy [extra_data="show Eyes/Down, show Brows/Confused, hide Brows/Default"]
+Lizzy: Huh, what's this on the ground?
+update "Strike Ball" (Ruined Belt) right [z_index="2" mirrored="false" move_time="0.4"]
 Lizzy: It looks like… a piece of glittery beef jerky.
 VO: Now I’m hungry.
-leave Item
-Barb: Oooh my god. It's part of one of Noah's contraptions.
-
-Lizzy: "contraptions"?
-Barb (Animated): You know him and his whacky inventions or whatever. He was probably planning something to ruin grad.
-Lizzy: What does the beef jerky have to do with anything?
-Barb: It’s not beef jerky, Lizzy. Ugh, you’re such a dog.
+update Barb center [move_time="0.6"]
+Barb: Give me that.
+update "Strike Ball" midright [move_time="0.4"]
+update Lizzy [extra_data="hide Brows/Confused, show Brows/Default, hide Eyes/Down"]
 Lizzy: Hey!
-Barb: It looks like the sorry remains of a ....... belt.
-Barb: The structural integrity of faux leather is weaker compared to the high quality of genuine leather.
+Barb: It looks like the sorry remains of a...
+Barb:  belt.
+Barb: The structural integrity of faux leather is weaker compared to the quality of genuine leather.
 Barb: but he must’ve cheaped out. Just goes to show that the real thing is worth the money.
-VO: to stop his machine from breaking... he just needs a higher quality belt.
-VO: I’ve got like a million of those.
-Lizzy: good work, Barb. You should be a private detective.
+leave "Strike Ball" [animation="Fade Out Down"]
+
+if {Choices.C_5} == 2.0:
+	VO: I think I saw a really nice belt earlier in the lost and found.
+else:
+	Barb: Speaking of, There's a totally steller belt in mr. bright's office.
+	Barb: I think it would so match your shoes.
+	Lizzy: I'll check it out.
+set {Choices.C_5} = 0
+Lizzy: good work, Barb.
+Barb: Don't mention it.
+Barb: and I mean that literally.
+Barb: Don't mention this to anybody.
+Lizzy: You know what,
+Lizzy: We should start a private detective firm.
+Lizzy: We could call it Liz and Barb.
 Barb: I’d rather die, thanks.
-Lizzy: ...
-Barb: I mean, yeah, maybe. Could be fun.
-Lizzy: ...
-Lizzy: how is that worse?
+...
+Barb: I mean, yeah, maybe.
+...
+VO: I didn't expect that to hurt me as much as it did.
 Barb: Well, what do we do now?
-Lizzy: I guess we wait for the next loop so I can tell Noah his machine is going to break. Then he’ll believe me.
+Lizzy: I guess we wait for the next loop so I can tell Noah his machine is going to break.
+Lizzy: or fix the machine.
 update Barb [animation="Bounce" length="0.3" repeat="2"]
 Barb: No! Don’t fix it!
-Barb: He wants to ruin graduation with it!
 Lizzy: Sorry, Barb, but this thing’s bigger than graduation.
+...
+[wait time="2.0"]
+update Barb [mirrored="true"]
 Barb: It’s fine, I can just sabotage it later.
 Lizzy: Just do it after I convince him, okay?
+update Barb [extra_data="hide Eyes/Side"]
 Barb: No promises.
+...
 [background arg="res://assets/to be continued.png" fade="2.0"]
 leave --All-- [animation="Fade Out" length="2.0"]
 [wait time="1.0"]
@@ -43,3 +68,5 @@ set {Interaction} = 4.0
 do GameState.make_item_collectible("belt")
 do GameState.next_day()
 jump rewind/
+update Lizzy
+update Lizzy

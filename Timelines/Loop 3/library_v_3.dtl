@@ -7,22 +7,26 @@ Lizzy: All I've managed to accomplish so far is be eaten by zombies twice and st
 update Valerie [animation="Bounce" length="0.4" wait="true"]
 Valerie: Don't tell me you confronted Lady MacDeath alone...
 Lizzy: What? It seemed like the best idea.
-Valerie: Oh, Lizzy... perhaps it's good that there's a time loop. It could teach you a valuable lesson.
-Lizzy: What ever. I'm done with learning.
+Valerie: Oh, Lizzy...
 
 Valerie: Have you had any luck with figuring out how to convince the others?
-Lizzy: Well, Barb hasn’t tried on her dress yet, not while she’s taking that terrible math exam.
-Lizzy: Noah gets hauled to detention and then the hospital.
+Lizzy: Well,
+Lizzy: I think it's too late for Noah.
+Lizzy: He's probably exploded by now.
 Valerie: Oh dear...
-Lizzy: Um. Juniper is kinda floaty. She hasn’t really held a long conversation with me.
+Lizzy: He's fine, just in the hospital.
+Valerie: I wouldn't call that "fine" exactly...
+Lizzy: Juniper is acting really floaty. I haven't been able to hold a conversation with her.
 Lizzy: It’s weird.
 Valerie: The time loop is probably affecting her more than the others because of her clairvoyance.
 Valerie: I’m not well versed in the science behind psychic abilities, but they’re often sensitive to even the tiniest changes in the paranatural.
 Lizzy: poor Juniper. I better stop what ever magic Lady MacDeath is using.
 Valerie: If it’s indeed magic. It may be something else...
-Lizzy: I guess I’ll go try and convince either Noah or Barb.
+Lizzy: I might be able to catch Barb before she tries on her dress.
 Lizzy: You know, she told me this crazy story about getting lost and eating a bug.
-Valerie: It’s alright, you don’t have to tell me.
+Valerie: It’s alright,
+Valerie: you don’t have to tell me.
+...
 Valerie: good luck.
 Lizzy: Thanks.
 do GameState.make_item_collectible("sewing_kit")

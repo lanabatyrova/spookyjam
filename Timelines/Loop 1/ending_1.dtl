@@ -3,7 +3,7 @@ join Lizzy (Animated) right [animation="Fade In" length="0.9"]
 [background arg="res://assets/Locations/street night new.png" fade="1.0"]
 VO: Well, that could've been better.
 [wait time="0.4"]
-audio "res://audio/Character Sounds/floraphonic-spooky-movement-violin-6-186910.mp3"
+audio "res://audio/Character Sounds/floraphonic-spooky-movement-violin-6-186910.mp3" [volume="-10.0"]
 join Dagger (Animated) left [animation="Fade In" length="2.0" wait="true" mirrored="true"]
 [wait time="0.5"]
 Lizzy: Dagger!
@@ -12,18 +12,18 @@ Dagger: It may be best if you left town, or hid somewhere safe for what’s comi
 Dagger: if something was to happen to you.
 Dagger: I…
 Lizzy: Look, Dagger,
-Lizzy: But I’m alive right now!.
+Lizzy: You're always acting like I'm dead or I'm dying or doomed or any other number of terrible scenerios you run through,
+Lizzy: But I’m alive right now!
 Lizzy: See, check my pulse!
 Lizzy: actually you can probably hear it with your creepy vampire powers or what ever.
 Lizzy: When will you get it through your thick lucious curls!
 Lizzy: There’s more going on.
 Dagger: …
 Dagger: I apologize for getting in the way.
-update Dagger offleft [wait="true" mirrored="false" move_time="0.5"]
+update Dagger offleft [wait="true" mirrored="true" move_time="0.5"]
 Lizzy: Dagger—
 Lizzy: I didn’t.
 Lizzy: …
-set {Interaction} = 2.0
 leave Lizzy [animation="Fade Out"]
 [background arg="#000000ff" fade="1.0" wait="true"]
 [background arg="res://assets/to be continued.png" fade="1.0" wait="true"]

@@ -127,7 +127,7 @@ Lizzy: okay!
 Valerie: it would be best if you didn't damage school property.
 Valerie: Remember the school play?
 Valerie: we don't want too many questions we can't answer.
-update Lizzy [mirrored="false"]
+update Lizzy [mirrored="true"]
 Lizzy: Oh, I'll be careful.
 Lizzy: Wink.
 Valerie: Did you just say wink?
@@ -202,7 +202,7 @@ Lizzy: Are you seriously telling us you’re going to let a ruined dress mess up
 update Barb [mirrored="true"]
 Barb: Uh, yeah?
 Barb: this dress was half the reason I wanted to go.
-Barb: to show off it off!
+Barb: to show it off!
 Lizzy: Well, the Barb I know, doesn’t give up.
 Lizzy: remember the time you almost exploded?
 Lizzy: did you give up then?

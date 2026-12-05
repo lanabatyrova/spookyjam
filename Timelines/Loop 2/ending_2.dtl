@@ -1,7 +1,14 @@
 join Lizzy (Animated) center [animation="Fade In" length="0.9" extra_data="show Mouth/Closed, hide Mouth/Default"]
 [background arg="res://assets/Locations/graveyard_night.png" fade="1.0"]
 audio music "res://audio/Music/Celtic Impulse.mp3" [volume="-10.0"]
-VO: Alright, time to stop this thing once and for all.
+join "Strike Ball" (Shakespeare) center
+VO: Huh. What's this?
+VO: The Complete works of shakespeare?
+VO: ...
+VO: Wow, this this is heavily annotated.
+VO: Not a casual fan.
+leave "Strike Ball" 
+VO: Alright, time to stop this once and for all.
 VO: I hope i'm not too late.
 join "Lady MacDeath" left [animation="Fade In" length="3.0" wait="true" extra_data="show Mouth/Smile wide, show Eyes/Side"]
 update Lizzy right [animation="Bounce" wait="true" extra_data="show Eyes/Side, hide Eyes/Wide"]

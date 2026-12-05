@@ -17,6 +17,15 @@
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
+"Diner Legs 1": {
+"export_overrides": {
+"image": "\"res://sprites/Extras/Sitting/diner legs 1.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "Lake Legs": {
 "export_overrides": {
 "image": "\"res://sprites/lake_legs.png\""
@@ -26,13 +35,31 @@
 "scale": 1,
 "scene": ""
 },
+"Legs Diner 2": {
+"export_overrides": {
+"image": "\"res://sprites/Extras/Sitting/legs_diner_2.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Legs Diner 3": {
+"export_overrides": {
+"image": "\"res://sprites/Extras/Sitting/legs_diner_3.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "Podium 1": {
 "export_overrides": {
 "image": "\"res://assets/Locations/School/Podium_1.png\""
 },
 "mirror": false,
 "offset": Vector2(0, -180),
-"scale": 0.4,
+"scale": 0.5,
 "scene": ""
 }
 },

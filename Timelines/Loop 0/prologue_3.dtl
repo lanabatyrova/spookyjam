@@ -2,9 +2,10 @@
 [dress shopping montage]
 [background scene="res://Scenes/Cutscenes/Diner_Prologue.tscn" fade="0.0"]
 join Foreground center [z_index="1"]
-join Lizzy (Close Up) righter [animation="Fade In" length="1.0"]
-join Barb (Close Up) midleft [animation="Fade In" length="1.0"]
-join Juniper (Close Up) lefter [animation="Fade In" length="1.0" z_index="-1"]
+join Lizzy (Close Up) righter [animation="Fade In" length="1.0" extra_data="hide Legs/Legs2"]
+join Barb (Close Up) lefter [animation="Fade In" length="1.0" extra_data="hide Legs"]
+join Juniper (Close Up) midleft [animation="Fade In" length="1.0" z_index="-1" extra_data="hide Body/Legs"]
+join etc (Diner Legs 1) center [animation="Instant In" z_index="-2"]
 Lizzy: I never want to see a dress again.
 Barb: I think I managed to pick out cute dresses for all of us, even if you were a challenge, Lizzy.
 join Noah (Barb's Phone) midright [animation="Bounce In" z_index="1" extra_data="show Barb"]
@@ -143,7 +144,7 @@ update Lizzy [extra_data="show Eyes/Half, hide Eyes/Default"]
 Lizzy: he said something about werewolves and vampires not working out together and the vanished dramatically.
 Lizzy: It’s really hard to end a conversation on the high ground with that guy.
 Barb: So... he’s potentially available?
-update Lizzy [animation="Shake X" length="1.0" extra_data="hide Eyes/Half, show Eyes/Side" mirrored="false"]
+update Lizzy [animation="Shake X" length="1.0" mirrored="false" extra_data="hide Eyes/Half, show Eyes/Side"]
 Lizzy: Ew. Don’t even think about it.
 Noah: Your last boyfriend ended up being a shapeshifter, Barb. I thought that would’ve thrown you off supernatural creatures.
 update Barb [animation="Bounce"]
@@ -163,7 +164,7 @@ Noah: ...
 Juniper: Sometimes things don’t happen, and that can be scarier than things happening.
 Lizzy: Something always happens!
 Lizzy: Ever since I got bitten by the mayor who was secretly a werewolf.
-Noah: I still can’t believe that he was apart of a long line of werewolves that protected Vermilion Hills from the vampire lords.
+Noah: I still can’t believe that he was a werewolf from a long line of werewolves that protected Vermilion Hills from the vampire lords.
 Noah: I guess that’s why he had such good polling numbers.
 update Lizzy [mirrored="true" extra_data="show Brows/Down, hide Brows/Default, show Mouth/2, hide Mouth/Default, show ArmsR/3, hide ArmsR/1"]
 Lizzy: When I held him in my arms as he died and he told me it was my job now,
@@ -266,8 +267,9 @@ Barb: It doesn't really matter who I go to the dance with,
 Barb: I'll be securing my image by pulling up to the doors in my limo.
 Barb: My new dress isn't as glamorous so I’ll just have to make do in other ways.
 Noah: I still don't know why you need to take a Limo.
-Noah: everything is within walking distance.
-Barb: You weren't invited anyway!
+Noah: everything in town is like,
+Noah: a ten minute walk away.
+Barb: You weren't invited!
 update Noah [animation="Shake X"]
 Noah: Heywaitdon'thangup—
 leave Noah

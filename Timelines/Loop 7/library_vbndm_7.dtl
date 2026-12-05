@@ -1,4 +1,4 @@
-[background arg="res://assets/Locations/library_day.png" fade="0.3"]
+[background arg="res://assets/Locations/library_day1.png" fade="0.3"]
 join Valerie left [animation="Fade In" length="0.1"]
 join Noah lefter [animation="Fade In" length="0.1" z_index="1"]
 join Barb leftmost [animation="Fade In" length="0.1" z_index="1"]
@@ -10,35 +10,40 @@ Lizzy: Alright everyone, are we ready?
 Valerie: yes.
 Knightmare: what's our plan of attack?
 Lizzy: we're not attacking anybody,  we're simply going to confront Juniper in a non aggressive way.
-Knightmare: ...
-Knightmare: then why am i even here.
+...
+Knightmare: then why am i here.
 Lizzy: numbers, Lady, numbers!
-Dagger: it will be good for you to see ways to solve problems without violence, my lady.
+Dagger: it will be good to solve a problem without violence, my lady.
+Dagger: sharpen the blade of your mind rather than—
+...
+Dagger: your actual blade.
 Knightmare: [sigh] i cannot promise i won't shed blood if i see it fit to do so.
 Barb: won't Juniper be more defensive if we all overwhelm her?
 Lizzy: i think she'll see our numbers as we care about you so we all made it out.
 Noah: hmm.
-Noah: maybe we should make a sign that says its okay we still love you.
+Noah: maybe we should make a sign that says "it's okay we still love you."
 Barb: good idea.
-Barb: wait, why am I agreeing with you?
+Barb: wait,
+Barb: why am I agreeing with you?
 Noah: because I'm awesome
 Barb: ruined it.
 Lizzy: We don't need to make a sign, that's...
 Lizzy: hm.
-Lizzy: its okay we love you is a bit much, but maybe something like--
+Lizzy: "it's okay we love you is a bit much"
+Lizzy: but maybe something like—
 Valerie: we are running out of time, Elizabeth.
 Valerie: do we have any idea of where Juniper is?
 VO: think, Lizzy. We've gathered the clues.
 Vo: also there isn't many of places we could possibly go to in town.
 Lizzy: i think i know where.
-- shes totally in the abandoned silver mine. [br] That place screams isolation.
+- [VO] shes totally in the abandoned silver mine. [br] That place screams isolation.
 	Lizzy: the silver nugget, the fact she would disappear out of thin air...
 	Lizzy: clearly she's in the vermilion abandoned silver mine.
 	Barb: you could've just said silver mine.
 	Barb: we know its in vermilion and also abandoned.
 	Lizzy: where's the drama in that?
 	Valerie: of course. Silver is known to have an impact on psychic abilities.
-- if I were doing something I didn't want [br] people to see I'd go into the basement at school. [br] Plus it's creepy, and we don't have[br] to use a new location. Nicee.
+- [VO] if I were doing something I didn't want [br] people to see I'd go into the basement at school. [br] Plus it's creepy, and we don't have[br] to use a new location. Nicee.
 	
 	Lizzy: it makes most sense she would be holed up in the school basement.
 	Noah: uh
@@ -72,20 +77,23 @@ Dagger: my nose ring is made from it as it's the only thing that will pierce my 
 Barb: gross.
 Noah: i always wondered about that.
 Knightmare: my armour should shield me from most ill effects.
-Knightmare: besides, i am as old as time--
-Dagger: not really---
+Knightmare: besides, i am as old as time itself.
+Dagger: not really—
 Knightmare: a little silver deposit will be no match for my strength of character.
 Lizzy: okay, so.
-Lizzy: should we make the sign now or--
-Valerie: let's go before we miss our  window opportunity entirely.
-Noah: oh my god that's what I was thinking, just like the sg1 episode.
+Lizzy: should we make the sign now or—
+Valerie: let's go now,
+Valerie: before we miss our window of opportunity entirely.
+Noah: oh my god that's what I was thinking,
+Noah: ust like the sg1 episode.
 Barb: i already said that like three loops ago.
-Knightmare: we will meet you at the mine post haste.
-Lizzy: yeah. Um. Take your time.
-Noah: lets kick some metaphorical ass
-Noah: and by kick I mean nicely ask and listen to Juniper’s point of view.
-Lizzy: what you said.
-Lizzy: let's go!!
+Knightmare: Lead the way Elizabeth Springs.
+Knightmare: we are ready to engage the enemy.
+Lizzy: yeah. Um.
+Noah: lets kick some metaphorical ass!
+Noah: and by kick,
+Noah: I mean nicely ask and listen to Juniper’s point of view.
+Lizzy: let's go!
 leave --All-- [animation="Fade Out"]
 
 jump midpoint_7/

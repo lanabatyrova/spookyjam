@@ -61,12 +61,8 @@ label C1
 	Juniper: None of the other episodes were as...
 	Juniper: Nice.
 	Juniper: Next episode is the season finale, where Lady MacDeath attacks graduation and kills almost everyone.
-	Juniper: It ends with...
-	Juniper: Lizzy, it ends with you dying.
-	Lizzy: What.
+	Juniper: and Lizzy dying.
 	Juniper: And the show was cancelled after season two, so there was never a season three where we could bring you back.
-	Lizzy: I...
-	Lizzy: Die?
 	Noah: Why’d we get cancelled?
 	Juniper: I think it’s because of the oversaturated teen paranormal drama genre.
 	Noah: Originality goes to Hollywood to die.
@@ -97,14 +93,14 @@ label C1
 	Juniper: It became easier to just play one episode.
 	Valerie: The first year?
 	Lizzy: We've been looping for a year?
-	Juniper: ...
+	...
 	Juniper: More like.
-	Juniper: Twenty-five or so years.
+	Juniper: Twenty-two or so years.
 	Juniper: Give or take.
 	Barb: Excuse me?
 	Noah: Wait,
 	Noah: I can legally drink now?
-	Valerie: Twenty five years. .. that's unimaginable.
+	Valerie: that's unimaginable.
 	Valerie: How are you not.. well...
 	Juniper: Insane?
 	Valerie: Uh...
@@ -116,14 +112,27 @@ label C1
 	Juniper: I do.
 	Lizzy: but your visions aren't always right!
 	Lizzy: remember the time you thought my mom was going to win the lottery and it ended up being this super convoluted thing with the sheriff and visiting cello band?
-	Juniper: ...
+	...
 	Juniper: I guess so.
 	Lizzy: if we keep rewinding over and over again to stop whatever is going to happen,
 	Lizzy: well I don't think that's really living,
 	Lizzy: us being television characters non withstanding.
+	Noah: some random guys wrote my life to be all messed up.
+	Noah: and killed my mom.
+	...
+	Noah: I thought bad stuff happens sometimes.
+	Noah: but I guess they actually happen on purpose.
+	Lizzy: I mean, we changed our fate, kinda,
+	Lizzy: by learning we're in a tv show.
+	Dagger: nothing is set in stone, Noah.
+	Noah: says the guy who spends all of his time reading things set in stone.
+	...
+	Noah: sorry.
+	Noah: totally pulled a barb there.
+	Barb: don't make that a thing.
 	set {Choices.C_2} += 1.0
 	jump C1
-- Why didn't you tell you mom? | [if {Choices.C_3} == 0.0] [else="hide"]
+- Why didn't your tell you mom? | [if {Choices.C_3} == 0.0] [else="hide"]
 	Lizzy: she's clairvoyant too, righ?
 	Lizzy: couldn't she have helped you out?
 	Juniper: she's actually not clairvoyant anymore.
@@ -201,7 +210,7 @@ label C2
 
 - Dagger? | [if {Choices.C_2} == 0.0] [else="hide"]
 	Juniper: Oh, the fans love Dagger.
-	Dagger: ...
+	...
 	Dagger: really?
 	Juniper: yeah they love your whole badboy persona.
 	Dagger: i wouldn't call myself a bad boy.
@@ -212,6 +221,14 @@ label C2
 	Knightmare: and what of me?
 	Juniper: uh, you're not a fan favorite but the writers like you.
 	Knightmare: i will accept that.
+	Lizzy: in the mine, you were surprised that Lady Knightmare was...
+	Lizzy: well, Lady Knightmare.
+	Juniper: yeah, that's never happened before.
+	Valerie: really?
+	Valerie: not in any of the loops or rewinds?
+	Juniper: you guys never teamed up with her.
+	Dagger: I suppose there are things not even you know of, Juniper.
+	Juniper: yeah.
 	set {Choices.C_2} += 1.0
 	jump C2
 
@@ -251,7 +268,7 @@ label C2
 	Juniper: actually, the show runners had to rewrite a bunch of scripts,
 	Juniper: because originally they planned to kill you off after the first few episodes.
 	Noah: wait, really?
-	Noah: thats awesome!
+	Noah: that's awesome!
 	Noah: i can never die!!!!
 	Barb: you mean I could've been saved from having to deal with him all these years?
 	Noah: Noah is forever!!!!!
@@ -311,14 +328,22 @@ Noah: badass.
 Valerie: language!
 Lizzy: why? We aren't being aired on tv anymore.
 Lizzy: we can swear as much as we want!
-Noah: ...
+...
 Noah: fuck yeah!!!!
 Lizzy: what are they gonna do?
 Lizzy: cancel us some more?
-Knightmare: cocksucker!!
+Knightmare: cocksuc—
 Lizzy: okay that's a bit much.
-Dagger: i agree.
-Lizzy: let's all go to the diner and drink some milkshakes.
+Valerie: allt his swearing has got my blood pumping.
+Lizzy: how about we go to the diner and drink some milkshakes.
+Noah: can we play board games?
+Noah: pretty please?
+Knightmare: what is a board game?
+Knightmare: and also,
+Knightmare: what is a milkshake?
+Lizzy: oh, do you want to come over too?
+Dagger: if that's not too much trouble.
+Lizzy: why the hell not.
 Juniper: what about...
 Lizzy: tomorrow?
 Lizzy: i think we should have the best night of our lives.

@@ -1,7 +1,8 @@
 [background scene="res://Scenes/Cutscenes/Diner_Prologue.tscn" fade="0.5"]
-join Juniper (Close Up) left [animation="Fade In" extra_data="hide Mouth/Default, show Mouth/Unamused, hide Brows/Default, show Brows/Concerned"]
-join Foreground center [animation="Fade In"]
-join Lizzy (Close Up) right [animation="Slide From Right" length="1.0" wait="true" z_index="1" extra_data="show Eyes/Side"]
+join Foreground center [z_index="1"]
+join Lizzy (Close Up) righter [animation="Fade In" length="1.0" z_index="2" extra_data="show Eyes/Side"]
+join Juniper (Close Up) midleft [animation="Fade In" length="1.0" z_index="-1" extra_data="hide Body/Legs"]
+join etc (Legs Diner 3) center [animation="Instant In" z_index="-2"]
 Juniper: Lizzy, there you are. You didn’t come to the exam.
 Juniper: Neither did Barb or Noah.
 Juniper: I’m pretty sure Holiday all gave you automatic fails.
@@ -47,6 +48,7 @@ Juniper: I think I’m just going to go home.
 Lizzy: Oh.
 Juniper: See you tomorrow.
 leave Juniper [animation="Fade Out"]
+leave etc 
 Lizzy: Uh. Okay.
 Lizzy: Sure.
 ....

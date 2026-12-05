@@ -64,15 +64,30 @@ set {is_success} = false
 if {strikes_number} < 3.0:
 	jump Journal Select
 leave Minigame [animation="Fade Out" length="1.0"]
-update Barb left [move_time="0.5"]
-audio music - [fade="4.0"]
-Barb: A time loop? Figures.
-Barb: There always has to be something crazy happening.
-join Lizzy right [animation="Slide From Right"]
+[background arg="res://assets/Locations/Girls_Bathroom.png" fade="0.0"]
+join Barb (Close Up) left [extra_data="show Eyes/Side"]
+audio music - [fade="4.0" volume="-1.0"]
+Barb: A time loop?
+Barb: Figures.
+Barb: There always has to be something weird happening.
+join Lizzy (Close Up) right [animation="Slide From Right" extra_data="show Eyes/Side"]
 Lizzy: So, does that mean you believe me?
 Barb: I guess so.
 Barb: Thanks for saving my dress.
-Barb: I didn't think you care about that sort of thing.
+Barb: I didn't think you cared about that sort of thing.
 Lizzy: I'm multi-faceted.
+Lizzy: okay, now all I need to do is find Noah and then Juniper.
+VO: easy peasy.
+Barb: I haven't seen Juniper around, she's been really flaky lately.
+Lizzy: Yeah. It's weird.
+Barb: The last time I saw Noah he was slinking off to the basement, like he usually does, doing god knows what.
+Lizzy: oh no, I hope I'm not too late!
+Barb: Late for what?
+update Lizzy [mirrored="true"]
+leave Lizzy [animation="Slide To Right"]
+Barb: Lizzy!
+leave Barb [animation="Slide To Right"]
+[background arg="#000000ff" fade="1.0"]
 do GameState.end_minigame()
+[wait time="1.0"]
 jump ending_3/

@@ -8,6 +8,6 @@ script = ExtResource("1_mqman")
 metadata/_custom_type_script = "uid://blsjcvm6gvd78"
 
 [node name="Neons36Of44Scaled975515292" type="Sprite2D" parent="." unique_id=151490127]
-position = Vector2(571.00006, 379)
-scale = Vector2(0.6919352, 0.83376235)
+position = Vector2(571.00006, 321)
+scale = Vector2(0.6919352, 0.75376296)
 texture = ExtResource("2_ln1l7")

@@ -15,6 +15,10 @@ func _ready() -> void:
 	update_day(current_day)
 	play_music()
 	Dialogic.signal_event.connect(_on_dialogic_signal)
+	match GameState.current_day:
+		7:
+			if GameState.midpoint_reached:
+				Dialogic.start("res://Timelines/Loop 7/graveyard_vbndm_7.dtl")
 
 func _on_dialogic_signal(argument: Variant) -> void:
 	if argument == "start_ambience":

@@ -26,6 +26,7 @@
 [ext_resource type="Texture2D" uid="uid://clpfbahi4v05d" path="res://sprites/Barb/Grad/Barb_Grad_Face.png" id="15_bqxga"]
 [ext_resource type="Texture2D" uid="uid://15butlafhcsf" path="res://sprites/Barb/Grad/Barb_Grad_Face_Blush1.png" id="16_6ppq1"]
 [ext_resource type="Texture2D" uid="uid://cwtihlnhwyvxl" path="res://sprites/Barb/Face/barb smile.png" id="16_7egwi"]
+[ext_resource type="Texture2D" uid="uid://d4mqdn5fj6btx" path="res://sprites/Barb/Grad/Barb glitter.png" id="16_ut8pk"]
 [ext_resource type="Texture2D" uid="uid://b44js3jro0r4s" path="res://sprites/Barb/Face/barb mouth.png" id="17_g58g8"]
 [ext_resource type="Texture2D" uid="uid://b5yikxulpylru" path="res://sprites/Barb/Arms/barb arm 1_R.png" id="17_ugbqm"]
 [ext_resource type="Texture2D" uid="uid://b0pohcpax50ck" path="res://sprites/Barb/Grad/Barb_Grad_Face_Blush2.png" id="17_ut8pk"]
@@ -39,7 +40,7 @@
 [ext_resource type="Texture2D" uid="uid://mk74mratcy0x" path="res://sprites/Barb/Grad/Barb_Grad_Legs.png" id="21_c8wse"]
 [ext_resource type="Texture2D" uid="uid://d1x774ytfek0p" path="res://sprites/Barb/Grad/Barb_Grad_Arm1.png" id="22_mi4ng"]
 [ext_resource type="Texture2D" uid="uid://cm5kyhf8blx68" path="res://sprites/Barb/Face/Barb_Hair_Above.png" id="37_bm8g0"]
-[ext_resource type="Texture2D" uid="uid://cot7q4qud7c03" path="res://assets/Pickup Items/gradcap.png" id="40_bqxga"]
+[ext_resource type="Texture2D" uid="uid://bl45cyppdk3t6" path="res://sprites/Extras/Graduation/Barb Graduation.png" id="40_bqxga"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -165,6 +166,10 @@ texture = ExtResource("14_bm8g0")
 [node name="Face" type="Sprite2D" parent="Grad" unique_id=1536315409]
 texture = ExtResource("15_bqxga")
 
+[node name="Glitter" type="Sprite2D" parent="Grad/Face" unique_id=93557554]
+modulate = Color(1, 1, 1, 0.43529412)
+texture = ExtResource("16_ut8pk")
+
 [node name="Blush1" type="Sprite2D" parent="Grad" unique_id=1279407750]
 visible = false
 texture = ExtResource("16_6ppq1")
@@ -264,12 +269,8 @@ texture = ExtResource("17_ugbqm")
 visible = false
 texture = ExtResource("18_agfrc")
 
-[node name="Cap" type="Sprite2D" parent="." unique_id=2029481764]
+[node name="Cap" type="Sprite2D" parent="." unique_id=668384224]
 visible = false
-position = Vector2(-19.000004, -619)
-rotation = -0.11178911
-scale = Vector2(0.3369249, 0.20033713)
 texture = ExtResource("40_bqxga")
-flip_h = true
 
 [connection signal="visibility_changed" from="Animated/Talking" to="." method="_on_talking_visibility_changed"]

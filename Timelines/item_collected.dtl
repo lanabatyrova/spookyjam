@@ -12,11 +12,7 @@ elif {collected_item_name} == "Belt":
 	VO: ...
 	VO: [sigh] It’s for the greater good.
 elif {collected_item_name} == "Annotated Pocket Shakespeare":
-	VO: Huh. What's this?
-	VO: The Complete works of shakespeare?
-	VO: ...
-	VO: Wow, this this is heavily annotated.
-	VO: Not a casual fan.
+	...
 elif {collected_item_name} == "Acceptance Letter":
 	VO: VO\: Huh, Juniper isn’t here.
 	VO: Wait, what’s this.

@@ -42,7 +42,7 @@
 [ext_resource type="Texture2D" uid="uid://dcqajvevknceo" path="res://sprites/Juniper/Crying/Juniper brows sad twitch1.png" id="28_n110j"]
 [ext_resource type="Texture2D" uid="uid://crdp0idqf83xi" path="res://sprites/Juniper/Crying/Juniper brows sad twitch2.png" id="29_2ao6s"]
 [ext_resource type="Texture2D" uid="uid://cpver5fea367c" path="res://sprites/Juniper/Face/Juniper hair front.png" id="29_ahfpq"]
-[ext_resource type="Texture2D" uid="uid://cot7q4qud7c03" path="res://assets/Pickup Items/gradcap.png" id="43_2ao6s"]
+[ext_resource type="Texture2D" uid="uid://wtfuuae710j3" path="res://sprites/Extras/Graduation/juniper graduation gown.png" id="43_2ao6s"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -304,9 +304,6 @@ autoplay = &"Talking"
 [node name="Hair front" type="Sprite2D" parent="." unique_id=924131972]
 texture = ExtResource("29_ahfpq")
 
-[node name="Cap" type="Sprite2D" parent="." unique_id=1630958616]
+[node name="Cap" type="Sprite2D" parent="." unique_id=1095087063]
 visible = false
-position = Vector2(65.99999, -696)
-rotation = -0.06753806
-scale = Vector2(0.3265051, 0.22857775)
 texture = ExtResource("43_2ao6s")

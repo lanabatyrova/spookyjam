@@ -12,7 +12,7 @@ Valerie: Vermilion’s entire economy was based around this mine. It’s a livin
 join Knightmare (Animated) rightmost
 Knightmare: Hmm.
 join Dagger (Animated) right
-Dagger: ...
+...
 Dagger: There is a lot of silver still within these walls.
 update Dagger [animation="Shake Y" length="0.8"]
 Dagger: My vampire strength is weakening...
@@ -34,23 +34,25 @@ join Juniper (Serious) leftmost [animation="Fade In" extra_data="show Animated/T
 Juniper: ah. Lizzy.
 Juniper: and everyone else.
 Noah: Hey, Juni!
-Barb: ...
+...
 update Knightmare (Angry) [length="0.8" repeat="3" extra_data="show Animated/Talking"]
 Knightmare: We’ve come to crush your bones to ash—
 Lizzy: We’ve come to help you.
 update Knightmare (Animated) [mirrored="false"]
-Knightmare: Don’t interrupt me.
+Knightmare: Do not interrupt me.
 Lizzy: Lady, we talked about this like two seconds ago.
 Dagger: My Lady, perhaps it’s best to let Lizzy take the lead on this.
 Knightmare: Whatever.
 Knightmare: When you’re ready to kill someone, let me know.
-Juniper: I wasn’t expecting you to team up with Dagger and Lady MacDeath.
-Juniper: Or I guess she’s Lady Knightmare now.
-Knightmare: and don’t you dare forget it, knave!
+Juniper: I wasn’t expecting you to team up with Dagger and...
+Juniper: I'm not sure I know who that is.
+Knightmare: I am Knightmare!
+Lizzy: she's Lady MacDeath, but now is a knight.
+Juniper: huh.
 update Lizzy [mirrored="false"]
 Lizzy: Desperate times.
-Barb: Yeah, you didn’t really give us a chance.
-Barb: What gives??
+Barb: Yeah, you didn’t really give us a choice.
+Barb: What gives?
 Juniper: It’s too difficult to explain.
 Juniper: and even if I did...
 update Juniper [animation="Shake Y" mirrored="true"]
@@ -59,11 +61,20 @@ Lizzy: Things are already pretty complicated,
 Lizzy: because you’re trapping everyone in a time loop for some reason.
 Juniper: This isn’t something I’ve chosen to do lightly.
 Juniper: I’ve tried everything else.
+Juniper: It always ends...
+Juniper: it always ends with you dying, Lizzy.
+Juniper: I can't let that happen.
+Lizzy: I...
+Lizzy: die?
+VO: I mean, I always figured I go out in a blaze of glory...
+VO: but actually hearing it...
+VO: ...
 Lizzy: There’s always another way.
-Juniper: ...
+...
 update Juniper [mirrored="true"]
-Juniper: No offense, Lizzy, but I know what you’re trying to do, but you don’t know the whole story.
-Lizzy: then tell me! Please, don’t carry this alone!
+Juniper: I know what you’re trying to do,
+Juniper: but you don’t know the whole story.
+Lizzy: then tell me! Please!
 Juniper: I’m sorry.
 Juniper: I can’t.
 Juniper: There’s nothing you can say to change my mind.

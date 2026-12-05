@@ -1,9 +1,10 @@
 [background arg="#000000ff" fade="0.0"]
 [background scene="res://Scenes/Cutscenes/Diner_Prologue.tscn" fade="0.5"]
-join Foreground center [animation="Fade In" z_index="1"]
-join Juniper (Close Up) midleft [animation="Fade In" length="0.3" z_index="-1"]
-join Barb (Close Up) lefter [animation="Fade In" length="0.3"]
-join Lizzy (Close Up) righter [animation="Slide From Right" length="0.8" wait="true" z_index="1"]
+join Foreground center [z_index="1"]
+join Lizzy (Close Up) righter [animation="Fade In" length="1.0" z_index="2" extra_data="show Eyes/Side"]
+join Barb (Close Up) lefter [animation="Fade In" length="1.0" extra_data="hide Legs, show Eyes/Side"]
+join Juniper (Close Up) midleft [animation="Fade In" length="1.0" z_index="-1" extra_data="hide Body/Legs"]
+join etc (Diner Legs 1) center [animation="Instant In" z_index="-2"]
 Barb: You’re out of jam.
 Lizzy: Thanks for letting me know, I'll get on that.
 join Noah (Barb's Phone) midright [animation="Bounce In" z_index="1"]
@@ -31,7 +32,7 @@ Barb: Speaking of, did you ask out Jimmy yet?
 	Noah: raise your standards, girl. You can do better.
 	Barb: stay out of girl stuff, Noah.
 	Lizzy: I'm not going on with Jimmy.
-	Lizzy: I’ll ask him for you tomorrow, if it’s not too late.
+	Barb: I’ll ask him for you tomorrow, if it’s not too late.
 	Noah: You're spending an awful lot of time trying to hook Lizzy up with someone, but you haven't shared who you're going with.
 	Noah: Trying to throw off suspicion, perhaps?
 	Barb: I've got a date!
@@ -83,8 +84,8 @@ Juniper: ...
 Noah: Why is everyone quiet.
 Lizzy: I’m going to go take care of something and leave this conversation as non conspicuously as possible.
 
-leave --All--
-[background fade="0.0"]
+leave --All-- [animation="Fade Out Down"]
+[background arg="#000000ff" fade="1.0" wait="true"]
 
 
 
