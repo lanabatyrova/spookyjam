@@ -15,7 +15,9 @@
 [ext_resource type="Texture2D" uid="uid://dftrfebwab80v" path="res://sprites/Juniper/Juniper_Serious_1.png" id="7_uds0a"]
 [ext_resource type="Texture2D" uid="uid://brnv1exyh4fdp" path="res://sprites/Juniper/Juniper_Serious_2.png" id="8_y6b68"]
 [ext_resource type="Texture2D" uid="uid://cdeaglq18vs10" path="res://sprites/Lady/Body/Lady Base.png" id="9_uds0a"]
+[ext_resource type="Texture2D" uid="uid://cqsc8m1e2fcu6" path="res://sprites/Juniper/Serious/Juniper_Down_MouthTalking.png" id="10_ukb5w"]
 [ext_resource type="Texture2D" uid="uid://hv762i0ywa1t" path="res://sprites/Lady/Face/Lady Mouth Open.png" id="10_y6b68"]
+[ext_resource type="Texture2D" uid="uid://cua1lnwbqx4le" path="res://sprites/Juniper/Serious/Juniper_Serious_Talking.png" id="11_d1ki5"]
 [ext_resource type="Texture2D" uid="uid://bis0wuf1uv7kw" path="res://sprites/Lizzy/Lizzy_Default_1.png" id="13_2boas"]
 [ext_resource type="Texture2D" uid="uid://dyxb28h5j7pjq" path="res://sprites/Lizzy/Lizzy Base.png" id="13_uds0a"]
 [ext_resource type="Texture2D" uid="uid://dckvqogb1blh6" path="res://sprites/Lizzy/Lizzy_Default_2.png" id="14_dsyy7"]
@@ -29,6 +31,9 @@
 [ext_resource type="Texture2D" uid="uid://kh2il3wl8k43" path="res://sprites/Noah/Phone/Noah_Phone_base.png" id="25_2b7r0"]
 [ext_resource type="Texture2D" uid="uid://bk7kwgxjqyx6u" path="res://sprites/Noah/Phone/Noah_phone_talking_1.png" id="26_i7ay1"]
 [ext_resource type="Texture2D" uid="uid://b2ppa2ai7tjb2" path="res://assets/effects/glitterbase.png" id="27_drelx"]
+[ext_resource type="Texture2D" uid="uid://dyk20326cuynk" path="res://sprites/Juniper/Crying/juniper crying 1.png" id="30_we7i0"]
+[ext_resource type="Texture2D" uid="uid://6ss5gc0rshql" path="res://sprites/Juniper/Crying/juniper crying 2.png" id="31_ql2mh"]
+[ext_resource type="Texture2D" uid="uid://dg5q4eu7sb6o2" path="res://sprites/Juniper/Crying/juniper crying 3.png" id="32_ukb5w"]
 
 [resource]
 animations = [{
@@ -74,6 +79,28 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Dagger Default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_uds0a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ukb5w")
+}],
+"loop": 1,
+"name": &"J_Down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_uds0a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_d1ki5")
+}],
+"loop": 1,
+"name": &"J_Serious",
 "speed": 5.0
 }, {
 "frames": [{
@@ -196,4 +223,18 @@ animations = [{
 "loop": 1,
 "name": &"new_animation",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_we7i0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ql2mh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_ukb5w")
+}],
+"loop": 1,
+"name": &"test",
+"speed": 2.0
 }]

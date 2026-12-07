@@ -1,13 +1,13 @@
 [background arg="#000000ff" fade="0.5"]
 audio music "res://audio/Character Sounds/main menu backtrack 1.wav"
-join Juniper (Animated) left [animation="Fade In" length="2.0" extra_data="show Brows/Concerned, hide Brows/Default, show Mouth/Unamused, hide Mouth/Default, show Arms_L/1, hide Arms_L/3, show Eyes/Glowy"]
+join Juniper (Animated) left [animation="Fade In" length="2.0" extra_data="hide Hair, hide Arms_R, hide Face, hide Arms_L, hide Hair_front, hide Animated/Talking, show Animated/Serious, show Serious, show SeriousHair, show Serious/Glow"]
 join Lizzy (Full Wolf) right [animation="Fade In" length="2.0"]
 Lizzy: You mean so much to me Juniper, and to see you in pain like this...
 ....
-update Juniper [animation="Shake X" length="1.0" wait="true" extra_data="show Eyes/Closed, hide Eyes/Glowy, hide Arms_L/1, hide Arms_R, show Arms_crossed, show Crying/Brows, hide Brows/Concerned"]
+update Juniper [animation="Shake X" length="1.0" wait="true" extra_data="hide Animated/Serious, hide Serious, hide SeriousHair, show Animated/Down, show Down2, show Down"]
 Juniper: Oh my god.
 Juniper: I... oh god what have I...
-update Juniper [animation="Shake X" length="2.0" repeat_forever="true" mirrored="false" extra_data="hide Eyes/Closed, show Crying/Tears"]
+update Juniper [animation="Shake X" length="2.0" repeat_forever="true" mirrored="false"]
 update Lizzy center [animation="Tada" wait="true" move_time="0.5"]
 leave Juniper [animation="Instant Out"]
 update Lizzy (Juniper Hug) [fade="Fade Cross"]

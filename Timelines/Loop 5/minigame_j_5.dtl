@@ -1,6 +1,7 @@
 do GameState.start_minigame()
 [background arg="res://assets/Locations/street night cropped.png" fade="1.0" transition="Simple Fade"]
-update Juniper (Animated) center [mirrored="true" fade="Fade Cross" fade_length="0.9" move_time="1.0" extra_data="show Mouth/Unamused, hide Mouth/Default, show Brows/Concerned, hide Brows/Default"]
+join Juniper center 
+update Juniper (Animated) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" extra_data="show Mouth/Unamused, hide Mouth/Default, show Brows/Concerned, hide Brows/Default"]
 join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="-1"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
 [wait time="0.5"]

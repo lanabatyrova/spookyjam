@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b880dpib0pppe" path="res://Scenes/Transition Locations/mine_street_close.gd" id="1_im8ns"]
 [ext_resource type="Texture2D" uid="uid://mcuuvg05cadf" path="res://assets/Locations/Temp/Mine Close.png" id="2_1wccw"]
+[ext_resource type="Texture2D" uid="uid://d3lt5wjkyk6cs" path="res://assets/Locations/Temp/Mine Close_night.png" id="3_1wccw"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="3_4nmx1"]
 
 [node name="Node2D" type="Node2D" unique_id=1268636220]
@@ -11,6 +12,12 @@ script = ExtResource("1_im8ns")
 position = Vector2(572, 332)
 scale = Vector2(0.6399994, 0.6399994)
 texture = ExtResource("2_1wccw")
+
+[node name="Night" type="Sprite2D" parent="." unique_id=1243618354]
+visible = false
+position = Vector2(572, 332)
+scale = Vector2(0.6399994, 0.6399994)
+texture = ExtResource("3_1wccw")
 
 [node name="To Mine Street Far" type="TextureButton" parent="." unique_id=279187876]
 offset_left = 520.0

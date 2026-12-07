@@ -1,7 +1,7 @@
-join Lizzy (Animated) left [animation="Fade In"]
+join Lizzy (Animated) left [animation="Fade In" extra_data"show Eyes/Side"]
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5"]
 Lizzy: So this is the abandoned silver mine, huh?
-join Barb (Animated) midleft [animation="Fade In Up" mirrored="true"]
+join Barb (Animated) midleft [animation="Fade In Up" mirrored="true" extra_data="show Eyes/Side"]
 Barb: It’s super creepy
 join Noah (Animated) midright [animation="Fade In Up" z_index="1" mirrored="true"]
 Noah: It looks...
@@ -28,7 +28,7 @@ Barb: Really? Because this is totally like some boss battle or climatic finish t
 Knightmare: I’ve come prepared to fight.
 Lizzy: We’re not fighting anyone.
 update Lizzy [mirrored="false"]
-join Juniper (Serious) leftmost [animation="Fade In" extra_data="show Animated/Talking"]
+join Juniper (Animated) leftmost [animation="Fade In" extra_data="show Animated/Serious, show Serious, show SeriousHair, hide Hair, hide Arms_R, hide Face, hide Arms_L, hide Hair_front, hide Animated/Talking"]
 
 
 Juniper: ah. Lizzy.
@@ -81,7 +81,6 @@ Juniper: There’s nothing you can say to change my mind.
 Lizzy: Oh, really?
 Lizzy: Wanna bet on it?
 Juniper: Lizzy...
-update Juniper (Animated)
 leave --All-- [animation="Fade Out"]
 [wait time="1.0"]
 

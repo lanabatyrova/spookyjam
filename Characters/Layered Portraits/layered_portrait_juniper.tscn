@@ -42,7 +42,25 @@
 [ext_resource type="Texture2D" uid="uid://dcqajvevknceo" path="res://sprites/Juniper/Crying/Juniper brows sad twitch1.png" id="28_n110j"]
 [ext_resource type="Texture2D" uid="uid://crdp0idqf83xi" path="res://sprites/Juniper/Crying/Juniper brows sad twitch2.png" id="29_2ao6s"]
 [ext_resource type="Texture2D" uid="uid://cpver5fea367c" path="res://sprites/Juniper/Face/Juniper hair front.png" id="29_ahfpq"]
+[ext_resource type="Texture2D" uid="uid://bdi8w078k010s" path="res://sprites/Juniper/Serious/Juniper_Down_Arm1.png" id="39_oe6mo"]
+[ext_resource type="Texture2D" uid="uid://dxjb0r7vbi7nj" path="res://sprites/Juniper/Serious/Juniper_Serious_EyesClosed.png" id="39_r1q0m"]
+[ext_resource type="Texture2D" uid="uid://cjh26y480a3fj" path="res://sprites/Juniper/Serious/Juniper_Down_Arm2.png" id="40_oxryw"]
+[ext_resource type="Texture2D" uid="uid://b4lxgpt14tfmn" path="res://sprites/Juniper/Serious/Juniper_Down_Eyes1.png" id="41_o2xxf"]
+[ext_resource type="Texture2D" uid="uid://c2u4hivep7qkv" path="res://sprites/Juniper/Serious/Juniper_Serious_Eyes2.png" id="42_163p8"]
+[ext_resource type="Texture2D" uid="uid://cm8nwe7okj2gk" path="res://sprites/Juniper/Serious/Juniper_Serious_ArmL.png" id="42_kna55"]
 [ext_resource type="Texture2D" uid="uid://wtfuuae710j3" path="res://sprites/Extras/Graduation/juniper graduation gown.png" id="43_2ao6s"]
+[ext_resource type="Texture2D" uid="uid://djypj08ndhgwj" path="res://sprites/Juniper/Serious/Juniper_Serious_Body.png" id="43_4tn15"]
+[ext_resource type="Texture2D" uid="uid://btwhi5mh211pk" path="res://sprites/Juniper/Serious/Juniper_Serious_Head.png" id="44_tm61m"]
+[ext_resource type="Texture2D" uid="uid://crtowbyb4yqxr" path="res://sprites/Juniper/Serious/Juniper_Serious_EyesDefault.png" id="45_3ufrh"]
+[ext_resource type="Texture2D" uid="uid://844dewkrrklw" path="res://sprites/Juniper/Serious/Juniper_Serious_Arm2.png" id="46_4ccdi"]
+[ext_resource type="Texture2D" uid="uid://c2qymr2lfs66l" path="res://sprites/Juniper/Serious/Juniper_Serious_EyesGlowing.png" id="46_kna55"]
+[ext_resource type="Texture2D" uid="uid://bsbcqdnaflat1" path="res://sprites/Juniper/Serious/Juniper_Serious_Brows_Default.png" id="47_4y4wp"]
+[ext_resource type="Texture2D" uid="uid://78nqqp0mcesm" path="res://sprites/Juniper/Serious/Juniper_Serious_Hairfront.png" id="50_d8laf"]
+[ext_resource type="Texture2D" uid="uid://mockj1v1tx0r" path="res://sprites/Juniper/Serious/Juniper_Serious_EyesSide.png" id="50_oxryw"]
+[ext_resource type="Texture2D" uid="uid://vbld3hptj5gv" path="res://sprites/Juniper/Serious/Juniper_Down_ArmL1.png" id="53_fr1eu"]
+[ext_resource type="Texture2D" uid="uid://bd46wir8rtxmx" path="res://sprites/Juniper/Serious/Juniper_Down_Neck.png" id="54_hjecs"]
+[ext_resource type="Texture2D" uid="uid://bnnoi1uo52ylj" path="res://sprites/Juniper/Serious/Juniper_Down_Head.png" id="55_15ms4"]
+[ext_resource type="Texture2D" uid="uid://ckw73atpwco4d" path="res://sprites/Juniper/Serious/Juniper_Down_Hairfront.png" id="58_7oe4c"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -75,6 +93,28 @@ animations = [{
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
 "frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_oe6mo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_oxryw")
+}],
+"loop": 1,
+"name": &"ArmShake\\",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_o2xxf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_163p8")
+}],
+"loop": 1,
+"name": &"Eyes",
+"speed": 5.0
+}, {
+"frames": [{
 "duration": 7.0,
 "texture": ExtResource("2_2jmnv")
 }, {
@@ -83,6 +123,17 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Juniper Blinking",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("2_2jmnv")
+}, {
+"duration": 0.5,
+"texture": ExtResource("39_r1q0m")
+}],
+"loop": 1,
+"name": &"Serious_Blinking",
 "speed": 2.0
 }, {
 "frames": [{
@@ -290,6 +341,69 @@ animation = &"Juniper Blinking"
 autoplay = "Juniper Blinking"
 frame_progress = 0.16479607
 
+[node name="Serious" type="Node2D" parent="." unique_id=181615884]
+visible = false
+
+[node name="ArmR" type="Sprite2D" parent="Serious" unique_id=1877484759]
+texture = ExtResource("42_kna55")
+
+[node name="Body" type="Sprite2D" parent="Serious" unique_id=1539525004]
+texture = ExtResource("43_4tn15")
+
+[node name="Head" type="Sprite2D" parent="Serious" unique_id=1611963126]
+texture = ExtResource("44_tm61m")
+
+[node name="Default" type="Sprite2D" parent="Serious" unique_id=442832324]
+texture = ExtResource("45_3ufrh")
+
+[node name="Side" type="Sprite2D" parent="Serious" unique_id=1406061485]
+visible = false
+texture = ExtResource("50_oxryw")
+
+[node name="Closed" type="Sprite2D" parent="Serious" unique_id=158342909]
+visible = false
+texture = ExtResource("39_r1q0m")
+
+[node name="Glow" type="Sprite2D" parent="Serious" unique_id=1004829820]
+visible = false
+texture = ExtResource("46_kna55")
+
+[node name="ArmL" type="Sprite2D" parent="Serious" unique_id=474117691]
+texture = ExtResource("46_4ccdi")
+
+[node name="Brows" type="Sprite2D" parent="Serious" unique_id=1165458354]
+texture = ExtResource("47_4y4wp")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="Serious" unique_id=853802742]
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"Serious_Blinking"
+autoplay = "Serious_Blinking"
+frame_progress = 0.69885546
+
+[node name="Down" type="Node2D" parent="." unique_id=1597278731]
+visible = false
+
+[node name="ArmR" type="Sprite2D" parent="Down" unique_id=2113897222]
+texture = ExtResource("53_fr1eu")
+
+[node name="Body" type="Sprite2D" parent="Down" unique_id=1152271805]
+texture = ExtResource("43_4tn15")
+
+[node name="Neck" type="Sprite2D" parent="Down" unique_id=1110921071]
+texture = ExtResource("54_hjecs")
+
+[node name="Head" type="Sprite2D" parent="Down" unique_id=735325072]
+texture = ExtResource("55_15ms4")
+
+[node name="Eyes" type="AnimatedSprite2D" parent="Down" unique_id=1306019598]
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"Eyes"
+autoplay = "Eyes"
+frame_progress = 0.68629056
+
+[node name="Brows" type="Sprite2D" parent="Down" unique_id=1629289274]
+texture = ExtResource("47_4y4wp")
+
 [node name="Animated" type="Node2D" parent="." unique_id=2107604000]
 visible = false
 
@@ -301,8 +415,44 @@ animation = &"Juniper Default"
 libraries/ = SubResource("AnimationLibrary_2jmnv")
 autoplay = &"Talking"
 
-[node name="Hair front" type="Sprite2D" parent="." unique_id=924131972]
+[node name="Down" type="AnimatedSprite2D" parent="Animated" unique_id=1797752302]
+visible = false
+sprite_frames = ExtResource("3_epcqp")
+animation = &"J_Down"
+autoplay = "J_Down"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/Down" unique_id=1140088498]
+libraries/ = SubResource("AnimationLibrary_2jmnv")
+autoplay = &"Talking"
+
+[node name="Serious" type="AnimatedSprite2D" parent="Animated" unique_id=614160921]
+visible = false
+sprite_frames = ExtResource("3_epcqp")
+animation = &"J_Serious"
+autoplay = "J_Serious"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/Serious" unique_id=1938098597]
+libraries/ = SubResource("AnimationLibrary_2jmnv")
+autoplay = &"Talking"
+
+[node name="Hair_front" type="Sprite2D" parent="." unique_id=924131972]
 texture = ExtResource("29_ahfpq")
+
+[node name="Down2" type="Node2D" parent="." unique_id=397945795]
+visible = false
+
+[node name="DownHair" type="Sprite2D" parent="Down2" unique_id=1960448696]
+texture = ExtResource("58_7oe4c")
+
+[node name="DownArm" type="AnimatedSprite2D" parent="Down2" unique_id=1884093040]
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"ArmShake\\"
+frame = 1
+frame_progress = 0.5739904
+
+[node name="SeriousHair" type="Sprite2D" parent="." unique_id=66756699]
+visible = false
+texture = ExtResource("50_d8laf")
 
 [node name="Cap" type="Sprite2D" parent="." unique_id=1095087063]
 visible = false

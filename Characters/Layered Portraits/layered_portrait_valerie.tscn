@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://b11sc7cw8owa" path="res://sprites/Val/Body/val body.png" id="3_g7jpx"]
 [ext_resource type="Texture2D" uid="uid://bt2sy8ia57peh" path="res://sprites/Val/Arms/val arm R 1.png" id="3_nprte"]
 [ext_resource type="SpriteFrames" uid="uid://cam2xgmhnyfre" path="res://Characters/Layered Portraits/new_sprite_frames.tres" id="3_tgasl"]
+[ext_resource type="Texture2D" uid="uid://ccd8v7eb1jen2" path="res://sprites/Val/Arms/Valerie_armL.png" id="4_l1cdd"]
 [ext_resource type="Texture2D" uid="uid://doyitwg6jwpa" path="res://sprites/Val/Val_Default_Blinking.png" id="4_tgasl"]
 [ext_resource type="Texture2D" uid="uid://deg11qb00oey2" path="res://sprites/Val/Face/val face.png" id="4_uav0h"]
 [ext_resource type="Texture2D" uid="uid://b1jgijyqsm3bh" path="res://sprites/Val/Face/val eyes closed.png" id="5_1tkpg"]
@@ -24,6 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://pb8wp163yd8i" path="res://sprites/Val/Face/val glasses behind.png" id="16_l1cdd"]
 [ext_resource type="Texture2D" uid="uid://7o5m76xhvn71" path="res://sprites/Val/Face/val glasses.png" id="17_gqffh"]
 [ext_resource type="Texture2D" uid="uid://ccfvrgjmodoah" path="res://sprites/Val/Arms/val arm L 1.png" id="19_nw3es"]
+[ext_resource type="Texture2D" uid="uid://da1hutvspm80v" path="res://sprites/Val/Arms/Valerie_ArmR.png" id="21_gqffh"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -104,6 +106,10 @@ texture = ExtResource("2_nyghy")
 [node name="1" type="Sprite2D" parent="ArmsR" unique_id=588161658]
 texture = ExtResource("3_nprte")
 
+[node name="2" type="Sprite2D" parent="ArmsR" unique_id=255951629]
+visible = false
+texture = ExtResource("4_l1cdd")
+
 [node name="Body" type="Node2D" parent="." unique_id=1424415551]
 
 [node name="Body" type="Sprite2D" parent="Body" unique_id=1677656450]
@@ -173,6 +179,10 @@ texture = ExtResource("5_1tkpg")
 
 [node name="1" type="Sprite2D" parent="Arm L" unique_id=910683037]
 texture = ExtResource("19_nw3es")
+
+[node name="2" type="Sprite2D" parent="Arm L" unique_id=2063247546]
+visible = false
+texture = ExtResource("21_gqffh")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="." unique_id=2133353532]
 sprite_frames = SubResource("SpriteFrames_vgl7g")

@@ -2,8 +2,8 @@ do GameState.learn_fact("j_past_adventures")
 do GameState.start_minigame()
 audio music "res://audio/Character Sounds/main menu backtrack 2.wav" [volume="-5.0" loop="true"]
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="1.0" transition="Push Up"]
-join Juniper (Animated) left [extra_data="show Brows/Concerned, hide Brows/Default, show Mouth/Unamused, hide Mouth/Default, show Arms_L/1, hide Arms_L/3"]
-join Lizzy (Animated) right [extra_data="show Mouth/2, hide Mouth/Default, show Eyes/Side"]
+join Juniper (Animated) left [extra_data="show Animated/Serious, show Serious, show SeriousHair, hide Hair, hide Arms_R, hide Face, hide Arms_L, hide Hair_front, hide Animated/Talking"]
+join Lizzy (Animated) right [extra_data="show Eyes/Side"]
 join background (Tv Overlay Mm) center [animation="Fade In" length="0.8" wait="true" z_index="2"]
 [wait time="1.5"]
 VO: Come on, Lizzy. Everything has led to this.
@@ -41,13 +41,14 @@ if {is_success} == true:
 		Lizzy: That sounds incredibly lonely.
 		...
 		Juniper: You have no idea.
+		...
 	
 	
 	elif {current_item} == "noah":
 		join Noah center [z_index="3" mirrored="true"]
 		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
 		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"] 
+		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"] 
 		Noah: Dude,
 		Noah: Real talk,
 		Noah: you've got to snap out of this.
@@ -89,7 +90,7 @@ if {is_success} == true:
 		join Barb center [z_index="3" mirrored="true"]
 		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
 		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"]  
+		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"]  
 		Barb: Juniper, you know you’re acting super totally not okay right?
 		Barb: like my mom throwing away all of my dad's things when he filed for divorce because she cheated on him with her personal tennis trainer levels of not okay.
 		VO: Barb's mom cheated with her personal tennis trainer?
@@ -121,7 +122,7 @@ if {is_success} == true:
 		join Valerie center [z_index="3" mirrored="true"]
 		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
 		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"]  
+		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"]  
 		Valerie: The only reason that you are taking this course of action is because you feel it necessary.
 		Valerie: and even with your clairvoyance, you do not know what the future holds.
 		Valerie: seeing a single piece of an impossibly large picture...
@@ -139,7 +140,7 @@ if {is_success} == true:
 		Valerie: We will face it together.
 		Valerie: As a team.
 		Lizzy: Well said, Val.
-		Juniper: ...
+		...
 		leave Valerie
 		leave Foreground [animation="Instant Out"]
 		leave "black screen" [animation="Instant Out"]
@@ -148,7 +149,7 @@ if {is_success} == true:
 		join Knightmare center [z_index="3"]
 		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
 		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"]  
+		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"]  
 		Knightmare: You are a powerful psychic and a formidable foe. I’ve always deeply respected you out of all the annoying children.
 		...
 		Juniper: uh.
@@ -168,7 +169,7 @@ if {is_success} == true:
 		Knightmare: What would you say if I offered a position as my second in command?
 		Lizzy: Okay, wait, hang on—
 		Juniper: um.
-		join Dagger midright
+		join Dagger righter
 		Dagger: my... Lady?
 		Knightmare: oh do shut up right now, Dagger, can’t you see the goth and I are having a tender moment?
 		Lizzy: you consider this tender?
@@ -183,7 +184,7 @@ if {is_success} == true:
 		join Dagger center [z_index="3"]
 		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
 		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight) righter [z_index="2" animation="Instant In"]
+		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"]
 		Dagger: Juniper,
 		Dagger: Lizzy has shared with me how much she cares for you.
 		Dagger: How much you support your friends. Your family. Your town.
@@ -234,20 +235,22 @@ if {is_success} == true:
 		Juniper: Stop.
 		Juniper: I've already fixed everything.
 		Juniper: You're going to ruin it.
+		...
 	elif {strikes_number} == 3.0:
 		update Minigame (3c) center
 		Juniper: Why can't you just listen to me for once?
 		Juniper: I know what I'm doing!
 		Juniper: I have to do this!
+		...
 	elif {strikes_number} == 4.0:
 		update Minigame (4c) center
 	elif {strikes_number} == 5.0:
 		update Minigame (5c) center
 		Juniper: That's it.
 		Juniper: If you're going to continue interfering...
-		update Juniper [extra_data="show Eyes/Closed"]
+		update Juniper [extra_data="show Serious/Closed"]
 		Juniper: I have no choice but to stop you.
-		update Juniper [extra_data="hide Eyes/Closed, show Eyes/Glowy"]
+		update Juniper [extra_data="hide Serious/Closed, show Serious/Glow"]
 		VO: uh oh.
 		VO: that doesn't sound good.
 		Barb: um, anybody else see her eyes glowing?
@@ -290,12 +293,14 @@ if {is_success} == true:
 		Juniper: If I end this,
 		Juniper: There won’t be any more Vermilion Hills.
 		Lizzy: What are you talking about?
+		update Juniper [extra_data="hide Animated/Serious, hide Serious, hide SeriousHair, show Animated/Down, show Down2, show Down"]
 		Juniper: This isn’t real.
 		Juniper: We aren’t real.
+		update Juniper (Animated) left [extra_data="show Animated/Serious, show Serious, show SeriousHair, hide Animated/Down, hide Down2, hide Down, show Serious/Glow"]
 		Juniper: We’re in a TV show called Lizzy Springs Monster Hunter and Werewolf,
 		Juniper: And after this episode...
 		Juniper: There’s nothing.
-		join Barb righter
+		join Barb righter [mirrored="true" extra_data="show Eyes/Side"]
 		Barb: Um, I think I’d know if we were in a TV show.
 		leave Barb
 		Juniper: I’ve been rewinding the season, keeping us one episode before the finale.
@@ -309,7 +314,10 @@ if {is_success} == true:
 		do GameState.learn_fact("j_bffs")
 	[wait time="1.5"]
 else:
+	update Juniper [extra_data="show Serious/Closed"]
 	Juniper: There's no point in trying to stop me.
+	update Juniper [extra_data="hide Serious/Closed"]
+	...
 set {is_success} = false
 if {strikes_number} < 7.0:
 	jump Journal Select
