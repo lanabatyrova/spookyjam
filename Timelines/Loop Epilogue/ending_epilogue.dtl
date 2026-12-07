@@ -90,20 +90,26 @@ join Lizzy (Close Up) right [extra_data="show Eyes/Side, show Grad, hide ArmL, h
 
 VO: i wonder where juniper is
 VO: i haven't seen her in a while.
-join Knightmare leftmost
-join Dagger left [extra_data="show Grad, hide ArmsR, hide ArmsL, hide Trenchcoat_behind, hide Trenchcoat_front"]
-join Noah midleft [mirrored="true" extra_data="show Grad, hide ArmL, hide ArmR, hide Body"]
+join Knightmare lefter [extra_data="hide Sword, hide Hands, show Grad"]
+join Dagger midleft [extra_data="show Grad, hide ArmsR, hide ArmsL, hide Trenchcoat_behind, hide Trenchcoat_front"]
+join Noah center [mirrored="true" extra_data="show Grad, hide ArmL, hide ArmR, hide Body"]
 Noah: I challenge you to a keg stand!
 
 Knightmare: huzzah!
 Knightmare: I will crush you at any task!
+VO: Wow, she really raided lost and found.
+VO: honestly, it's a good look for her.
 Dagger: Lady, it may be wise to show self restraint.
 update Knightmare [animation="Tada" repeat_forever="true"]
 Knightmare: you are just scared of your defeat!
 [Cheers]
-VO: I'm glad lady and dagger are fitting right in.
-VO: It's nice of Noah to keep them entertained
-VO: Maybe Juniper's outside.
+VO: It's nice of Noah to keep Dagger and Knightmare entertained.
+Lizzy: Noah, have you seen Juniper?
+update Noah [extra_data="show Eyes/Side"]
+Noah: hey, Lizzy!
+Noah: I think I saw her go outside.
+Dagger: yes, she went out but a moment ago.
+Lizzy: thanks, guys.
 leave --All-- [animation="Fade Out Down"]
 [background arg="#000000ff" fade="0.5" wait="true"]
 audio music "res://audio/Music/Water Prelude.mp3" [volume="-10.0"]

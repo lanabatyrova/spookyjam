@@ -168,6 +168,7 @@ texture = ExtResource("15_bqxga")
 
 [node name="Glitter" type="Sprite2D" parent="Grad/Face" unique_id=93557554]
 modulate = Color(1, 1, 1, 0.43529412)
+z_index = 1
 texture = ExtResource("16_ut8pk")
 
 [node name="Blush1" type="Sprite2D" parent="Grad" unique_id=1279407750]

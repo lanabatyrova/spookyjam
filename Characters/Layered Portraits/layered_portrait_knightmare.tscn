@@ -1,22 +1,25 @@
 [gd_scene format=3 uid="uid://di6kinuiyu8n4"]
 
 [ext_resource type="Script" uid="uid://cfwf5d8exox4f" path="res://addons/dialogic/Modules/LayeredPortrait/custom_layered_portrait.gd" id="1_uubi5"]
-[ext_resource type="Texture2D" uid="uid://doyf02jujqrpq" path="res://sprites/Lady/Lady_Knightmare_Talking.png" id="2_1k2d5"]
-[ext_resource type="Texture2D" uid="uid://blwbwexcbgxiv" path="res://sprites/Lady/Lady_Talking1.png" id="3_1dw8m"]
-[ext_resource type="Texture2D" uid="uid://bl7dsmi8674r3" path="res://sprites/Lady/Lady_Talking2.png" id="4_hyusl"]
+[ext_resource type="Texture2D" uid="uid://dqywtbkoow0pm" path="res://sprites/Lady/Lady_Base.png" id="2_srhsx"]
+[ext_resource type="Texture2D" uid="uid://bpb08lxm5hrxr" path="res://sprites/Lady/Lady_Normal.png" id="3_0ojp1"]
+[ext_resource type="Texture2D" uid="uid://dbeexbx324ker" path="res://sprites/Lady/Lady_Talking.png" id="4_7qa3q"]
+[ext_resource type="Texture2D" uid="uid://55jnch2q4cxf" path="res://sprites/Lady/Lady_Sword.png" id="5_d668d"]
+[ext_resource type="Texture2D" uid="uid://db44jcthixrpu" path="res://sprites/Lady/Lady_hands.png" id="6_8t4fr"]
+[ext_resource type="Texture2D" uid="uid://b2bou2vahgi63" path="res://sprites/Lady/Lady_Grad.png" id="7_0ojp1"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_1dw8m")
+"texture": ExtResource("3_0ojp1")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_hyusl")
+"texture": ExtResource("4_7qa3q")
 }],
 "loop": 1,
 "name": &"Lady Talking",
-"speed": 5.0
+"speed": 2.0
 }]
 
 [sub_resource type="Animation" id="Animation_uh0op"]
@@ -60,9 +63,11 @@ _data = {
 [node name="LayeredPortrait" type="CanvasGroup" unique_id=1251390962]
 script = ExtResource("1_uubi5")
 
-[node name="Base" type="Sprite2D" parent="." unique_id=577192269]
-texture = ExtResource("2_1k2d5")
-hframes = 2
+[node name="Base3" type="Sprite2D" parent="." unique_id=1600886037]
+texture = ExtResource("2_srhsx")
+
+[node name="Body" type="Sprite2D" parent="." unique_id=1981466780]
+texture = ExtResource("3_0ojp1")
 
 [node name="Animated" type="Node2D" parent="." unique_id=1121316128]
 visible = false
@@ -71,9 +76,20 @@ visible = false
 sprite_frames = SubResource("SpriteFrames_vgl7g")
 animation = &"Lady Talking"
 autoplay = "Lady Talking"
+frame_progress = 0.94523007
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/Talking" unique_id=1210577646]
 libraries/ = SubResource("AnimationLibrary_t2ech")
 autoplay = &"Talking"
 
 [node name="Layer2" type="Sprite2D" parent="Animated" unique_id=1188483754]
+
+[node name="Sword" type="Sprite2D" parent="." unique_id=1748904879]
+texture = ExtResource("5_d668d")
+
+[node name="Hands" type="Sprite2D" parent="." unique_id=953332980]
+texture = ExtResource("6_8t4fr")
+
+[node name="Grad" type="Sprite2D" parent="." unique_id=2120986199]
+visible = false
+texture = ExtResource("7_0ojp1")

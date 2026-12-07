@@ -1,0 +1,180 @@
+if {interaction} == "wig":
+	if {cur_day} == 1:
+		VO: I feel like this belongs to Noah.
+		VO: it's something he would have.
+	elif {cur_day} == 2:
+		VO: Barb might find this useful,
+		VO: if we ever get past this day.
+	elif {cur_day} == 3:
+		VO: are these wigs supposed to make clowns funnier?
+	elif {cur_day} == 4:
+		VO: I wonder how this thing got lost in the first place.
+		VO: and if it has lice.
+	elif {cur_day} == 5:
+		VO: I think I could pull this off.
+	elif {cur_day} == 6:
+		VO: roygbiv.
+		VO: red, orange, yellow, goofy, big, interesting, very interesting...
+	elif {cur_day} == 7:
+		Noah: whoa this is awesome.
+		Lizzy: it's not yours?
+		Noah: are you kidding?
+		Noah: I would rather die than lose something like this.
+		Barb: it's super high quality, actually.
+		Knightmare: I must have it.
+		VO: that's a surprise.
+		Lizzy: maybe another time, Lady.
+		Knightmare: I will secure my prize, Elizabeth Springs.
+		Bright: everything okay over there?
+		Lizzy: yep!
+		Lizzy: we're fine!
+	elif {cur_day} == 8:
+		VO: I wonder if Lady Knightmare is going to make good on her word.
+
+elif {interaction} == "racket":
+	if {cur_day} == 1:
+		VO: I never really got into badminton.
+		VO: baseball is the only b sport that I need.
+	elif {cur_day} == 2:
+		VO: shame to let such a nice racket go to waste...
+	elif {cur_day} == 3:
+		VO: you could probably make pasta with this thing.
+		VO: ...
+		VO: square pasta.
+	elif {cur_day} == 4:
+		VO: hitting bad guys over the head with this wouldn't do much damage...
+		VO: but it would be hilarious.
+	elif {cur_day} == 5:
+		VO: are there any movies just about badminton?
+		VO: I can't think of one.
+	elif {cur_day} == 6:
+		VO: My pasta idea really went under appreciated.
+	elif {cur_day} == 7:
+		Valerie: oh, what a lovely racquet.
+		Lizzy: wait, say that again?
+		Valerie: racquet?
+		Lizzy: why are you saying it like that?
+		Valerie: it's the proper name...?
+		VO: huh.
+	elif {cur_day} == 8:
+		VO: see ya around, poster noah.
+
+elif {interaction} == "hat":
+	if {cur_day} == 1:
+		VO: Ah, I remember this.
+		VO: it was part of evil magician duel disguise.
+		VO: it's been sitting here for quite a while.
+	elif {cur_day} == 2:
+		VO: It's too small for my head, but maybe someone else would fit it better...
+		VO: which one of my friends could pull off such a dapper accessory?
+	elif {cur_day} == 3:
+		VO: and when they put it on his head,
+		VO: he began to dance around.
+	elif {cur_day} == 4:
+		VO: Why is everything in this lost and found bin such high quality?
+		VO: they all look brand new too.
+		VO: weird...
+	elif {cur_day} == 5:
+		VO: Maybe I should hire Noah to make a poster for me.
+		VO: Help! Trapped in a time loop!
+		VO: he'd probably do it.
+	elif {cur_day} == 6:
+		VO: "LSMHW Prop Department, Vancouver, British Columbia."
+		VO: huh,
+		VO: maybe it's cheaper to import hats there.
+		VO: or maybe the drama department is embezzling?
+		VO: too bad I don't have time to investigate.
+		VO: I guess that's another case for...
+		VO: Piecesomething Math-exam. 
+	elif {cur_day} == 7:
+		Noah: Happy birthday!
+		Lizzy: Happy...
+		Lizzy: birthday!
+		Barb: no, he says it like,
+		Barb: haaapppy birthdaayyyy.
+		Noah: yeah, that's totally it.
+		Lizzy: Haappey Berthday!
+		Barb: okay, that was better.
+		VO: still got it.
+	elif {cur_day} == 8:
+		VO: it's a shame no one picked this up.
+		VO: ...
+		VO: no...
+		VO: I couldn't possibly.
+		VO: ...
+
+elif {interaction} == "waterbottle":
+	if {cur_day} == 1:
+		VO: This is a really nice water bottle.
+	elif {cur_day} == 2:
+		VO: hey hey, water bottle.
+		VO: anything cool happen while I was gone?
+		VO: no?
+		VO: because it's the same day again?
+		VO: yeah.
+		VO: keep me updated.
+	elif {cur_day} == 3:
+		[water sloshing]
+		VO: ew, there's still water in here.
+	elif {cur_day} == 4:
+		VO: Knowing there's water in there ruined it for me.
+		VO: ...
+		VO: but look how cute that orange guy is...
+		VO: I could never stay mad at you.
+	elif {cur_day} == 5:
+		VO: Lots of bleach and um,
+		VO: vinegar.
+		VO: that would probably kill what ever ecosystem in there.
+	elif {cur_day} == 6:
+		VO: I really should start drinking more water.
+	elif {cur_day} == 7:
+		Barb: oh my god, it's Jodie's water bottle.
+		Lizzy: Jodie?
+		Lizzy: didn't she graduate two years ago?
+		Barb: yeah.
+		VO: ...
+		VO: okay that thing is definately unsalvagable.
+	elif {cur_day} == 8:
+		VO: I guess you were fine after all.
+		VO: just filled up by some tv guys.
+		VO: ...
+
+elif {interaction} == "pompoms":
+	if {cur_day} == 1:
+		VO: If barb sees these she's gonna be pissed.
+		VO: any cheerleader who looses her Pom poms?
+		VO: disowned.
+	elif {cur_day} == 2:
+		VO: The VHS colors are so...
+		VO: well,
+		VO: they're nice.
+		VO: yeah.
+		VO: Nice.
+	elif {cur_day} == 3:
+		VO: Let's go, yeah,
+		VO: hm. Hm.
+		VO: I don't know the words because I'm too busy winning the games—
+		VO: let's go Vermilion Wolves!
+	elif {cur_day} == 4:
+		VO: The person who takes over for Noah as mascot is going to have a tough time living up to the legacy.
+		VO: he was the best.
+		VO: ...
+		VO: that sounds like he's dead, uh...
+	elif {cur_day} == 5:
+		VO: What a terrible material to make something out of.
+		VO: it's too plastic-ey.
+	elif {cur_day} == 6:
+		VO: If I ate both of these right now,
+		VO: would anyone care?
+	elif {cur_day} == 7:
+		Barb: that's where those went.
+		Lizzy: these are yours?
+		Barb: technically they're the back up pair of pom poms we keep in the locker room.
+		Barb: but I was the one who left them here.
+		Knightmare: are you going to take them back?
+		Barb: um,
+		Barb: no.
+		Knightmare: interesting...
+		VO: what is she planning?
+	elif {cur_day} == 8:
+		VO: here's to another epic cheer routine.
