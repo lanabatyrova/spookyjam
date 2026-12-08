@@ -1,4 +1,13 @@
-VO: Wow.
-VO: That looks painful.
-VO: ...
-VO: no wonder he's in the hospital.
+if {cur_day} == 1:
+	VO: Whoa...
+	VO: that is one exploded machine.
+	VO: no wonder Noah ended up in the hospital.
+elif {cur_day} == 2:
+	VO: I wish I was good at mechanical stuff.
+	VO: maybe I could figure out what went wrong.
+	VO: this would be the perfect job for piecewise...
+	VO: make piece....
+	VO: whatever that imaginary detective I made up was named.
+elif {cur_day} == 3:
+	VO: the more I look at this the more I'm realizing this is just a bunch of random junk glued together.
+	VO: It's always destined to explode.

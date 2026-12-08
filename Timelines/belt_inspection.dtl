@@ -13,3 +13,7 @@ elif {cur_day} == 3:
 	VO: maybe when this is all over...
 	VO: I'll leave it for now.
 	set {Choices.C_5} = 2.0
+elif {cur_day} == 4:
+	VO: maybe when this is all over...
+	VO: I'll leave it for now.
+	set {Choices.C_5} = 2.0
