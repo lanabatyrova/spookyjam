@@ -17,8 +17,9 @@ leave "Lady MacDeath" [animation="Fade Out Down" length="0.2" wait="true"]
 audio "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
 join "black screen" (50% black) center [animation="Instant In" z_index="2"]
 join Foreground (Lighting/Spotlight) center [animation="Instant In" length="2.2" z_index="4"]
-audio "res://audio/Lady Knightmare Appears.mp3"
+[wait time="1.0"]
 [Triumphant music plays]
+audio "res://audio/Lady Knightmare Appears.mp3"
 join Knightmare lefter [animation="Fade In Up" length="13.0" wait="true" z_index="5"]
 leave Foreground [animation="Instant Out"]
 leave "black screen" [animation="Instant Out"]

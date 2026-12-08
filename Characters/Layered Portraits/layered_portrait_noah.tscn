@@ -112,7 +112,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"animated",
-"speed": 5.0
+"speed": 2.0
 }]
 
 [node name="LayeredPortrait" type="CanvasGroup" unique_id=1963196979]
@@ -268,7 +268,7 @@ visible = false
 sprite_frames = SubResource("SpriteFrames_5xotu")
 animation = &"animated"
 autoplay = "animated"
-frame_progress = 0.7356493
+frame_progress = 0.052436687
 
 [node name="Cap" type="Sprite2D" parent="." unique_id=1232142772]
 visible = false

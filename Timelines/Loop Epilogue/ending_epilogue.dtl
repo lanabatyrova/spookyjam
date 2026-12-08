@@ -77,7 +77,7 @@ VO: i feel slightly less bad now
 	Lizzy: i figured with the whole larb pairing thing, barb might feel embarassed.
 	Noah: that's considerate of you.
 	Noah: okay barb let's boogie.
-	Barb: im already regretting this.
+	Barb: i'm already regretting this.
 	update Noah lefter [animation="Tada" repeat_forever="true"]
 	update Barb left [animation="Tada" repeat_forever="true"]
 	[wait time="5.0"]
