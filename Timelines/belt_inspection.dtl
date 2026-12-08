@@ -1,4 +1,15 @@
-VO: This is a great belt.
-VO: maybe when this is all over...
-VO: I'll leave it for now.
-set {Choices.C_5} = 2.0
+if {cur_day} == 1:
+	VO: Whoa, this is a really nice belt.
+	VO: and someone just lost it?
+	VO: I wonder who it belonged to.
+	set {Choices.C_5} = 2.0 
+elif {cur_day} == 2:
+	VO: You just don't find quality leather like this anymore.
+	VO: could sharpen a barber razor on this thing.
+	VO: a strop?
+	VO: I think that's what it's called.
+	set {Choices.C_5} = 2.0 
+elif {cur_day} == 3:
+	VO: maybe when this is all over...
+	VO: I'll leave it for now.
+	set {Choices.C_5} = 2.0

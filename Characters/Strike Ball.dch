@@ -53,9 +53,27 @@
 "scale": 0.25,
 "scene": ""
 },
+"Camera": {
+"export_overrides": {
+"image": "\"res://assets/Props/camera.png\""
+},
+"mirror": false,
+"offset": Vector2(30, -250),
+"scale": 0.25,
+"scene": ""
+},
 "Daily Specials": {
 "export_overrides": {
 "image": "\"res://assets/Props/daily specials.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Grad Photo": {
+"export_overrides": {
+"image": "\"res://assets/Props/grad photo.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),

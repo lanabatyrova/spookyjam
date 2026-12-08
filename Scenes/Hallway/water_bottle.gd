@@ -12,6 +12,6 @@ func _process(delta: float) -> void:
 
 
 func _on_pressed() -> void:
-	Dialogic.VAR.set_variable("interaction", "waterbottles")
+	Dialogic.VAR.set_variable("interaction", "waterbottle")
 	#print(Dialogic.VAR.get_variable("interaction"),Dialogic.VAR.get_variable("cur_day"))
 	Dialogic.start("res://Scenes/Hallway/lostandfounditems.dtl")

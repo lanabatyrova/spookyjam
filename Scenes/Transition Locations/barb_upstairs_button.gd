@@ -19,5 +19,6 @@ func _on_pressed() -> void:
 			if is_convinceable():
 				Dialogic.start("res://Timelines/Loop 3/hallway_b_3.dtl")
 			else:
+				Dialogic.VAR.set_variable("interaction", "barb")
 				Dialogic.start("res://Timelines/not_ready_vo.dtl")
 		_: print("how did this even happen???")

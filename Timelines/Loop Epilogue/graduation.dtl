@@ -1,11 +1,11 @@
 [background arg="res://assets/Locations/School/graduation.png" fade="0.0"]
-join Lizzy (Graduation) right [animation="Fade In Up" length="0.3" z_index="1" extra_data="show Cap"]
-join Barb (Graduation) righter [[animation="Fade In Up" length="0.3" z_index="1" mirrored="true" extra_data="show Cap"]
-join Noah (Graduation) rightmost [[animation="Fade In Up" length="0.3" mirrored="true" extra_data="show Cap"]
-join Valerie (Graduation) left [[animation="Fade In Up" length="0.3" z_index="1"]
-join Mom (Graduation) lefter [[animation="Fade In Up" length="0.3" z_index="1" mirrored="true"]
-join Dad (Graduation) leftmost [[animation="Fade In Up" length="0.3" mirrored="true"]
-join etc (Podium 1) center
+join Lizzy (Graduation) right [animation="Instant In" length="0.3" z_index="1" extra_data="show Cap"]
+join Barb (Graduation) righter [animation="Instant In" length="0.3" z_index="1" mirrored="true" extra_data="show Cap"]
+join Noah (Graduation) rightmost [animation="Instant In" length="0.3" mirrored="true" extra_data="show Cap"]
+join Valerie (Graduation) left [animation="Instant In" length="0.3" z_index="1"]
+join Mom (Graduation) lefter [animation="Instant In" length="0.3" z_index="1" mirrored="true"]
+join Dad (Graduation) leftmost [animation="Instant In" length="0.3" mirrored="true"]
+join etc (Podium 1) center [animation="Instant In"]
 And now, a few words from this years Valedictorian, Juniper!
 join Juniper (Graduation) center [animation="Fade In" extra_data="show Cap"]
 Juniper: Thanks for making it out everyone.
@@ -44,6 +44,27 @@ update Noah [extra_data="hide Brows/Default, show Brows/Up"]
 Noah: Glitter forever!!!!
 
 leave --All-- [animation="Fade Out"]
+[wait time="1.0"]
+[background arg="#000000ff" fade="0.0"]
+join Dad (Close up) center [mirrored="true"]
+join "Strike Ball" (Camera) center
+Dad: say cheese!
+Lizzy: Cheese!
+Barb: I'm not saying that—
+Noah: Cheese!!
+Juniper: Cheese!
+leave --All-- [animation="Instant Out"]
+audio "res://assets/Props/freesound_community-camera-shutter-click-14671.mp3"
+[background arg="#ffffffff" fade="0.0"]
+
+
+
+
 [background arg="#000000ff" fade="1.0" wait="true"]
+join "Strike Ball" (Grad Photo) center [animation="Zoom Center In" length="1.8" wait="true"]
+audio music "res://audio/Character Sounds/main menu backtrack 1.wav" [volume="-15.0"]
+[wait time="2.0"]
+leave --All-- [animation="Fade Out" length="1.0" wait="true"]
+[background arg="#000000ff" fade="0.0"]
 [signal arg="end"]
 jump ending_epilogue/

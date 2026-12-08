@@ -1,3 +1,10 @@
-VO: what the...
-VO: why is there glitter everywhere?
-VO: What did noah do this time?
+if {cur_day} == 1:
+	VO: what the...
+	VO: why is there glitter everywhere?
+	VO: What did noah do this time?
+elif {cur_day} == 2:
+	VO: Looks like someone dragged a dead body through here,
+	VO: but instead of blood,
+	VO: it's glitter.
+elif {cur_day} == 3:
+	VO: so is janitor jim going to clean this up or...?

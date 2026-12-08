@@ -1,1 +1,4 @@
-I know I can convince them this time... I'm just not sure I'm ready yet. I'll keep looking for proof.
+elif {interaction} == "noah":
+    VO: Noah would totally believe something like this, but I better be sure. I'll keep looking for proof.
+elif {interaction} == "barb":
+	VO: Barb needs hard evidence. I'll keep looking for proof.
