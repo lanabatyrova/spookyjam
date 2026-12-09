@@ -1,7 +1,9 @@
-join Dagger center
 do GameState.start_minigame()
-join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="-1"]
+[background arg="res://assets/Minigame/minigame_bg.png" fade="1.0" transition="Push Up"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
+join Minigame (Strike0) center [animation="Slide In Up" length="1.3" z_index="2"]
+join MGBG center [extra_data="show J1" animation="Fade In" length="0.3" z_index="0"]
+join Dagger (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" z_index="1"]
 
 [wait time="1.0"]
 [wait_input]

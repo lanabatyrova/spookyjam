@@ -62,6 +62,15 @@
 "scale": 0.75,
 "scene": "res://Characters/Layered Portraits/layered_portrait_valerie.tscn"
 },
+"Minigame": {
+"export_overrides": {
+"image": ""
+},
+"mirror": false,
+"offset": Vector2(0, 55),
+"scale": 0.85,
+"scene": "res://Characters/Layered Portraits/layered_portrait_valerie.tscn"
+},
 "Phone": {
 "export_overrides": {
 "image": "\"res://sprites/Val/Val_Phone.png\""

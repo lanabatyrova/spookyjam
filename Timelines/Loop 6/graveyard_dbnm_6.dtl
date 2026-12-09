@@ -17,12 +17,14 @@ Lizzy: Hopefully when we deal with Lady MacTime Loop she should go back to norma
 Barb: MacTime Loop?
 Barb: You couldn’t think of anything better?
 Noah: yeah, like Lady Mac...
+update Lizzy [extra_data="hide Mouth/Default, show Mouth/Closed, hide Eyes/Default, show Eyes/Half"]
 ...
 Noah: I got nothing.
+update Lizzy [extra_data="Show Mouth/Default, show Mouth/Default, hide Eyes/Half, show Eyes/Side"]
 Lizzy: See?
 Lizzy: It's not easy coming up with this stuff.
 Barb: What ever.
-Dagger: As much as I enjoy witnessing your friendship banter,
+Dagger: As much as I enjoy witnessing your banter,
 Dagger: We are wasting time.
 Lizzy: Right. Follow me.
 Dagger: Lead the way.
@@ -35,14 +37,17 @@ audio "res://audio/Phone Close.mp3"
 
 audio ringtone "res://audio/Music/lady Macdeath rington.wav"
 audio music -
-
+update Lizzy [extra_data="show Legs/Walking, hide Legs/Legs2"]
+update Barb [extra_data="show Legs/Walking, hide Legs/2"]
+update Noah [extra_data="show Body/Walking, hide Body/Legs"]
+update Dagger [extra_data="show Body/Walking, hide Body/Legs, hide Body/Body"]
 [signal arg="move"]
 [background scene="res://Scenes/Cutscenes/Graveyard Movement.tscn" fade="0.0"]
 [Phone ringing]
 
 Lizzy: It's ringing.
-....
-....
+...
+...
 Dagger: My vampire hearing is picking up the ringing from over here.
 Lizzy: I have super hearing too.
 Barb: Dog hearing.
@@ -51,15 +56,17 @@ Lizzy: Normal super hearing.
 Barb: ugh, tell me when you find it, this place is gross.
 update Barb [mirrored="true"]
 leave Barb [animation="Slide To Left" length="0.8"]
-Lizzy: Fine.
-Lizzy: Yes.
-Lizzy: I have dog hearing.
+Noah: don't get lost.
 
 audio "res://audio/Phone Close.mp3"
 audio ringtone -
 [Phone clicks]
+
 Lizzy: Oh she just picked up-
-update Lizzy [mirrored="true"]
+update Lizzy [mirrored="true" extra_data="hide Legs/Walking, show Legs/Legs2"]
+update Noah [extra_data="hide Body/Walking, show Body/Legs"]
+update Dagger [extra_data="hide Body/Walking, show Body/Legs, show Body/Body"]
+
 
 join "Lady MacDeath" (Phone) midright [animation="Slide In Up" length="0.3" z_index="5"]
 
@@ -72,7 +79,7 @@ audio music "res://audio/Music/bensound-troublingunknown.mp3" [volume="-10.0"]
 update Lizzy [mirrored="false"]
 ...
 Noah: She must really value her privacy.
-join Barb midleft [animation="Slide From Left" length="0.8"]
+join Barb midleft [animation="Slide From Left" length="0.8" extra_data="hide Legs/Walking, show Legs/2"]
 update Noah midright [mirrored="true"]
 
 Barb: Hey, Um, sorry to interupt the phone call buddies or whatever,
@@ -88,10 +95,8 @@ Lizzy: Let me wolf out and—
 update Lizzy (Half Wolf) [animation="Tada"]
 [background arg="#ffffffff" fade="0.2"]
 [background arg="res://" fade="0.2"]
-[background arg="res://assets/Locations/graveyard_night.png" fade="0.0"]
+[background arg="res://assets/Locations/Graveyard/graveyardmoved.png" fade="0.0"]
 Lizzy: Grahhhhh.
-[stone being moved and tossed a few feet away]
-Lizzy: Wooof.
 leave --All-- [animation="Instant Out"]
 [background arg="res://Scenes/Cutscenes/tomb_discover.png" fade="0.0"]
 Noah: Would you look at that!
@@ -111,7 +116,7 @@ join "Lady MacDeath" lefter [animation="Fade In" length="1.0" extra_data="show E
 join Lizzy (Half Wolf) center [move_time="0.5" extra_data="show Eyes/Side"]
 join Noah right [mirrored="true" move_time="0.5"]
 join Barb righter [mirrored="true" move_time="0.5" extra_data="show Eyes/Side"]
-join Dagger rightmost [z_index="-1" move_time="0.5"]
+join Dagger rightmost [z_index="-1" move_time="0.5" extra_data="show Eyes/Side"]
 
 
 Lizzy: Lady MacDeath!
@@ -133,9 +138,11 @@ audio "res://audio/Sound Effects/daviddumaisaudio-super-long-unsheathing-sword-s
 join "Strike Ball" (Sword 1) left
 update "Lady MacDeath" [animation="Shake X" length="1.0"]
 "Lady MacDeath": But this opportunity is so delicious—
-update Dagger midleft [move_time="0.2"]
-update Lizzy midright [move_time="0.2"]
-Dagger: My Lady, wait.
+update Dagger midleft [move_time="0.5" extra_data="show Body/Walking, hide Body/Legs, hide Body/Body, show Body/Body2"]
+update Lizzy midright [move_time="0.3"]
+Dagger: My Lady,
+update Dagger [extra_data="hide Body/Walking, show Body/Legs, show Body/Body"]
+Dagger: wait.
 "Lady MacDeath": Dagger?
 "Lady MacDeath": What are you doing here?
 Lizzy: He’s here to stop your manipulation of time and space.
@@ -143,13 +150,14 @@ Lizzy: It’s starting to piss me off!
 leave "Strike Ball"
 "Lady MacDeath": Time...
 "Lady MacDeath": And space?
-"Lady MacDeath": ...
+...
+update "Lady MacDeath" [extra_data="show Eyes/Side"]
 "Lady MacDeath": What?
 Lizzy: Your time loop.
 "Lady MacDeath": Time...
 "Lady MacDeath": Loop?
 Lizzy: You’re making the day restart over and over again to try and wear down my resolve?
-"Lady MacDeath": ...
+...
 "Lady MacDeath": I have no idea what you’re talking about.
 Dagger: Are you not behind the repetition of the day?
 "Lady MacDeath": No. Why would you want to relive the same day over and over again?

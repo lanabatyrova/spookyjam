@@ -17,25 +17,31 @@
 [ext_resource type="Texture2D" uid="uid://bj6k8tsatfarv" path="res://sprites/Lizzy/Arms/IMG_6625.png" id="9_jw443"]
 [ext_resource type="Texture2D" uid="uid://dhju7cqmvtt62" path="res://sprites/Lizzy/Face/Lizzy_Torso.png" id="9_yapj0"]
 [ext_resource type="Texture2D" uid="uid://bswl7uovn035x" path="res://sprites/Lizzy/Lizzy_Jacket.png" id="10_6cbmr"]
+[ext_resource type="Texture2D" uid="uid://bpf4ldiil8w6f" path="res://sprites/Barb/Barb_Walking.png" id="10_88xmh"]
 [ext_resource type="Texture2D" uid="uid://c4wbavenmckm2" path="res://sprites/Lizzy/Face/Lizzy Eyes Wide.png" id="10_c8rb0"]
 [ext_resource type="Texture2D" uid="uid://ccp047hy2by2d" path="res://sprites/Lizzy/Face/lizzy eyebrows default.png" id="10_x32y8"]
 [ext_resource type="Texture2D" uid="uid://c7ab1yng7y0nn" path="res://sprites/Lizzy/Arms/IMG_6629.png" id="10_y6hdl"]
 [ext_resource type="Texture2D" uid="uid://cf8vxc0hskph2" path="res://sprites/Lizzy/Arms/IMG_6627.png" id="11_5qit2"]
 [ext_resource type="Texture2D" uid="uid://dpceubyh3uqu6" path="res://sprites/Lizzy/Grad/Lizzy_Grad_Arm2.png" id="11_i6l37"]
 [ext_resource type="Texture2D" uid="uid://dyxb28h5j7pjq" path="res://sprites/Lizzy/Lizzy Base.png" id="11_o3wn8"]
+[ext_resource type="Texture2D" uid="uid://bo5us3r4en27r" path="res://sprites/Barb/Body/Barb leg 1.png" id="11_qeibf"]
 [ext_resource type="Texture2D" uid="uid://ctl2rq8umgi8" path="res://sprites/Lizzy/Face/Lizzy Eyes Wide Side.png" id="11_tewwe"]
 [ext_resource type="Texture2D" uid="uid://bo7mtuf280d5" path="res://sprites/Lizzy/Expressions/IMG_6638.png" id="12_bjti3"]
 [ext_resource type="Texture2D" uid="uid://ci41a5ge4ciyf" path="res://sprites/Lizzy/Face/Lizzy Eyes Wide Stare.png" id="12_eoduw"]
 [ext_resource type="Texture2D" uid="uid://bbsfl383xp3mm" path="res://sprites/Lizzy/Grad/Lizzy_Grad_Body.png" id="12_gw0kc"]
 [ext_resource type="Texture2D" uid="uid://b8aoghndd370o" path="res://sprites/Lizzy/Face/Lizzy_Default_BlinkingV3.png" id="12_masa2"]
+[ext_resource type="Texture2D" uid="uid://h4rqqr7xahpe" path="res://sprites/Dagger/Body/Dagger_walking.png" id="12_uugdv"]
 [ext_resource type="Texture2D" uid="uid://bs6gywi1y8gko" path="res://sprites/Lizzy/Arms/IMG_6635.png" id="13_07xup"]
+[ext_resource type="Texture2D" uid="uid://cr2tme384rxo" path="res://sprites/Dagger/dagger legs 1.png" id="13_7yab2"]
 [ext_resource type="Texture2D" uid="uid://dhe06xngsg6nw" path="res://sprites/Lizzy/Face/Lizzy Eyes Side.png" id="13_cwcio"]
 [ext_resource type="Texture2D" uid="uid://b21i3wqhloyiw" path="res://sprites/Lizzy/Grad/Lizzy_Grad_Arm1.png" id="13_yapj0"]
+[ext_resource type="Texture2D" uid="uid://dhdhpqt18cnsc" path="res://sprites/Lizzy/Lizzy_Walking2.png" id="14_0wjpy"]
 [ext_resource type="Texture2D" uid="uid://drat2ai8n4jhy" path="res://sprites/Lizzy/Face/lizzy eyes half.png" id="14_2jfx6"]
 [ext_resource type="Texture2D" uid="uid://t37leg52ldg3" path="res://sprites/Lizzy/Grad/Lizzy_Grad_Head.png" id="14_6cbmr"]
 [ext_resource type="Texture2D" uid="uid://qpr4xjve1i4h" path="res://sprites/Lizzy/Arms/IMG_6636.png" id="14_o3wn8"]
 [ext_resource type="Texture2D" uid="uid://cm7rn34s6jlb6" path="res://sprites/Lizzy/Expressions/IMG_6637.png" id="15_masa2"]
 [ext_resource type="Texture2D" uid="uid://bte0p4pix3sdo" path="res://sprites/Lizzy/Face/Lizzy eyebrows up.png" id="15_qj4ia"]
+[ext_resource type="Texture2D" uid="uid://b6rcic5kka52" path="res://sprites/Lizzy/Lizzy_Walking.png" id="15_t3wrc"]
 [ext_resource type="Texture2D" uid="uid://inwm03bj3ro0" path="res://sprites/Lizzy/Face/lizzy eyes half side.png" id="15_ywo4b"]
 [ext_resource type="Texture2D" uid="uid://bjcrv25cim6bl" path="res://sprites/Lizzy/Face/Lizzy closed mouth.png" id="16_eoduw"]
 [ext_resource type="Texture2D" uid="uid://dm8tkkofi0taf" path="res://sprites/Lizzy/Face/Lizzy Mouth Concerned.png" id="17_tewwe"]
@@ -47,6 +53,42 @@
 [ext_resource type="Texture2D" uid="uid://c2p0xxse8nn4t" path="res://sprites/Lizzy/Lizzy_arm_bare.png" id="38_cn111"]
 [ext_resource type="Texture2D" uid="uid://cl2hyrgsuinpg" path="res://sprites/Lizzy/Lizzy_Sleeve.png" id="39_rp1t1"]
 [ext_resource type="Texture2D" uid="uid://ben5egbtknf2h" path="res://sprites/Extras/Graduation/Lizzy Graduation gown.png" id="45_6cbmr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_krl8o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_88xmh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_qeibf")
+}],
+"loop": 1,
+"name": &"Barb",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_uugdv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7yab2")
+}],
+"loop": 1,
+"name": &"Dagger",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_0wjpy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_t3wrc")
+}],
+"loop": 1,
+"name": &"Lizzy",
+"speed": 2.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -211,6 +253,14 @@ texture = ExtResource("9_yapj0")
 
 [node name="Legs2" type="Sprite2D" parent="Legs" unique_id=544087868]
 texture = ExtResource("6_rofko")
+
+[node name="Walking" type="AnimatedSprite2D" parent="Legs" unique_id=192172510]
+visible = false
+sprite_frames = SubResource("SpriteFrames_krl8o")
+animation = &"Lizzy"
+autoplay = "Lizzy"
+frame = 1
+frame_progress = 0.18689345
 
 [node name="Legs" type="Sprite2D" parent="Legs" unique_id=1101981241]
 texture = ExtResource("7_i6l37")

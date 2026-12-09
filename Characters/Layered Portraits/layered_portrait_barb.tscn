@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://cuxrabsi7js3g" path="res://sprites/Barb/Body/Barb body.png" id="4_0f7mw"]
 [ext_resource type="Texture2D" uid="uid://cmgot68b02vgm" path="res://sprites/Barb/Face/barb closed eyes.png" id="4_qwbwn"]
 [ext_resource type="Texture2D" uid="uid://xi010mjm72gk" path="res://sprites/Barb/Face/barb face.png" id="5_xiwrn"]
+[ext_resource type="Texture2D" uid="uid://bpf4ldiil8w6f" path="res://sprites/Barb/Barb_Walking.png" id="7_ut8pk"]
 [ext_resource type="Texture2D" uid="uid://bcbg2axyc25rv" path="res://sprites/Barb/Barb Sitting.png" id="9_ugbqm"]
 [ext_resource type="Texture2D" uid="uid://bokep533rktta" path="res://sprites/Barb/Face/Barb_Face_Blush25.png" id="10_agfrc"]
 [ext_resource type="Texture2D" uid="uid://bpec4murdyakl" path="res://sprites/Barb/Face/barb eyebrows dafault.png" id="10_st725"]
@@ -41,6 +42,20 @@
 [ext_resource type="Texture2D" uid="uid://d1x774ytfek0p" path="res://sprites/Barb/Grad/Barb_Grad_Arm1.png" id="22_mi4ng"]
 [ext_resource type="Texture2D" uid="uid://cm5kyhf8blx68" path="res://sprites/Barb/Face/Barb_Hair_Above.png" id="37_bm8g0"]
 [ext_resource type="Texture2D" uid="uid://bl45cyppdk3t6" path="res://sprites/Extras/Graduation/Barb Graduation.png" id="40_bqxga"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6ylmb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_ut8pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_r6u08")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 2.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -129,6 +144,13 @@ texture = ExtResource("2_hsrfl")
 [node name="1" type="Sprite2D" parent="Legs" unique_id=2023443484]
 visible = false
 texture = ExtResource("3_r6u08")
+
+[node name="Walking" type="AnimatedSprite2D" parent="Legs" unique_id=1958387634]
+visible = false
+sprite_frames = SubResource("SpriteFrames_6ylmb")
+autoplay = "default"
+frame = 1
+frame_progress = 0.3394224
 
 [node name="Body" type="Sprite2D" parent="." unique_id=1978738098]
 texture = ExtResource("4_0f7mw")

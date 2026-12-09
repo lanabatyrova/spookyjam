@@ -20,6 +20,8 @@
 [ext_resource type="Texture2D" uid="uid://dnp5h4r2wudug" path="res://sprites/Lady/Face/Lady Eyes Side.png" id="18_nt6tm"]
 [ext_resource type="Texture2D" uid="uid://bwrt2unb5enih" path="res://sprites/Lady/Arms/R_1.png" id="19_57bbs"]
 [ext_resource type="Texture2D" uid="uid://cut04ohgipbst" path="res://sprites/Lady/Arms/R_2.png" id="20_e52mb"]
+[ext_resource type="Texture2D" uid="uid://co4lr535bx6f7" path="res://sprites/Lady/Arms/evil_4.png" id="21_iwfky"]
+[ext_resource type="Texture2D" uid="uid://bqjwuik0176xi" path="res://sprites/Lady/Arms/evil_2.png" id="22_e1ftt"]
 
 [sub_resource type="Animation" id="Animation_sflsx"]
 length = 0.001
@@ -87,6 +89,20 @@ animations = [{
 "loop": 1,
 "name": &"default",
 "speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_e1ftt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_iwfky")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
 }]
 
 [node name="LayeredPortrait" type="CanvasGroup" unique_id=1090742200]
@@ -170,11 +186,17 @@ autoplay = "Lady Blinking 2"
 [node name="Body" type="Sprite2D" parent="Body" unique_id=1280513660]
 texture = ExtResource("6_hhav2")
 
-[node name="Arm L" type="Node2D" parent="." unique_id=898730157]
+[node name="ArmL" type="Node2D" parent="." unique_id=898730157]
 
-[node name="Up" type="Sprite2D" parent="Arm L" unique_id=1406920152]
+[node name="Up" type="Sprite2D" parent="ArmL" unique_id=1406920152]
 texture = ExtResource("19_57bbs")
 
-[node name="Down" type="Sprite2D" parent="Arm L" unique_id=1054982347]
+[node name="Down" type="Sprite2D" parent="ArmL" unique_id=1054982347]
 visible = false
 texture = ExtResource("20_e52mb")
+
+[node name="Animated" type="AnimatedSprite2D" parent="ArmL" unique_id=243701511]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5xotu")
+autoplay = "default"
+frame_progress = 0.35315275

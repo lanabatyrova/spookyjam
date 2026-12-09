@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://b800cvdocy7gv"]
+
+[ext_resource type="Script" uid="uid://cfwf5d8exox4f" path="res://addons/dialogic/Modules/LayeredPortrait/custom_layered_portrait.gd" id="1_uubi5"]
+[ext_resource type="Texture2D" uid="uid://dw6obamg245yi" path="res://assets/Minigame/Minigame_base.png" id="2_bps1h"]
+[ext_resource type="Texture2D" uid="uid://jggvmc3rt6n6" path="res://assets/Locations/tomb.png" id="2_ilhuk"]
+[ext_resource type="SpriteFrames" uid="uid://cam2xgmhnyfre" path="res://Characters/Layered Portraits/new_sprite_frames.tres" id="3_bps1h"]
+[ext_resource type="Texture2D" uid="uid://euyb5m0hsux3" path="res://assets/Locations/street night cropped.png" id="5_1roak"]
+[ext_resource type="Texture2D" uid="uid://d18hb12h6gs1w" path="res://assets/Locations/basement boilerroom.png" id="6_itdxn"]
+[ext_resource type="Texture2D" uid="uid://b62sbicblj5u8" path="res://assets/Locations/Library/library_V3_day.png" id="7_r5yqu"]
+[ext_resource type="Texture2D" uid="uid://bsouqh2nj146w" path="res://assets/Locations/Library/library_V3_day_computerdesk.png" id="8_7jx7o"]
+[ext_resource type="Texture2D" uid="uid://d3w214f0u6uh1" path="res://assets/Locations/Library/library_V3_day_foreground.png" id="9_v4fvp"]
+[ext_resource type="Texture2D" uid="uid://l6sg6ocflhv2" path="res://assets/Locations/school upstairs day.png" id="10_r5yqu"]
+[ext_resource type="Texture2D" uid="uid://bv26yj05jawqs" path="res://assets/Scene_Overlay.png" id="11_r5yqu"]
+
+[sub_resource type="Animation" id="Animation_5aubw"]
+resource_name = "Blinking"
+length = 5.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../Blinking:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.33333334, 2.9666667, 3.1333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 0, 1, 0]
+}
+
+[sub_resource type="Animation" id="Animation_7hykl"]
+resource_name = "Lizzy_Talking"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+
+[sub_resource type="Animation" id="Animation_vgers"]
+length = 0.6333333
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../Blinking:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_iwk2s"]
+_data = {
+&"Blinking": SubResource("Animation_5aubw"),
+&"Lizzy_Talking": SubResource("Animation_7hykl"),
+&"RESET": SubResource("Animation_vgers")
+}
+
+[node name="LayeredPortrait" type="CanvasGroup" unique_id=832664937]
+script = ExtResource("1_uubi5")
+
+[node name="Layer1" type="Sprite2D" parent="." unique_id=1736776085]
+texture = ExtResource("2_bps1h")
+
+[node name="Layer3" type="Sprite2D" parent="." unique_id=497508526]
+
+[node name="Animated" type="Node2D" parent="." unique_id=2120677637]
+visible = false
+
+[node name="Talking" type="AnimatedSprite2D" parent="Animated" unique_id=353462268]
+sprite_frames = ExtResource("3_bps1h")
+animation = &"Lizzy 2"
+autoplay = "Lizzy 2"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/Talking" unique_id=101960141]
+libraries/ = SubResource("AnimationLibrary_iwk2s")
+autoplay = &"Lizzy_Talking"
+
+[node name="M" type="Sprite2D" parent="." unique_id=110748837]
+visible = false
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("2_ilhuk")
+region_enabled = true
+region_rect = Rect2(198.25, 129.688, 1503.875, 808.312)
+
+[node name="J1" type="Sprite2D" parent="." unique_id=1434184883]
+visible = false
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("5_1roak")
+region_enabled = true
+region_rect = Rect2(275.875, 193.31299, 1500.7363, 806.625)
+
+[node name="N" type="Sprite2D" parent="." unique_id=267197015]
+visible = false
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("6_itdxn")
+region_enabled = true
+region_rect = Rect2(198.25, 129.688, 1503.875, 808.312)
+
+[node name="V" type="Sprite2D" parent="." unique_id=1153540711]
+visible = false
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("7_r5yqu")
+region_enabled = true
+region_rect = Rect2(184.75, 203.938, 1503.875, 808.312)
+
+[node name="M5" type="Sprite2D" parent="V" unique_id=1767483225]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("8_7jx7o")
+region_enabled = true
+region_rect = Rect2(184.75, 203.938, 1503.875, 808.312)
+
+[node name="M6" type="Sprite2D" parent="V" unique_id=433098243]
+visible = false
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("9_v4fvp")
+region_enabled = true
+region_rect = Rect2(184.75, 203.938, 1503.875, 808.312)
+
+[node name="B" type="Sprite2D" parent="." unique_id=1844892398]
+visible = false
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("10_r5yqu")
+region_enabled = true
+region_rect = Rect2(26.125, 25.063004, 1871.6763, 1006)
+
+[node name="screen" type="Sprite2D" parent="." unique_id=1855488355]
+modulate = Color(1, 1, 1, 0.61960787)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("11_r5yqu")
+region_enabled = true
+region_rect = Rect2(198.25, 129.688, 1503.875, 808.312)
