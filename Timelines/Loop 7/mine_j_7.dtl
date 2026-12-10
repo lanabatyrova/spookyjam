@@ -1,4 +1,6 @@
 Lizzy: Alright, here goes nothing.
+[signal arg="cave_started"]
+
 join Lizzy (Animated) left [animation="Fade In"]
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5"]
 [wait time="1.0"]

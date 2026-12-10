@@ -16,14 +16,14 @@ Lizzy: It's okay. You're okay.
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.0"]
 update Juniper leftmost [move_time="0.2"]
 update Lizzy lefter [move_time="0.2"]
-join Noah (animated) midright [animation="Fade In Up" wait="true" mirrored="true" z_index="1"] 
+join Noah (animated) midright [animation="Fade In Up" wait="true" z_index="1" mirrored="true"]
 audio music -
 
 
 Noah: So, that just happened.
 update Lizzy (Animated) left [animation="Bounce" length="0.0" move_time="0.2" extra_data="show ArmL/Ripped, hide ArmL/1, show ArmsR/Ripped, hide ArmsR/1"]
 join Juniper (Animated) leftmost [animation="Fade In Up" length="0.3" extra_data="show Mouth/Unamused, hide Mouth/Default, hide Eyes/Closed, show Arms_L/3, show Arms_R, hide Arms_crossed, show Brows/Default"]
-join Valerie (Animated) right [mirrored="true" z_index="0"]
+join Valerie (Animated) right [mirrored="true"]
 join Dagger (Animated) righter [z_index="-1"]
 join Knightmare rightmost [z_index="-2"]
 join Barb (Animated) center [animation="Fade In Up" mirrored="true" extra_data="show Eyes/Side"]
@@ -41,5 +41,5 @@ Lizzy: Underground.
 Juniper: I'd like that.
 leave --All-- [animation="Fade Out"]
 [background fade="3.0"]
-[wait 5.0]
+[wait time="1.0"]
 jump lake_7/

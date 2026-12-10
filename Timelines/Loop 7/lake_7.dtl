@@ -354,4 +354,5 @@ do GameState.next_day()
 join "black screen" center [animation="Fade In" length="2.0" wait="true" z_index="5"]
 leave --All--
 audio music ""
+do GameState.next_day()
 jump Opening/

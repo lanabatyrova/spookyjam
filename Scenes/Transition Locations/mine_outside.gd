@@ -26,6 +26,10 @@ func _on_mine_enter_pressed() -> void:
 		Dialogic.start("res://Timelines/not_allowed.dtl")
 	else:
 		Dialogic.start("res://Timelines/Loop 7/mine_j_7.dtl")
+		var emitted_signal
+		while (emitted_signal != "cave_started"):
+				emitted_signal = await Dialogic.signal_event
+		get_tree().change_scene_to_file("res://Scenes/BlackScreen.tscn")
 		await Dialogic.timeline_ended
 		get_tree().change_scene_to_file("res://Scenes/Diner/Diner.tscn")
 

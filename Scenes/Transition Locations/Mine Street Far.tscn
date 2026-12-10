@@ -33,7 +33,6 @@ texture_hover = ExtResource("4_7xdx8")
 texture_click_mask = ExtResource("5_33lk3")
 
 [node name="Lodge" type="TextureButton" parent="." unique_id=1558950605]
-visible = false
 offset_top = -2.0
 offset_right = 1920.0
 offset_bottom = 1078.0
