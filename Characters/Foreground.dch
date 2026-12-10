@@ -44,6 +44,15 @@
 "scale": 0.6,
 "scene": ""
 },
+"King Fear Arm L 2": {
+"export_overrides": {
+"image": "\"res://sprites/Extras/King Fear/king_fear_armL_2.png\""
+},
+"mirror": false,
+"offset": Vector2(-50, 50),
+"scale": 0.95,
+"scene": ""
+},
 "Kitchen Table": {
 "export_overrides": {
 "image": "\"res://assets/Locations/table kitchen foreground.png\""

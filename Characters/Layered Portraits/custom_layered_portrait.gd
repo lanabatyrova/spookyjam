@@ -20,8 +20,6 @@ func _on_talking_visibility_changed() -> void:
 ## Called when this becomes the active speaker
 func _highlight() -> void:
 	get_node("Animated").show()
-	animation.play("Talking")
-	
 
 
 
