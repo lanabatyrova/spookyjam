@@ -1,13 +1,25 @@
 [gd_scene format=3 uid="uid://y4reefddyli"]
 
 [ext_resource type="Script" uid="uid://blsjcvm6gvd78" path="res://addons/dialogic/Modules/Background/dialogic_background.gd" id="1_p6bol"]
-[ext_resource type="Texture2D" uid="uid://chi2qawdo1k7o" path="res://assets/Locations/library_night1.png" id="2_p6bol"]
+[ext_resource type="Texture2D" uid="uid://b62sbicblj5u8" path="res://assets/Locations/Library/library_V3_day.png" id="2_tbs0j"]
+[ext_resource type="Texture2D" uid="uid://bsouqh2nj146w" path="res://assets/Locations/Library/library_V3_day_computerdesk.png" id="3_w0hib"]
+[ext_resource type="Texture2D" uid="uid://d3w214f0u6uh1" path="res://assets/Locations/Library/library_V3_day_foreground.png" id="4_exqtc"]
 
 [node name="DialogicBackground" type="Node" unique_id=432908608]
 script = ExtResource("1_p6bol")
 metadata/_custom_type_script = "uid://blsjcvm6gvd78"
 
 [node name="LibraryDay" type="Sprite2D" parent="." unique_id=1981532382]
-position = Vector2(743, 418.00003)
-scale = Vector2(1.1724473, 1.1724472)
-texture = ExtResource("2_p6bol")
+position = Vector2(547.14343, 314.83057)
+scale = Vector2(1.579316, 1.5793159)
+texture = ExtResource("2_tbs0j")
+
+[node name="LibraryDay2" type="Sprite2D" parent="." unique_id=78542634]
+position = Vector2(547.14343, 314.83057)
+scale = Vector2(1.579316, 1.5793159)
+texture = ExtResource("3_w0hib")
+
+[node name="LibraryDay3" type="Sprite2D" parent="." unique_id=2126378062]
+position = Vector2(547.14343, 314.83057)
+scale = Vector2(1.579316, 1.5793159)
+texture = ExtResource("4_exqtc")

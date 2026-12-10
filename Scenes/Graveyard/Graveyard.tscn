@@ -96,19 +96,19 @@ offset_right = 1150.9999
 offset_bottom = 584.12964
 
 [node name="GraveyardDay" type="Sprite2D" parent="." unique_id=794933298]
-position = Vector2(576.5, 260.12964)
-scale = Vector2(0.6015625, 0.6018519)
+position = Vector2(570.2605, 282.7362)
+scale = Vector2(0.53248507, 0.53274125)
 texture = ExtResource("2_t4qhj")
 
 [node name="GraveyardNight" type="Sprite2D" parent="." unique_id=1414763594]
-position = Vector2(576.5, 260.12964)
-scale = Vector2(0.6015625, 0.6018519)
+position = Vector2(570.2605, 282.7362)
+scale = Vector2(0.53248507, 0.53274125)
 texture = ExtResource("3_fc70l")
 
 [node name="PocketShakespeare" type="TextureButton" parent="." unique_id=1951281941]
-offset_left = 437.0
-offset_top = 472.99997
-offset_right = 2485.0
+offset_left = 400.00003
+offset_top = 473.0
+offset_right = 2448.0
 offset_bottom = 2521.0
 rotation = -0.22908404
 scale = Vector2(0.058662497, 0.058662497)
@@ -145,8 +145,8 @@ animation = &"drops"
 autoplay = "drops"
 
 [node name="DaggerButton" type="Node2D" parent="." unique_id=284251686]
-position = Vector2(-32.000004, -15.00002)
-scale = Vector2(0.94151485, 0.94151485)
+position = Vector2(19, -39)
+scale = Vector2(0.94970864, 0.94970864)
 
 [node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=528494076]
 offset_left = 738.00006
@@ -159,8 +159,8 @@ texture_hover = ExtResource("7_t8j5j")
 script = ExtResource("3_cpdem")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="DaggerButton" unique_id=1488211688]
-position = Vector2(889.00006, 458.99994)
-scale = Vector2(0.2947133, 0.32357624)
+position = Vector2(888.993, 442.9033)
+scale = Vector2(0.2799157, 0.30117354)
 sprite_frames = ExtResource("21_42mga")
 animation = &"Dagger"
 autoplay = "Dagger"

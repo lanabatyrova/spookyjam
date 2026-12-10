@@ -1,28 +1,32 @@
 [gd_scene format=3 uid="uid://cudh0v5xqyki1"]
 
 [ext_resource type="Script" uid="uid://cgaermw4rem0" path="res://Scenes/Library/library.gd" id="1_3kh1m"]
-[ext_resource type="Texture2D" uid="uid://dycv1f8x82jku" path="res://assets/Locations/library_day1.png" id="2_e1b7t"]
 [ext_resource type="Texture2D" uid="uid://cuinl2o4vim0p" path="res://assets/People/Val_1.png" id="3_3kh1m"]
-[ext_resource type="Texture2D" uid="uid://chi2qawdo1k7o" path="res://assets/Locations/library_night1.png" id="3_re8ce"]
 [ext_resource type="Script" uid="uid://dfdnx43l2hm6s" path="res://Scenes/Library/valerie_library.gd" id="4_3kh1m"]
 [ext_resource type="Texture2D" uid="uid://c8p0mr4tndkhr" path="res://assets/People/Lady-MacDeath_1_Hover.png" id="4_gnrwe"]
-[ext_resource type="Texture2D" uid="uid://bk8abd6u04bjx" path="res://assets/Locations/Hover Doors/library exit.png" id="4_re8ce"]
 [ext_resource type="Texture2D" uid="uid://fr0578byryf1" path="res://assets/People/Barb_1.png" id="5_6apm7"]
-[ext_resource type="Texture2D" uid="uid://ctaf021u8ml34" path="res://assets/Locations/Hover Doors/library exit hover.png" id="5_06v86"]
 [ext_resource type="BitMap" uid="uid://d1uoemouek5yk" path="res://assets/People/Lady-MacDeath_1_bitmap.png" id="5_fsgr3"]
 [ext_resource type="Script" uid="uid://c45tqmv6kjcvo" path="res://Scenes/Library/barb_library.gd" id="6_1rjaq"]
+[ext_resource type="Texture2D" uid="uid://b62sbicblj5u8" path="res://assets/Locations/Library/library_V3_day.png" id="6_02s6i"]
 [ext_resource type="Texture2D" uid="uid://cqper82xfrk7p" path="res://assets/People/Lady_Knightmare_1.png" id="6_luw7s"]
 [ext_resource type="Texture2D" uid="uid://cpjxckqlvxwvr" path="res://sprites/Lady/Lady_Default_1.png" id="6_re8ce"]
+[ext_resource type="Texture2D" uid="uid://bsouqh2nj146w" path="res://assets/Locations/Library/library_V3_day_computerdesk.png" id="7_o46wp"]
 [ext_resource type="Texture2D" uid="uid://cixbb6myhumml" path="res://assets/People/Lady_Knightmare_1_Hover.png" id="7_uc0od"]
 [ext_resource type="Script" uid="uid://b86sjsqlik6wy" path="res://Scenes/Library/knightmare_button.gd" id="8_1b55p"]
+[ext_resource type="Texture2D" uid="uid://d3w214f0u6uh1" path="res://assets/Locations/Library/library_V3_day_foreground.png" id="8_26jy7"]
 [ext_resource type="Script" uid="uid://lrkki6l17hps" path="res://Scenes/Library/noah_library.gd" id="8_hi2wh"]
+[ext_resource type="Texture2D" uid="uid://cav45kmy3i0kj" path="res://assets/Locations/Library/library_V3_night.png" id="9_bxixl"]
 [ext_resource type="BitMap" uid="uid://kkiegcjf5lvx" path="res://assets/People/Dagger_1_bitmap.png" id="9_re8ce"]
 [ext_resource type="Script" uid="uid://b0udjftf53w77" path="res://Scenes/Library/dagger_library.gd" id="10_bybqk"]
-[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="10_re8ce"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="10_re8ce"]
+[ext_resource type="Texture2D" uid="uid://cq0g7iypq450x" path="res://assets/Locations/Library/library_V3_night_computerdesk.png" id="10_ws767"]
 [ext_resource type="Texture2D" uid="uid://o5cpumsbnc5y" path="res://assets/People/Noah_1.png" id="11_06v86"]
+[ext_resource type="Texture2D" uid="uid://rkgq4ai6fki5" path="res://assets/Locations/Library/library_V3_night_foreground.png" id="11_58lyv"]
 [ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="11_t63kn"]
 [ext_resource type="Script" uid="uid://my8fu5o6jxvf" path="res://Scenes/Library/lady_library.gd" id="12_rjhi6"]
 [ext_resource type="Texture2D" uid="uid://1dvwwj7m35x3" path="res://assets/People/Noah_1_Hover.png" id="12_t63kn"]
+[ext_resource type="Texture2D" uid="uid://pkrqhmndarn6" path="res://assets/Locations/Library/library door closed.png" id="12_vryq2"]
+[ext_resource type="Texture2D" uid="uid://oehjgyox0vf" path="res://assets/Locations/Library/library door open.png" id="13_2r0rc"]
 [ext_resource type="BitMap" uid="uid://cd1bfd8fsbfn7" path="res://assets/People/Noah_1_bitmap.png" id="13_luw7s"]
 [ext_resource type="Texture2D" uid="uid://7o5m76xhvn71" path="res://sprites/Val/Face/val glasses.png" id="15_1b55p"]
 [ext_resource type="Texture2D" uid="uid://bp1x25rh6pjun" path="res://assets/People/Val_1_Hover.png" id="16_uc0od"]
@@ -47,31 +51,51 @@ texture_click_mask = ExtResource("5_fsgr3")
 script = ExtResource("12_rjhi6")
 
 [node name="Panel" type="Panel" parent="." unique_id=1641530559]
-offset_left = -9.1552734e-05
-offset_right = 1150.9999
-offset_bottom = 649.0
+offset_left = -17.000092
+offset_top = 1.0
+offset_right = 1133.9999
+offset_bottom = 650.0
 
 [node name="LibraryDay" type="Sprite2D" parent="." unique_id=2054042218]
-position = Vector2(572.00006, 359.7714)
-scale = Vector2(0.6090449, 0.5519724)
-texture = ExtResource("2_e1b7t")
+position = Vector2(591.4951, 320.12512)
+scale = Vector2(0.6786407, 0.6150465)
+texture = ExtResource("6_02s6i")
+
+[node name="Desk" type="Sprite2D" parent="LibraryDay" unique_id=1621470405]
+z_index = 2
+texture = ExtResource("7_o46wp")
+
+[node name="Desk2" type="Sprite2D" parent="LibraryDay" unique_id=400679186]
+z_index = 2
+texture = ExtResource("8_26jy7")
 
 [node name="LibraryNight" type="Sprite2D" parent="." unique_id=324493093]
-position = Vector2(572.00006, 359.7714)
-scale = Vector2(0.6090449, 0.5519724)
-texture = ExtResource("3_re8ce")
+visible = false
+position = Vector2(608.4951, 319.12512)
+scale = Vector2(0.6786407, 0.6150465)
+texture = ExtResource("9_bxixl")
+
+[node name="Desk2" type="Sprite2D" parent="LibraryNight" unique_id=42307283]
+z_index = 2
+texture = ExtResource("10_ws767")
+
+[node name="Desk3" type="Sprite2D" parent="LibraryNight" unique_id=1095545646]
+z_index = 2
+texture = ExtResource("11_58lyv")
 
 [node name="To Outside" type="TextureButton" parent="." unique_id=176613813]
-offset_left = -18.0
-offset_top = 153.0
-offset_right = 1982.0
-offset_bottom = 1865.0
-scale = Vector2(0.082923464, 0.07615559)
-texture_normal = ExtResource("4_re8ce")
-texture_hover = ExtResource("5_06v86")
+offset_left = -10.999998
+offset_top = 201.00002
+offset_right = 1989.0
+offset_bottom = 2121.0
+scale = Vector2(0.15348628, 0.14095935)
+texture_normal = ExtResource("12_vryq2")
+texture_hover = ExtResource("13_2r0rc")
 
 [node name="ValerieButton" type="Node2D" parent="." unique_id=2004693107]
-position = Vector2(137, 6)
+z_index = 1
+position = Vector2(566, 82)
+scale = Vector2(0.8090219, 0.8090219)
 
 [node name="ValerieButton" type="TextureButton" parent="ValerieButton" unique_id=938164549]
 offset_left = 373.0
@@ -82,6 +106,7 @@ scale = Vector2(0.223599, 0.223599)
 texture_normal = ExtResource("3_3kh1m")
 texture_hover = ExtResource("16_uc0od")
 texture_click_mask = ExtResource("17_1b55p")
+flip_h = true
 script = ExtResource("4_3kh1m")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="ValerieButton" unique_id=164693813]
@@ -90,27 +115,17 @@ scale = Vector2(0.2254465, 0.23769242)
 sprite_frames = ExtResource("18_uc0od")
 animation = &"Val"
 autoplay = "Val"
+flip_h = true
 
 [node name="ValGlasses" type="Sprite2D" parent="ValerieButton" unique_id=1987201869]
 position = Vector2(462.5643, 382.86963)
 scale = Vector2(0.22755724, 0.2266592)
 texture = ExtResource("15_1b55p")
-
-[node name="Knightmare" type="Node2D" parent="." unique_id=1354160869]
-position = Vector2(-764, -40)
-
-[node name="Knightmare" type="TextureButton" parent="Knightmare" unique_id=1874002472]
-offset_left = 874.0
-offset_top = 89.0
-offset_right = 1721.0
-offset_bottom = 2123.0
-scale = Vector2(0.26887244, 0.26887244)
-texture_normal = ExtResource("6_luw7s")
-texture_hover = ExtResource("7_uc0od")
-script = ExtResource("8_1b55p")
+flip_h = true
 
 [node name="DaggerButton" type="Node2D" parent="." unique_id=605437793]
-position = Vector2(-409, -20)
+position = Vector2(-26.999996, 73.00001)
+scale = Vector2(0.77266544, 0.77266544)
 
 [node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=344668607]
 offset_left = 653.00006
@@ -124,14 +139,28 @@ texture_click_mask = ExtResource("9_re8ce")
 script = ExtResource("10_bybqk")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="DaggerButton" unique_id=385070365]
-position = Vector2(784, 413.00003)
+position = Vector2(785.5923, 414.1508)
 scale = Vector2(0.24750176, 0.27174103)
 sprite_frames = ExtResource("18_uc0od")
 animation = &"Dagger"
 autoplay = "Dagger"
 
+[node name="Knightmare" type="Node2D" parent="." unique_id=1354160869]
+position = Vector2(-2, 106)
+scale = Vector2(0.7189759, 0.7189759)
+
+[node name="Knightmare" type="TextureButton" parent="Knightmare" unique_id=1874002472]
+offset_left = 874.0
+offset_top = 89.0
+offset_right = 1721.0
+offset_bottom = 2123.0
+scale = Vector2(0.26887244, 0.26887244)
+texture_normal = ExtResource("6_luw7s")
+texture_hover = ExtResource("7_uc0od")
+script = ExtResource("8_1b55p")
+
 [node name="NoahButton" type="Node2D" parent="." unique_id=1428700369]
-position = Vector2(852, 31)
+position = Vector2(133, 32)
 
 [node name="NoahButton" type="TextureButton" parent="NoahButton" unique_id=915545700]
 offset_left = 66.0
@@ -152,7 +181,7 @@ animation = &"Noah"
 autoplay = "Noah"
 
 [node name="BarbButton" type="Node2D" parent="." unique_id=423985096]
-position = Vector2(590, 65)
+position = Vector2(160, 56)
 
 [node name="BarbButton" type="TextureButton" parent="BarbButton" unique_id=506002566]
 offset_left = 191.99997
@@ -175,7 +204,7 @@ autoplay = "Barb"
 [connection signal="pressed" from="LadyButton" to="LadyButton" method="_on_pressed"]
 [connection signal="pressed" from="To Outside" to="." method="_on_to_outside_pressed"]
 [connection signal="pressed" from="ValerieButton/ValerieButton" to="ValerieButton/ValerieButton" method="_on_pressed"]
-[connection signal="pressed" from="Knightmare/Knightmare" to="Knightmare/Knightmare" method="_on_pressed"]
 [connection signal="pressed" from="DaggerButton/DaggerButton" to="DaggerButton/DaggerButton" method="_on_pressed"]
+[connection signal="pressed" from="Knightmare/Knightmare" to="Knightmare/Knightmare" method="_on_pressed"]
 [connection signal="pressed" from="NoahButton/NoahButton" to="NoahButton/NoahButton" method="_on_pressed"]
 [connection signal="pressed" from="BarbButton/BarbButton" to="BarbButton/BarbButton" method="_on_pressed"]

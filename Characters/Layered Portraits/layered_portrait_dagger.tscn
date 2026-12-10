@@ -11,11 +11,16 @@
 [ext_resource type="Texture2D" uid="uid://ciani2dk3g0ir" path="res://sprites/Dagger/Body/dagger trenchcoat behind.png" id="5_qcktt"]
 [ext_resource type="Texture2D" uid="uid://dqn6wfhell5dc" path="res://sprites/Dagger/Dagger_Legs.png" id="6_qcktt"]
 [ext_resource type="Texture2D" uid="uid://dbnk86djy04uo" path="res://sprites/Dagger/Face/dagger head.png" id="7_02kx4"]
-[ext_resource type="Texture2D" uid="uid://cu46640okmuhi" path="res://sprites/Dagger/Body/dagger body.png" id="7_p6gha"]
+[ext_resource type="Texture2D" uid="uid://78two0yvp4s4" path="res://sprites/Dagger/Body/dagger body 1.png" id="7_d5bm0"]
+[ext_resource type="Texture2D" uid="uid://c4tiompcahkmp" path="res://sprites/Dagger/Dagger_Torso.png" id="8_0jcot"]
+[ext_resource type="Texture2D" uid="uid://bpf4ldiil8w6f" path="res://sprites/Barb/Barb_Walking.png" id="8_ndjwg"]
 [ext_resource type="Texture2D" uid="uid://d1bw436ld6qpl" path="res://sprites/Dagger/Face/dagger eyes default.png" id="8_p6gha"]
+[ext_resource type="Texture2D" uid="uid://bo5us3r4en27r" path="res://sprites/Barb/Body/Barb leg 1.png" id="9_0jcot"]
 [ext_resource type="Texture2D" uid="uid://crnxd7ck7msbm" path="res://sprites/Dagger/Face/dagger eyes side.png" id="9_yct3w"]
+[ext_resource type="Texture2D" uid="uid://h4rqqr7xahpe" path="res://sprites/Dagger/Body/Dagger_walking.png" id="10_l2o3v"]
 [ext_resource type="Texture2D" uid="uid://dh02qixxsiyv3" path="res://sprites/Dagger/Face/dagger eyes wide.png" id="10_m27dl"]
 [ext_resource type="Texture2D" uid="uid://ikjkhykx5xom" path="res://sprites/Dagger/Face/dagger eyes wide side.png" id="11_d5bm0"]
+[ext_resource type="Texture2D" uid="uid://cr2tme384rxo" path="res://sprites/Dagger/dagger legs 1.png" id="11_oymrd"]
 [ext_resource type="Texture2D" uid="uid://dnjxr0yaojgg2" path="res://sprites/Dagger/Face/dagger eyes half.png" id="13_ndjwg"]
 [ext_resource type="Texture2D" uid="uid://b0u6k5btrji4o" path="res://sprites/Dagger/Face/dagger mouth default.png" id="14_0jcot"]
 [ext_resource type="Texture2D" uid="uid://dfdljmqqaqq0k" path="res://sprites/Dagger/Face/dagger mouth frown.png" id="15_l2o3v"]
@@ -32,6 +37,31 @@
 [ext_resource type="Texture2D" uid="uid://bd7aapisuv1ss" path="res://sprites/Dagger/Grad/Dagger_Grad_Arm2.png" id="30_02kx4"]
 [ext_resource type="Texture2D" uid="uid://sjfr3iowvwql" path="res://sprites/Dagger/Grad/Dagger_Grad_Body.png" id="31_p6gha"]
 [ext_resource type="Texture2D" uid="uid://fsl74dnnum42" path="res://sprites/Dagger/Grad/Dagger_Grad_Arm1.png" id="32_yct3w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i2tuu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_ndjwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0jcot")
+}],
+"loop": 1,
+"name": &"Barb",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_l2o3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_oymrd")
+}],
+"loop": 1,
+"name": &"Dagger",
+"speed": 2.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -105,7 +135,18 @@ texture = ExtResource("5_qcktt")
 texture = ExtResource("6_qcktt")
 
 [node name="Body2" type="Sprite2D" parent="Body" unique_id=677474712]
-texture = ExtResource("7_p6gha")
+visible = false
+texture = ExtResource("7_d5bm0")
+
+[node name="Body" type="Sprite2D" parent="Body" unique_id=974626937]
+texture = ExtResource("8_0jcot")
+
+[node name="Walking" type="AnimatedSprite2D" parent="Body" unique_id=803562863]
+visible = false
+sprite_frames = SubResource("SpriteFrames_i2tuu")
+animation = &"Dagger"
+autoplay = "Dagger"
+frame_progress = 0.32340038
 
 [node name="Grad" type="Node2D" parent="." unique_id=729751208]
 visible = false

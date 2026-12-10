@@ -1,9 +1,11 @@
-join Noah center
 do GameState.start_minigame()
-[background arg="res://assets/Locations/basement boilerroom.png" fade="0.5"]
-join Item (Machine) center [animation="Fade In" z_index="-1"]
-join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="-5"]
+[background arg="res://assets/Minigame/minigame_bg.png" fade="1.0" transition="Push Up"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
+join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="-5"]
+join MGBG center [extra_data="show N" animation="Fade In" length="0.3" z_index="-8"]
+join Noah (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" z_index="-6" extra_data="show Eyes/Side"]
+join Item (Machine) center [animation="Fade In" z_index="-7"]
+
 [wait time="1.5"]
 label Journal Select
 do MenuManager.open_journal()

@@ -7,20 +7,28 @@
 [ext_resource type="SpriteFrames" uid="uid://cam2xgmhnyfre" path="res://Characters/Layered Portraits/new_sprite_frames.tres" id="3_h8l3m"]
 [ext_resource type="Texture2D" uid="uid://bsut0grow71rx" path="res://sprites/Noah/Face/noah eyes closed.png" id="5_bxq6k"]
 [ext_resource type="Texture2D" uid="uid://dga7h0ptwulkx" path="res://sprites/Noah/Noah_Legs.png" id="5_uqf8y"]
+[ext_resource type="Texture2D" uid="uid://bpf4ldiil8w6f" path="res://sprites/Barb/Barb_Walking.png" id="6_pxkp5"]
+[ext_resource type="Texture2D" uid="uid://bo5us3r4en27r" path="res://sprites/Barb/Body/Barb leg 1.png" id="7_5iv2n"]
 [ext_resource type="Texture2D" uid="uid://dm6uslprqyy2g" path="res://sprites/Noah/Noah_Body.png" id="7_7bee1"]
 [ext_resource type="Texture2D" uid="uid://djx05q8chjaqd" path="res://sprites/Noah/Grad/Noah_Grad_Arm1.png" id="7_ku8dx"]
 [ext_resource type="Texture2D" uid="uid://dr466xwoqdo7p" path="res://sprites/Noah/Arms/noah arm right 1.png" id="7_xlmjx"]
 [ext_resource type="Texture2D" uid="uid://cexgymy8eu81n" path="res://sprites/Noah/Grad/Noah_Grad_Body.png" id="8_1m6rw"]
 [ext_resource type="Texture2D" uid="uid://cs7p5byvc5mp6" path="res://sprites/Noah/Arms/noah arm right 2.png" id="8_48ae4"]
 [ext_resource type="Texture2D" uid="uid://nlsbaykij1al" path="res://sprites/Noah/Face/noah face.png" id="8_e15cw"]
+[ext_resource type="Texture2D" uid="uid://h4rqqr7xahpe" path="res://sprites/Dagger/Body/Dagger_walking.png" id="8_ei6pm"]
 [ext_resource type="Texture2D" uid="uid://b0n3epi60ljdu" path="res://sprites/Noah/Grad/Noah_Grad_Arm2.png" id="9_4hom0"]
+[ext_resource type="Texture2D" uid="uid://cr2tme384rxo" path="res://sprites/Dagger/dagger legs 1.png" id="9_a5j1u"]
 [ext_resource type="Texture2D" uid="uid://r560bpl0x1o4" path="res://sprites/Noah/Face/noah brows down.png" id="9_uouu6"]
 [ext_resource type="Texture2D" uid="uid://dg41minh3baxf" path="res://sprites/Noah/Face/noah mouth default.png" id="10_qslj2"]
+[ext_resource type="Texture2D" uid="uid://dhdhpqt18cnsc" path="res://sprites/Lizzy/Lizzy_Walking2.png" id="10_sdsmo"]
 [ext_resource type="Texture2D" uid="uid://bgkvssrtqkt4s" path="res://sprites/Noah/Face/noah eyes default.png" id="11_7835p"]
 [ext_resource type="Texture2D" uid="uid://cwmqg1a4kg5rv" path="res://sprites/Noah/Arms/noah arm left 1.png" id="11_dsewd"]
+[ext_resource type="Texture2D" uid="uid://b6rcic5kka52" path="res://sprites/Lizzy/Lizzy_Walking.png" id="11_xbhof"]
+[ext_resource type="Texture2D" uid="uid://dl5irtqv68llr" path="res://sprites/Noah/Body/Noah_walking2.png" id="12_ei6pm"]
 [ext_resource type="Texture2D" uid="uid://buxark2angxmn" path="res://sprites/Noah/Face/noah eyes halflid.png" id="12_upjrh"]
 [ext_resource type="Texture2D" uid="uid://chpcqimptkkrr" path="res://sprites/Noah/Arms/noah arm left 2.png" id="12_xlmjx"]
 [ext_resource type="Texture2D" uid="uid://4iswejbjxrha" path="res://sprites/Noah/Arms/noah arm left_3.png" id="13_48ae4"]
+[ext_resource type="Texture2D" uid="uid://cvs0sv16ycv8k" path="res://sprites/Noah/Body/Noah_Walking.png" id="13_a5j1u"]
 [ext_resource type="Texture2D" uid="uid://dnptycqgyqloy" path="res://sprites/Noah/Face/noah eyes side.png" id="13_x6d5y"]
 [ext_resource type="Texture2D" uid="uid://chil5p1m1o78y" path="res://sprites/Noah/Face/noah brows up.png" id="13_y17hb"]
 [ext_resource type="Texture2D" uid="uid://w0xd1y6qvu1x" path="res://sprites/Noah/Arms/noah arm left 4.png" id="14_n4jfr"]
@@ -37,6 +45,53 @@
 [ext_resource type="Texture2D" uid="uid://dor50mb87ijh4" path="res://sprites/Noah/Face/noah mouth talking pursed 2.png" id="35_1m6rw"]
 [ext_resource type="Texture2D" uid="uid://bkfut8wqrekfv" path="res://sprites/Noah/Face/noah mouth talking pursed.png" id="35_ku8dx"]
 [ext_resource type="Texture2D" uid="uid://dfx085kxgvefk" path="res://sprites/Extras/Graduation/Noah graduation gown.png" id="37_4hom0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xbwwy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_pxkp5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5iv2n")
+}],
+"loop": 1,
+"name": &"Barb",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_ei6pm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_a5j1u")
+}],
+"loop": 1,
+"name": &"Dagger",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_sdsmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_xbhof")
+}],
+"loop": 1,
+"name": &"Lizzy",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_ei6pm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_a5j1u")
+}],
+"loop": 1,
+"name": &"Noah",
+"speed": 2.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -134,6 +189,14 @@ texture = ExtResource("8_48ae4")
 
 [node name="Legs" type="Sprite2D" parent="Body" unique_id=279363368]
 texture = ExtResource("5_uqf8y")
+
+[node name="Walking" type="AnimatedSprite2D" parent="Body" unique_id=1472383641]
+visible = false
+sprite_frames = SubResource("SpriteFrames_xbwwy")
+animation = &"Noah"
+autoplay = "Noah"
+frame = 1
+frame_progress = 0.33842912
 
 [node name="Body" type="Sprite2D" parent="Body" unique_id=1387611087]
 texture = ExtResource("7_7bee1")

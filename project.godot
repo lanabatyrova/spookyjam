@@ -44,6 +44,7 @@ directories/dch_directory={
 "Lighting": "res://Characters/Lighting.dch",
 "Lizzy": "res://Characters/Lizzy.dch",
 "Logo": "res://Characters/Logo.dch",
+"MGBG": "res://Characters/MGBG.dch",
 "Minigame": "res://Characters/Minigame.dch",
 "Mom": "res://Characters/Mom.dch",
 "Mr Bright": "res://Characters/Mr Bright.dch",
