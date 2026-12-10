@@ -170,6 +170,7 @@ join Dad (Close up) right
 Dad: okay I've got it.
 Dad: let's make some memories!
 ...
-[background fade="0.0"]
-leave --All--
+
 do GameState.mark_characters_as_spoken(["parents"])
+leave --All-- [animation="Fade Out Down"]
+[background arg="#000000ff" fade="1.0" wait="true"]

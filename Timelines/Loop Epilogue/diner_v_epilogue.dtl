@@ -41,7 +41,7 @@ Valerie: Hello
 	Lizzy: uh, thanks, Val.
 	Lizzy: I already knew you were.
 	Valerie: yes, but it feels good to say it outloud.
-	
+
 set {Choices.C_1} = 0
 set {Choices.C_2} = 0
 Lizzy: before I forget...
@@ -50,5 +50,6 @@ Lizzy: here's your watch back.
 do GameState.give_away_item("pocket_watch")
 Valerie: thanks, Elizabeth.
 Valerie: I'm glad it was able to give you some luck.
-leave --All--
-[background fade="0.2"]
+do GameState.mark_characters_as_spoken(["valerie"])
+leave --All-- [animation="Fade Out Down"]
+[background arg="#000000ff" fade="1.0" wait="true"]

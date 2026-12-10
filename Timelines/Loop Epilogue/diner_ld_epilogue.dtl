@@ -131,6 +131,6 @@ Lizzy: bye.
 set {Choices.C_1} = 0
 set {Choices.C_2} = 0
 set {Choices.C_3} = 0
-do GameState.mark_characters_as_spoken(["dagger"])
+do GameState.mark_characters_as_spoken(["dagger", "lady_macdeath"])
 leave --All-- [animation="Fade Out Down"]
-[background fade="0.0"]
+[background arg="#000000ff" fade="1.0" wait="true"]
