@@ -1,7 +1,7 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.0"]
 join Noah (Close Up) left
 join Lizzy (Close Up) right [extra_data="show Eyes/Side"]
-if {cur_day} == 1.0:
+if {cur_day} == 1:
 	Lizzy: Hey.
 	Noah: hey, sorry I can't really talk.
 	Noah: I'm in the middle of changing the world!
@@ -10,21 +10,22 @@ if {cur_day} == 1.0:
 	Lizzy: have fun.
 	Noah: [sneeze]
 	Lizzy: Bless you.
-elif {cur_day} == 2.0:
+elif {cur_day} == 2:
 	VO: he seems really focused.
 	Noah: oh, hey, Lizzy.
 	Noah: I can't really talk right now.
 	Lizzy: that's okay.
 	Lizzy: um, take care.
 	Noah: I will.
-elif {cur_day} == 3.0:
+elif {cur_day} == 3:
 	Lizzy: What exactly are you doing?
 	Noah: it's a surprise.
 	Noah: [Sneeze]
 	VO: I don't like the sound of that.
-elif {cur_day} == 4.0:
+elif {cur_day} == 4:
 	Noah: sorry, can't really talk right now.
 	Lizzy: yeah, no problem.
 	VO: There's gotta be something I can use to convince him.
+do GameState.mark_characters_as_spoken(["noah"])
 leave --All-- [animation="Fade Out"]
 [background fade="0.0"]

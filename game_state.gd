@@ -93,6 +93,9 @@ var spoken_today = {
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:	
+	refresh_gamestate()
+
+func refresh_gamestate():
 	if !SaveManager.save_files.is_empty():
 		var current_file_name = SaveManager.save_files[0].trim_prefix("save_slot_").get_basename()
 		SaveManager.load_game(current_file_name)
@@ -102,7 +105,6 @@ func _ready() -> void:
 	set_dialogic_layer()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-@warning_ignore("unused_parameter")
 func _process(delta: float) -> void:
 	pass
 
@@ -124,6 +126,8 @@ func get_save_data() -> Dictionary:
 func load_save_data(data: Dictionary):
 	#print("GAME STATE: \n")
 	current_day = data.get("current_day", current_day)
+	Dialogic.VAR.set_variable("cur_day", current_day)
+	print("Dialogic Day: ",Dialogic.VAR.get_variable("cur_day"))
 	midpoint_reached = data.get("midpoint_reached", midpoint_reached)
 	is_minigame = data.get("is_minigame", is_minigame)
 	inventory = data.get("inventory", inventory)

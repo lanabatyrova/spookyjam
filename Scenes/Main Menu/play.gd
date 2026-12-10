@@ -17,6 +17,7 @@ func _on_pressed() -> void:
 	else:
 		var current_file_name = SaveManager.save_files[0].trim_prefix("save_slot_").get_basename()
 		SaveManager.load_game(current_file_name)
+		GameState.refresh_gamestate()
 		if(SaveManager.is_manual(current_file_name) || GameState.midpoint_reached):
 			GameManager.start_game_midpoint(GameState.current_day)
 		else:

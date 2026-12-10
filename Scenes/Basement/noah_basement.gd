@@ -20,4 +20,6 @@ func _on_pressed() -> void:
 			emitted_signal = await Dialogic.signal_event
 		get_parent().get_parent().update_day(GameState.current_day)
 	else:
-		Dialogic.start("res://Scenes/Basement/Noah_Basement.dtl")
+		print("NOAH PRESSED (basement)")
+		if !GameState.spoken_today["noah"]:
+			Dialogic.start("res://Scenes/Basement/Noah_Basement.dtl")
