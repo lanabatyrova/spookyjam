@@ -16,8 +16,8 @@ func _process(delta: float) -> void:
 	pass
 
 func update_day(day: int):
-	belt.visible = !GameState.inventory["belt"] || GameState.current_day > 7
-	sewing.visible = !GameState.inventory["sewing_kit"] || GameState.current_day > 7
+	belt.visible = !GameState.inventory["belt"] && GameState.current_day < 8
+	sewing.visible = !GameState.inventory["sewing_kit"] && GameState.current_day < 7
 	night.visible = GameState.midpoint_reached
 
 

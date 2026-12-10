@@ -20,7 +20,7 @@ func _process(delta: float) -> void:
 	pass
 
 func update_day(day: int):
-	meds.visible = !GameState.inventory["allergy_meds"] || GameState.current_day > 7
+	meds.visible = !GameState.inventory["allergy_meds"] && GameState.current_day < 8
 	barb.visible = day in [1,2] && GameState.midpoint_reached
 	juniper.visible = day in [1,2] && GameState.midpoint_reached  || day in [4] && GameState.midpoint_reached && !GameState.spoken_today["juniper"]
 	noah.visible = day in [1,2] && GameState.midpoint_reached

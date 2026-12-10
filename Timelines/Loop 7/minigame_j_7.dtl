@@ -46,9 +46,9 @@ if {is_success} == true:
 	
 	elif {current_item} == "noah":
 		join Noah center [z_index="3" mirrored="true"]
-		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
-		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"] 
+		audio "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [animation="Instant In" z_index="1"]
+		join Foreground (Lighting/Spotlight2) righter [animation="Instant In" z_index="2"]
 		Noah: Dude,
 		Noah: Real talk,
 		Noah: you've got to snap out of this.
@@ -88,9 +88,9 @@ if {is_success} == true:
 	
 	elif {current_item} == "barb":
 		join Barb center [z_index="3" mirrored="true"]
-		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
-		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"]  
+		audio "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [animation="Instant In" z_index="1"]
+		join Foreground (Lighting/Spotlight2) righter [animation="Instant In" z_index="2"]
 		Barb: Juniper, you know you’re acting super totally not okay right?
 		Barb: like my mom throwing away all of my dad's things when he filed for divorce because she cheated on him with her personal tennis trainer levels of not okay.
 		VO: Barb's mom cheated with her personal tennis trainer?
@@ -120,9 +120,9 @@ if {is_success} == true:
 	
 	elif {current_item} == "valerie":
 		join Valerie center [z_index="3" mirrored="true"]
-		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
-		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"]  
+		audio "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [animation="Instant In" z_index="1"]
+		join Foreground (Lighting/Spotlight2) righter [animation="Instant In" z_index="2"]
 		Valerie: The only reason that you are taking this course of action is because you feel it necessary.
 		Valerie: and even with your clairvoyance, you do not know what the future holds.
 		Valerie: seeing a single piece of an impossibly large picture...
@@ -147,9 +147,9 @@ if {is_success} == true:
 	
 	elif {current_item} == "knightmare":
 		join Knightmare center [z_index="3"]
-		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
-		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"]  
+		audio "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [animation="Instant In" z_index="1"]
+		join Foreground (Lighting/Spotlight2) righter [animation="Instant In" z_index="2"]
 		Knightmare: You are a powerful psychic and a formidable foe. I’ve always deeply respected you out of all the annoying children.
 		...
 		Juniper: uh.
@@ -182,9 +182,9 @@ if {is_success} == true:
 	
 	elif {current_item} == "dagger":
 		join Dagger center [z_index="3"]
-		audio  "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
-		join "black screen" (50% black) center [z_index="1" animation="Instant In"]
-		join Foreground (Lighting/Spotlight2) righter [z_index="2" animation="Instant In"]
+		audio "res://audio/Sound Effects/freesound_community-spotlight-91359.mp3"
+		join "black screen" (50% black) center [animation="Instant In" z_index="1"]
+		join Foreground (Lighting/Spotlight2) righter [animation="Instant In" z_index="2"]
 		Dagger: Juniper,
 		Dagger: Lizzy has shared with me how much she cares for you.
 		Dagger: How much you support your friends. Your family. Your town.
@@ -327,5 +327,7 @@ join "black screen" center [animation="Instant In" z_index="3"]
 [background fade="0.0"]
 audio music - [fade="4.0"]
 leave --All-- [animation="Instant Out"]
+do GameState.end_minigame()
+
 [wait time="0.2"]
 jump ending_7/
