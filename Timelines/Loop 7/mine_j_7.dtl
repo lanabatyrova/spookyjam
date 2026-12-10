@@ -1,5 +1,7 @@
-join Lizzy (Animated) left [animation="Fade In" extra_data"show Eyes/Side"]
+Lizzy: Alright, here goes nothing.
+join Lizzy (Animated) left [animation="Fade In"]
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5"]
+[wait time="1.0"]
 Lizzy: So this is the abandoned silver mine, huh?
 join Barb (Animated) midleft [animation="Fade In Up" mirrored="true" extra_data="show Eyes/Side"]
 Barb: It’s super creepy

@@ -33,10 +33,10 @@ scale = Vector2(0.59907407, 0.59907407)
 texture = ExtResource("1_lvv0r")
 
 [node name="Contacts Button" type="LinkButton" parent="." unique_id=691147711]
-offset_left = 781.0
-offset_top = 242.99997
-offset_right = 821.0
-offset_bottom = 282.99997
+offset_left = 21.999939
+offset_top = 291.77313
+offset_right = 61.99994
+offset_bottom = 331.77313
 rotation = -0.0878505
 scale = Vector2(1.0196751, 2.4833512)
 script = ExtResource("2_3h3rx")
@@ -51,19 +51,19 @@ scale = Vector2(1.0723437, 2.437207)
 script = ExtResource("3_vq6vg")
 
 [node name="Settings Button" type="LinkButton" parent="." unique_id=528319352]
-offset_left = 766.00006
-offset_top = 32.999992
-offset_right = 806.00006
-offset_bottom = 72.99999
+offset_left = 7.0
+offset_top = 81.77317
+offset_right = 47.0
+offset_bottom = 121.77317
 rotation = -0.09229068
 scale = Vector2(1.0235412, 2.5269282)
 script = ExtResource("4_7xdvo")
 
 [node name="InventoryButton" type="LinkButton" parent="." unique_id=563553748]
-offset_left = 771.00006
-offset_top = 137.0
-offset_right = 811.00006
-offset_bottom = 177.0
+offset_left = 12.0
+offset_top = 185.77318
+offset_right = 52.0
+offset_bottom = 225.77318
 rotation = -0.0878505
 scale = Vector2(1.0196751, 2.4833512)
 script = ExtResource("5_vq6vg")

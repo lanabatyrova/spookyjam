@@ -44,36 +44,9 @@
 "scale": 0.75,
 "scene": ""
 },
-"Belt": {
-"export_overrides": {
-"image": "\"res://assets/Pickup Items/belt.png\""
-},
-"mirror": false,
-"offset": Vector2(0, -150),
-"scale": 0.25,
-"scene": ""
-},
-"Camera": {
-"export_overrides": {
-"image": "\"res://assets/Props/camera.png\""
-},
-"mirror": false,
-"offset": Vector2(30, -250),
-"scale": 0.25,
-"scene": ""
-},
 "Daily Specials": {
 "export_overrides": {
 "image": "\"res://assets/Props/daily specials.png\""
-},
-"mirror": false,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Grad Photo": {
-"export_overrides": {
-"image": "\"res://assets/Props/grad photo.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -96,15 +69,6 @@
 "mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1,
-"scene": ""
-},
-"Letter Closed Hold": {
-"export_overrides": {
-"image": "\"res://assets/Items/letter_closed.png\""
-},
-"mirror": false,
-"offset": Vector2(0, -150),
-"scale": 0.2,
 "scene": ""
 },
 "POSTCARD delivered": {
@@ -157,26 +121,8 @@
 "image": "\"res://assets/ripped_belt.png\""
 },
 "mirror": false,
-"offset": Vector2(-45, -190),
-"scale": 0.25,
-"scene": ""
-},
-"Ruined Belt Found": {
-"export_overrides": {
-"image": "\"res://assets/ripped_belt.png\""
-},
-"mirror": false,
 "offset": Vector2(0, 0),
-"scale": 0.25,
-"scene": ""
-},
-"Sewing Kit": {
-"export_overrides": {
-"image": "\"res://assets/Pickup Items/sewing_kit.png\""
-},
-"mirror": false,
-"offset": Vector2(0, -190),
-"scale": 0.15,
+"scale": 1.0,
 "scene": ""
 },
 "Shakespeare": {
@@ -193,8 +139,8 @@
 "image": "\"res://assets/Pickup Items/nugget.png\""
 },
 "mirror": false,
-"offset": Vector2(-40, -250),
-"scale": 0.2,
+"offset": Vector2(0, -40),
+"scale": 0.3,
 "scene": ""
 },
 "Silver Lake Plaque": {
@@ -224,30 +170,12 @@
 "scale": 0.1,
 "scene": ""
 },
-"Sword 1": {
-"export_overrides": {
-"image": "\"res://assets/Props/sword_1.png\""
-},
-"mirror": false,
-"offset": Vector2(15, -280),
-"scale": 0.5,
-"scene": ""
-},
-"Sword 2": {
-"export_overrides": {
-"image": "\"res://assets/Props/sword_2.png\""
-},
-"mirror": false,
-"offset": Vector2(110, -170),
-"scale": 0.5,
-"scene": ""
-},
 "Watch": {
 "export_overrides": {
 "image": "\"res://assets/Pickup Items/watch.png\""
 },
 "mirror": false,
-"offset": Vector2(0, -150),
+"offset": Vector2(0, -20),
 "scale": 0.4,
 "scene": ""
 }

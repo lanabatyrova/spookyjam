@@ -26,6 +26,7 @@ UiOverlay="*uid://dr3bbkdfb4dxf"
 MenuManager="*uid://bf6js6fstys8g"
 GameManager="*uid://bimn2wgj74wlm"
 MinigameManager="*uid://dye3d7c6locdx"
+AssetPreload="*uid://cec421tqeh157"
 
 [dialogic]
 
@@ -207,10 +208,9 @@ text/text_reveal_skip_delay=0.1
 text/advance_delay=0.1
 text/autoadvance_per_character_delay=0.1
 text/autoadvance_ignored_characters_enabled=true
-animations/join_default_length=0.5
-animations/join_default_wait=true
+animations/join_default_wait=false
 animations/leave_default_length=0.5
-animations/leave_default_wait=true
+animations/leave_default_wait=false
 animations/cross_fade_default_length=0.5
 choices/autofocus_first=true
 choices/delay=0.2
@@ -250,6 +250,7 @@ history/save_on_save=true
 history/save_on_autosave=false
 text/input_action="dialogic_default_action"
 glossary/glossary_files=[]
+animations/join_default_length=0.5
 
 [display]
 

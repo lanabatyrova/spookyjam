@@ -1,10 +1,9 @@
-[background arg="res://assets/Locations/library_day1.png" fade="0.3"]
-join Valerie left [animation="Fade In" length="0.1"]
-join Noah lefter [animation="Fade In" length="0.1" z_index="1"]
-join Barb leftmost [animation="Fade In" length="0.1" z_index="1"]
-join Lizzy center [animation="Fade In" length="0.1"]
-join Dagger righter [animation="Fade In" length="0.1" z_index="1"]
-join Knightmare right [animation="Fade In" length="0.1"]
+[background arg="res://assets/Locations/library_day1.png" fade="0.5" wait="true"]
+join Valerie left [animation="Fade In"]
+join Noah lefter [animation="Fade In" z_index="1"]
+join Lizzy center [animation="Fade In"]
+join Dagger righter [animation="Fade In" z_index="1"]
+join Knightmare right [animation="Fade In" wait="true"]
 
 Lizzy: Alright everyone, are we ready?
 Valerie: yes.
