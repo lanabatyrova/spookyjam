@@ -157,7 +157,6 @@ texture_click_mask = ExtResource("6_0wn7f")
 script = ExtResource("4_hui2y")
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=1854509585]
-visible = false
 position = Vector2(191, 233.99998)
 scale = Vector2(0.22519131, 0.22519131)
 
@@ -250,22 +249,22 @@ autoplay = "Mom"
 frame_progress = 0.2980665
 
 [node name="Dagger" type="AnimatedSprite2D" parent="Epilogue" unique_id=1301785369]
-position = Vector2(-35.52537, 528.43964)
-scale = Vector2(0.90830475, 1.0060874)
+position = Vector2(-26.644035, 515.1176)
+scale = Vector2(0.90830475, 0.982563)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Dagger"
 autoplay = "Dagger"
 
 [node name="Val" type="AnimatedSprite2D" parent="Epilogue" unique_id=125411696]
-position = Vector2(-497.35492, 994.70996)
-scale = Vector2(1.3513603, 1.3697029)
+position = Vector2(-457.24747, 1081.6406)
+scale = Vector2(1.3178089, 1.2957673)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Val"
 autoplay = "Val"
 
 [node name="ValGlasses" type="Sprite2D" parent="Epilogue" unique_id=1881782179]
-position = Vector2(-497.35492, 1012.4553)
-scale = Vector2(1.3520528, 1.4007981)
+position = Vector2(-457.24747, 1099.386)
+scale = Vector2(1.3184841, 1.325184)
 texture = ExtResource("36_ys6x5")
 
 [node name="QuestionMark" type="TextureButton" parent="." unique_id=52647829]
