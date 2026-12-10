@@ -33,7 +33,7 @@ Valerie: This watch belonged to my great-great-grandmother, back when the Keep w
 update Lizzy [mirrored="true"]
 Valerie: The eldest of every Keeper family generation inherits the responsibility of stopping the forces of evil.
 Valerie: This watch is a symbol of the struggle between light and darkness,
-Valerie: And of course, 
+Valerie: And of course,
 Valerie: it helps me get to appointments on time.
 Valerie: Plus it’s been known to be quite lucky.
 Lizzy: Yeah the watch is cool and all, but...
@@ -100,7 +100,7 @@ Lizzy: What if some crazed frogman attacks Barb,
 Lizzy: or Juniper sees a vision about impending doom and I’m too busy writing an essay about an old book nobody reads anymore—
 update Valerie center [move_time="0.1"]
 [wait time="0.1"]
-update Lizzy [animation="Bounce"]
+update Lizzy right [animation="Bounce" move_time="0.2"]
 Valerie: Elizabeth!
 Valerie: You are comfortable right now.
 Valerie: And I’m sure we could spend another two or three years operating exactly as we are now,
@@ -168,7 +168,7 @@ Lizzy: she Must've spilled something on it.
 Juniper: we cant help you if you don't tell us the problem.
 Lizzy: yeah we arent psychics. Or at least im not.
 Barb: [sniff]
-Barb: dont laugh.
+Barb: don't laugh.
 Lizzy: i cant promise that.
 update Juniper [animation="Bounce"]
 Juniper: Lizzy.
