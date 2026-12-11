@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://uok4xu1yx18u"]
 
-[ext_resource type="Texture2D" uid="uid://deyd6jpjsnps6" path="res://Temp Assets/wp3597497-3635545115.jpg" id="1_1vsqy"]
+[ext_resource type="Texture2D" uid="uid://cp6rhej056lv5" path="res://assets/bgs/black screen.png" id="1_1vsqy"]
 
 [node name="Basement" type="Node2D" unique_id=1156537435]
 
@@ -9,7 +9,12 @@ offset_left = -9.1552734e-05
 offset_right = 1150.9999
 offset_bottom = 649.0
 
-[node name="Basement" type="Sprite2D" parent="." unique_id=2014623844]
-position = Vector2(576.5, 326.00003)
-scale = Vector2(0.45351565, 0.45694447)
+[node name="Black" type="Sprite2D" parent="." unique_id=2014623844]
+position = Vector2(578.5, 324.50003)
+scale = Vector2(0.6182292, 0.62685186)
+texture = ExtResource("1_1vsqy")
+
+[node name="Black2" type="Sprite2D" parent="." unique_id=942136268]
+position = Vector2(578.5, 324.50003)
+scale = Vector2(0.6182292, 0.62685186)
 texture = ExtResource("1_1vsqy")

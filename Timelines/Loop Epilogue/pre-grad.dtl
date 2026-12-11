@@ -18,14 +18,6 @@ elif {interaction} == "Barb":
 elif {interaction} == "Valerie":
 	Valerie: Elizabeth!
 	Valerie: I thought I would meet you at graduation.
-	Lizzy: I know you said to give it back to you after graduation, but
-	Lizzy: here's your watch back.
-	do GameState.give_away_item("pocket_watch")
-	Valerie: thank you...
-	Valerie: I'm glad it was able to give you some luck.
-	Lizzy: it helped me convince you that we were stuck in a time loop.
-	Lizzy: I'd call that pretty lucky.
-	Valerie: well, I could use some of that luck, actually.
 	Lizzy: Is everything okay?
 	Valerie: yes,
 	Valerie: and no.
@@ -55,40 +47,40 @@ elif {interaction} == "Valerie":
 	Valerie: I love not knowing.
 	Valerie: It makes learning that much more fun!
 	VO: this is awesome.
-	
+
 
 elif {interaction} == "Juniper":
 	Juniper: it's been so long since it's rained.
 	Juniper: it's nice.
 
-elif {interaction} == "Knightmare":
-	if [lost and found]
-		Lizzy: um,
-		Lizzy: hello?
-		Dagger: Lizzy.
-		Dagger: how nice to see you before the dance.
-		Lizzy: uh, knightmare,
-		Lizzy: what are you up to?
-		Knightmare: nothing that concerns you, mortal.
-		Lizzy: okay, well,
-		Lizzy: I'll leave you to it, then.
-	elif [tomb]
-		Dagger: Lizzy.
-		Dagger: how nice to see you before the dance.
-		Lizzy: yeah.
-		Lizzy: I just wanted to say hi.
-		Knightmare: When the moon rises in the sky tonight,
-		Knightmare: we will surely get up to many debaucherious activities,
-		Knightmare: such as executions and jousting,
-		Knightmare: in the name of Happily Ever After!
-		Lizzy: I don't think it's that kind of party,
-		Lizzy: but, we can damn well try.
-		
+elif {interaction} == "Knightmare_LF":
+	Lizzy: um,
+	Lizzy: hello?
+	Dagger: Lizzy.
+	Dagger: how nice to see you before the dance.
+	Lizzy: uh, knightmare,
+	Lizzy: what are you up to?
+	Knightmare: nothing that concerns you, mortal.
+	Lizzy: okay, well,
+	Lizzy: I'll leave you to it, then.
+
+elif {interaction} == "Knightmare_Tomb":
+	Dagger: Lizzy.
+	Dagger: how nice to see you before the dance.
+	Lizzy: yeah.
+	Lizzy: I just wanted to say hi.
+	Knightmare: When the moon rises in the sky tonight,
+	Knightmare: we will surely get up to many debaucherious activities,
+	Knightmare: such as executions and jousting,
+	Knightmare: in the name of Happily Ever After!
+	Lizzy: I don't think it's that kind of party,
+	Lizzy: but, we can damn well try.
+
 elif {interaction} == "Parents":
 	if [truth known]
 		Dad: you gave us a lot to think about, Kiddo.
 		Mom: we enjoy the challenge.
-	elif (not)
+	else
 		Dad: excited to make memories, kiddo?
 		Mom: I remember my graduation...
 		Dad: which one?

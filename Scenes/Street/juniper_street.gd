@@ -16,5 +16,7 @@ func _on_pressed() -> void:
 	if GameState.current_day == 5:
 		Dialogic.start("res://Timelines/Loop 5/street_j_5.dtl")
 	elif GameState.current_day == 8:
-		# juniper epilogue chat
-		pass
+		if !GameState.spoken_today["juniper"]:
+			Dialogic.VAR.set_variable("interaction", "Juniper")
+			Dialogic.start("res://Timelines/Loop Epilogue/pre-grad.dtl")
+			GameState.mark_characters_as_spoken(["juniper"])

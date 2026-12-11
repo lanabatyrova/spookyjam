@@ -5,7 +5,6 @@ join Noah leftmost
 join Lizzy midright
 join Mom righter
 join Dad rightmost
-[signal arg="ending_started"]
 Lizzy: Ready for graduation?
 Juniper: Let's go.
 leave --All--

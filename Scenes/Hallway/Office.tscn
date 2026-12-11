@@ -29,7 +29,6 @@
 [ext_resource type="Script" uid="uid://d37at60ug2vbd" path="res://Scenes/Hallway/dagger_office.gd" id="27_rbxj4"]
 [ext_resource type="Texture2D" uid="uid://vrefpe0mc0kf" path="res://assets/People/Lady-Knightmare_1.png" id="28_1r0gr"]
 [ext_resource type="Texture2D" uid="uid://xaevj0anadga" path="res://assets/People/Lady-Knightmare_1_Hover.png" id="29_xyu2c"]
-[ext_resource type="BitMap" uid="uid://c6h5tkfbf8ge3" path="res://assets/People/Lady-Knightmare_1_bitmap.png" id="30_pijqs"]
 [ext_resource type="Script" uid="uid://okunpvgn2bsn" path="res://Scenes/Hallway/lady_knight_office.gd" id="31_uxmow"]
 
 [node name="Node2D" type="Node2D" unique_id=1270136042]
@@ -183,7 +182,6 @@ offset_bottom = 2059.0
 scale = Vector2(0.25614914, 0.25614914)
 texture_normal = ExtResource("28_1r0gr")
 texture_hover = ExtResource("29_xyu2c")
-texture_click_mask = ExtResource("30_pijqs")
 script = ExtResource("31_uxmow")
 
 [connection signal="pressed" from="OfficeDay/Mr Bright" to="OfficeDay/Mr Bright" method="_on_pressed"]

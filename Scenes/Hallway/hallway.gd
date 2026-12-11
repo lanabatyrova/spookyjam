@@ -20,7 +20,7 @@ func _process(delta: float) -> void:
 func update_day(day: int):
 	print("Updating Hallway Day")
 	juniper.visible = day in [1,2,3] && !GameState.midpoint_reached || day in [4] && !GameState.midpoint_reached && !GameState.spoken_today["juniper"]
-	barb.visible = day in [1,2,3,8] && !GameState.midpoint_reached
+	barb.visible = day in [1,2,3] && !GameState.midpoint_reached || day in [8] && GameState.dialogue_facts["epilogue_b_spoken"]
 	noah.visible = false
 	letter.visible = day in [5] && !GameState.inventory["acceptance_letter"]
 	evening.visible = GameState.midpoint_reached

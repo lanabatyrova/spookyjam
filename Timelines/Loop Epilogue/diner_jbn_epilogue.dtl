@@ -109,6 +109,6 @@ else:
 	Lizzy: I think my mom and dad are ready to go now.
 	Juniper: Let's go.
 	Juniper: maybe we can beat Barb and Noah if we run fast enough.
-do GameState.mark_characters_as_spoken(["barb","juniper","noah"])
+do ProgressionTracker.complete_requirement("8","jbn_dialog")
 leave --All-- [animation="Fade Out Down"]
 [background arg="#000000ff" fade="1.0" wait="true"]

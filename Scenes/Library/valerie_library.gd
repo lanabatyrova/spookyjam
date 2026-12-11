@@ -74,6 +74,11 @@ func morning_branch():
 			else:
 				if !GameState.spoken_today["valerie"]:
 					Dialogic.start("res://Timelines/Loop 7/library_v_7.dtl")
+		8:
+			if !GameState.spoken_today["valerie"]:
+				Dialogic.VAR.set_variable("interaction", "Valerie")
+				Dialogic.start("res://Timelines/Loop Epilogue/pre-grad.dtl")
+				GameState.mark_characters_as_spoken(["valerie"])
 		_: print("how did this even happen???")
 	
 	

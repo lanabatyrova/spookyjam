@@ -27,15 +27,24 @@ var requirements_7A = {
 	"dagger_dialog" = false
 }
 
+var requirements_8 = {
+	"jbn_dialog" = false,
+	"parents_dialog" = false,
+	"valerie_dialog" = false,
+	"ld_dialog" = false
+}
+
 var requirement_sets = {
 	"1A" = requirements_1A,
 	"1B" = requirements_1B,
 	"3A" = requirements_3A,
-	"7A" = requirements_7A
+	"7A" = requirements_7A,
+	"8" = requirements_8
 }
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	#print("PROG TRACKER LOADING\n", requirement_sets)
 	pass # Replace with function body.
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -50,7 +59,7 @@ func get_save_data() -> Dictionary:
 	}
 
 func load_save_data(data: Dictionary):
-	#print("PROGRESSION: \n", data)
+	#print("LOADING PROGRESSION FROM DISK: \n", data)
 	requirement_sets = data.get("requirement_sets", requirement_sets)
 
 # ------------ Save/Load section END ---------------
@@ -62,7 +71,6 @@ func is_requirement_met(req_name):
 	return true
 
 func complete_requirement(day_name, task_name):
-	print("Called!")
-	print(day_name, task_name)
+	print("Complete requirement called for ",task_name," on ", day_name)
 	requirement_sets[day_name][task_name] = true
-	print(requirement_sets[day_name])
+	#print(requirement_sets[day_name])

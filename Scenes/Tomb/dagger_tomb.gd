@@ -11,5 +11,7 @@ func _process(delta: float) -> void:
 	pass
 
 func _on_pressed() -> void:
-	# Knightmare-Dagger epilogue dialogue
-	pass
+	if !GameState.spoken_today["dagger"]:
+		Dialogic.VAR.set_variable("interaction", "Knightmare_Tomb")
+		Dialogic.start("res://Timelines/Loop Epilogue/pre-grad.dtl")
+		GameState.mark_characters_as_spoken(["lady_macdeath","dagger"])

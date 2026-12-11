@@ -12,6 +12,8 @@ func _process(delta: float) -> void:
 
 func _on_pressed() -> void:
 	if !GameState.spoken_today["parents"]:
-		# mom dad epilogue timeline
-		pass
+		Dialogic.VAR.set_variable("interaction", "Parents")
+		Dialogic.VAR.set_variable("current_decision", GameState.dialogue_facts["parents_show_knowledge"])
+		Dialogic.start("res://Timelines/Loop Epilogue/pre-grad.dtl")
+		GameState.mark_characters_as_spoken(["parents"])
 		

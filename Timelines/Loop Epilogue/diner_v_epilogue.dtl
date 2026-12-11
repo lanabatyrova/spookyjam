@@ -15,7 +15,6 @@ Valerie: Hello
 	Valerie: I've decided to go against what is written and choose my own path.
 	VO: wow, she's very excited about this.
 
-
 - Are you going to graduation? [if {Choices.C_2} == 0.0] [else="hide"]
 	set {Choices.C_2} += 1.0
 	Valerie: Of course!
@@ -29,10 +28,20 @@ Valerie: Hello
 	Lizzy: I already knew you were.
 	Valerie: yes, but it feels good to say it outloud.
 
+
+Lizzy: I know you said to give it back to you after graduation, but
+Lizzy: here's your watch back.
+do GameState.give_away_item("pocket_watch")
+Valerie: thank you...
+Valerie: I'm glad it was able to give you some luck.
+Lizzy: it helped me convince you that we were stuck in a time loop.
+Lizzy: I'd call that pretty lucky.
+Valerie: well, I could use some of that luck, actually.
 Lizzy: see ya around.
 Valerie: see you, soon!
 set {Choices.C_1} = 0
 set {Choices.C_2} = 0
 
+do ProgressionTracker.complete_requirement("8","valerie_dialog")
 leave --All-- [animation="Fade Out Down"]
 [background arg="#000000ff" fade="1.0" wait="true"]

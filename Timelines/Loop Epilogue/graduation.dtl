@@ -6,6 +6,7 @@ join Valerie (Graduation) left [animation="Instant In" length="0.3" z_index="1"]
 join Mom (Graduation) lefter [animation="Instant In" length="0.3" z_index="1" mirrored="true"]
 join Dad (Graduation) leftmost [animation="Instant In" length="0.3" mirrored="true"]
 join etc (Podium 1) center [animation="Instant In"]
+[signal arg="ending_started"]
 And now, a few words from this years Valedictorian, Juniper!
 join Juniper (Graduation) center [animation="Fade In" extra_data="show Cap"]
 Juniper: Thanks for making it out everyone.

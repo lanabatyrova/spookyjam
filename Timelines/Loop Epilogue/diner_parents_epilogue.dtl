@@ -152,7 +152,6 @@ Mom: absolutely.
 Dad: okay, I'll be right back.
 leave Dad
 
-set {current_decision} = GameState.spoken_today["barb, dagger"]
 if {current_decision} == true:
 	Mom: your father will just be one second.
 	Mom: I forgot to unpack it from the bag when we got back.
@@ -171,6 +170,6 @@ Dad: okay I've got it.
 Dad: let's make some memories!
 ...
 
-do GameState.mark_characters_as_spoken(["parents"])
+do ProgressionTracker.complete_requirement("8","parents_dialog")
 leave --All-- [animation="Fade Out Down"]
 [background arg="#000000ff" fade="1.0" wait="true"]

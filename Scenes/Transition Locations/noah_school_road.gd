@@ -12,5 +12,6 @@ func _process(delta: float) -> void:
 
 func _on_pressed():
 	if !GameState.spoken_today["noah"]:
-		#noah epilogue timeline
-		pass
+		Dialogic.VAR.set_variable("interaction", "Noah")
+		Dialogic.start("res://Timelines/Loop Epilogue/pre-grad.dtl")
+		GameState.mark_characters_as_spoken(["noah"])

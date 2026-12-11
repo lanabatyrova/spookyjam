@@ -40,11 +40,7 @@ func _on_pressed() -> void:
 				#Dialogic.start("res://Timelines/not_ready_vo.dtl")
 		8:
 			if !GameState.spoken_today["barb"]:
-				Dialogic.start("res://Timelines/Loop Epilogue/hallway_jnbv_epilogue.dtl")
-				var emitted_signal
-				while (emitted_signal != "ending_started"):
-						emitted_signal = await Dialogic.signal_event
-				get_tree().change_scene_to_file("res://Scenes/BlackScreen.tscn")
-				await Dialogic.timeline_ended
-				get_tree().change_scene_to_file("res://Scenes/Main Menu/The Game.tscn")
+				Dialogic.VAR.set_variable("interaction", "Barb")
+				Dialogic.start("res://Timelines/Loop Epilogue/pre-grad.dtl")
+				GameState.mark_characters_as_spoken(["barb"])
 		_: print("how did this even happen???")

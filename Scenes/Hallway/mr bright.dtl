@@ -68,6 +68,9 @@ elif {cur_day} == 7.0:
 	Knightmare: Was this visit necessary?
 	Lizzy: I'm just making sure I haven't miss anything, okay?
 	Valerie: It's good to be thorough
+if {cur_day} == 8.0:
+	"Mr Bright": Hey, Lizzy.
+	"Mr Bright": Your friends seem nice.
 
 do GameState.mark_characters_as_spoken(["mr_bright"])
 leave --All-- [animation="Fade Out Down"]
