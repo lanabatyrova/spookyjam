@@ -1,0 +1,22 @@
+VO: We did it.
+VO: never thought I'd see the day.
+if :
+	
+	
+	VO: I better give everyone their stuff back, just in case.
+	[end_timeline]
+elif :
+	
+	VO: I should talk to mom and dad about everything.
+	VO: they deserve to know the truth.
+	[end_timeline]
+else:
+	
+	
+	VO: Am I ready to graduate?
+	
+	- [VO] Yes. I'm ready to finish.
+		[signal]
+	
+	- [VO] No. I still want to look around
+		[end_timeline]

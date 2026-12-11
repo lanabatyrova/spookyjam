@@ -14,26 +14,13 @@ Valerie: Hello
 	Lizzy: I'm trying not to think about it too much.
 	Valerie: I've decided to go against what is written and choose my own path.
 	VO: wow, she's very excited about this.
-	Valerie: in fact, just this morning I used the diner landline to call my father and quit the keepers.
-	Lizzy: you...
-	Lizzy: quit your job?
-	Valerie: yes.
-	Valerie: and it felt,
-	Valerie: incredible.
-	Valerie: I love making my own decisions.
-	Valerie: doing what I should've done a long time ago.
-	Lizzy: does this mean you're going to do spells again?
-	Valerie: i don't know.
-	Valerie: Maybe.
-	Valerie: I love not knowing.
-	Valerie: It makes learning that much more fun.
 
 
 - Are you going to graduation? [if {Choices.C_2} == 0.0] [else="hide"]
 	set {Choices.C_2} += 1.0
 	Valerie: Of course!
 	Valerie: I wouldn't miss it for the world.
-	Valerie: though our relationships were written for a televsion show,
+	Valerie: though our relationships were written for a television show,
 	Valerie: that doesn't mean I'm not proud of every single one of your for finishing highschool.
 	Valerie: especially you, Elizabeth.
 	Valerie: I don't think I've said that enough.
@@ -41,14 +28,11 @@ Valerie: Hello
 	Lizzy: uh, thanks, Val.
 	Lizzy: I already knew you were.
 	Valerie: yes, but it feels good to say it outloud.
-	
+
+Lizzy: see ya around.
+Valerie: see you, soon!
 set {Choices.C_1} = 0
 set {Choices.C_2} = 0
-Lizzy: before I forget...
-Lizzy: I know you said to give it back to you after graduation, but
-Lizzy: here's your watch back.
-do GameState.give_away_item("pocket_watch")
-Valerie: thanks, Elizabeth.
-Valerie: I'm glad it was able to give you some luck.
+
 leave --All--
 [background fade="0.2"]

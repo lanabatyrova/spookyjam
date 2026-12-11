@@ -1,0 +1,25 @@
+if {cur_day} == 1:
+	VO: Tomorrow, huh?
+	VO: ...
+elif {cur_day} == 2:
+	VO: If only.
+elif {cur_day} == 3:
+	VO: you know what,
+	VO: that's kinda funny.
+elif {cur_day} == 4:
+	VO: It's not funny anymore.
+elif {cur_day} == 5:
+	VO: Graduation!
+	VO: tomorrow!
+elif {cur_day} == 6:
+	VO: okay, it's funny again.
+elif {cur_day} == 7:
+	VO: if everything goes well...
+	VO: this sign will be telling the truth.
+	if {is_evening} == true:
+		Barb: that's pretty mean,
+		Barb: even for me.
+		Noah: I think you mean ironic.
+elif {cur_day} == 8:
+	VO: huh...
+	VO: never thought I'd see the day.

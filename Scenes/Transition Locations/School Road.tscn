@@ -1,11 +1,170 @@
 [gd_scene format=3 uid="uid://fdoqhwkbur0k"]
 
-[ext_resource type="Texture2D" uid="uid://c10pwnf7kqhpl" path="res://assets/Locations/Temp/School Ave.png" id="1_jmgqh"]
 [ext_resource type="Script" uid="uid://16vpfcqmjbmc" path="res://Scenes/Transition Locations/school_road.gd" id="1_mm0e7"]
-[ext_resource type="Texture2D" uid="uid://btht7sw8ar88l" path="res://assets/Locations/Hover Doors/DinerDoorHover.png" id="2_mm0e7"]
-[ext_resource type="Texture2D" uid="uid://r26425g4potm" path="res://assets/Locations/Hover Doors/School Ave To School.png" id="3_8x2bt"]
+[ext_resource type="Texture2D" uid="uid://ctytge0ifeoja" path="res://assets/Locations/Temp/School Ave Day Sky.png" id="2_npue4"]
+[ext_resource type="Texture2D" uid="uid://oabntokw3s24" path="res://assets/Locations/Lake/clouds.png" id="3_h0xm2"]
+[ext_resource type="Texture2D" uid="uid://bsqv7rh4jfqxu" path="res://assets/Locations/Temp/School Ave Day.png" id="4_r3p2c"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="5_8x2bt"]
-[ext_resource type="Texture2D" uid="uid://dphx0tpnc1grx" path="res://assets/Locations/Hover Doors/School Road.png" id="6_cs0y0"]
+[ext_resource type="Texture2D" uid="uid://dlyjjy0aqcufy" path="res://assets/Locations/Temp/School Ave Day CrossRd.png" id="5_e5gn7"]
+[ext_resource type="Texture2D" uid="uid://bqe67xo2u7wy" path="res://assets/Locations/Temp/School Ave Night SKy.png" id="5_y0xbj"]
+[ext_resource type="Texture2D" uid="uid://cvr5b0l0e0cxa" path="res://assets/Locations/Temp/School Ave Night.png" id="6_t6euk"]
+[ext_resource type="Texture2D" uid="uid://oacyicvd5876" path="res://assets/Locations/Temp/School Ave Grad Tomorrow.png" id="7_l3x5n"]
+[ext_resource type="Texture2D" uid="uid://353evbrogpyd" path="res://assets/Locations/School/Community_Center_Doors.png" id="8_g1ac1"]
+[ext_resource type="Texture2D" uid="uid://32pio1i6nkp4" path="res://assets/Locations/Temp/School Ave Night CrossRd.png" id="8_gxibw"]
+[ext_resource type="Texture2D" uid="uid://cyxnj6335foyr" path="res://assets/Locations/School/Community_Center_Doors_Open.png" id="9_e5gn7"]
+[ext_resource type="Texture2D" uid="uid://c4rwj2vabekyp" path="res://assets/Locations/Temp/School Ave Epilogue.png" id="10_5bu13"]
+[ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="10_l3x5n"]
+[ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="11_l3x5n"]
+[ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="12_g1ac1"]
+[ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="13_e5gn7"]
+[ext_resource type="Texture2D" uid="uid://d4djxhc461vt4" path="res://assets/effects/rain_4.png" id="14_gxibw"]
+[ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="15_u1sjp"]
+[ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="16_bma23"]
+[ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="17_5h8de"]
+[ext_resource type="Texture2D" uid="uid://1iha0wynlxsx" path="res://assets/Locations/Temp/School Ave Grad Today.png" id="20_gxibw"]
+[ext_resource type="Texture2D" uid="uid://uw3vmcgdqpl8" path="res://assets/Locations/Temp/gradtoday.png" id="22_gxibw"]
+[ext_resource type="Texture2D" uid="uid://cgyorva8ijhw4" path="res://assets/Locations/Hover Doors/Grad_Sign.png" id="24_bma23"]
+[ext_resource type="Texture2D" uid="uid://bc38mn4l8arop" path="res://assets/Locations/Hover Doors/Hover_Grad_Sign.tres" id="25_5h8de"]
+
+[sub_resource type="Animation" id="Animation_qaphe"]
+resource_name = "Clouds"
+length = 6.0333333
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Clouds2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 6.0333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-71.74243, 0), Vector2(-3141.3025, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Clouds3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 6.0333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(2911.8696, 0), Vector2(-71.742676, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fbd7c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(276.27835, -343.78793)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Clouds2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-71.74243, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Clouds3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-71.742676, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gxow0"]
+_data = {
+&"Clouds": SubResource("Animation_qaphe"),
+&"RESET": SubResource("Animation_fbd7c")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fodlp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_l3x5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_g1ac1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_e5gn7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gxibw")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xmwbk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_u1sjp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_bma23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_5h8de")
+}],
+"loop": 1,
+"name": &"drops",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_l3x5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_g1ac1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_e5gn7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gxibw")
+}],
+"loop": 1,
+"name": &"rain",
+"speed": 5.0
+}]
 
 [node name="Node2D" type="Node2D" unique_id=941974511]
 script = ExtResource("1_mm0e7")
@@ -13,40 +172,134 @@ script = ExtResource("1_mm0e7")
 [node name="SchoolAve" type="Sprite2D" parent="." unique_id=1859607517]
 position = Vector2(570, 322)
 scale = Vector2(0.7564834, 0.8144556)
-texture = ExtResource("1_jmgqh")
+texture = ExtResource("2_npue4")
 
-[node name="Community Center Enter" type="TextureButton" parent="." unique_id=978549037]
-offset_left = 306.00003
-offset_top = 219.00002
-offset_right = 546.0
-offset_bottom = 669.0
-scale = Vector2(0.40000117, 0.2400006)
-texture_hover = ExtResource("2_mm0e7")
+[node name="Node2D" type="Node2D" parent="SchoolAve" unique_id=63664944]
+position = Vector2(276.27835, -343.78793)
+scale = Vector2(0.66826504, 0.6682651)
 
-[node name="To School" type="TextureButton" parent="." unique_id=1728754544]
-offset_left = 856.0
-offset_top = 316.0
-offset_right = 2856.0
-offset_bottom = 771.0
-rotation = -0.25905812
-scale = Vector2(0.120001204, 0.2400012)
-texture_hover = ExtResource("3_8x2bt")
+[node name="Clouds2" type="Sprite2D" parent="SchoolAve/Node2D" unique_id=1315108001]
+position = Vector2(-71.74243, 0)
+texture = ExtResource("3_h0xm2")
+
+[node name="Clouds3" type="Sprite2D" parent="SchoolAve/Node2D" unique_id=354858404]
+position = Vector2(-71.742676, 0)
+texture = ExtResource("3_h0xm2")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="SchoolAve/Node2D" unique_id=1996652371]
+libraries/ = SubResource("AnimationLibrary_gxow0")
+autoplay = &"Clouds"
+speed_scale = 0.02
+
+[node name="SchoolAve2" type="Sprite2D" parent="SchoolAve" unique_id=1983268358]
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("4_r3p2c")
+
+[node name="SchoolAve3" type="Sprite2D" parent="SchoolAve" unique_id=1058184300]
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("5_e5gn7")
+
+[node name="SchoolAveNight" type="Sprite2D" parent="." unique_id=998162114]
+visible = false
+position = Vector2(570, 322)
+scale = Vector2(0.7564834, 0.8144556)
+texture = ExtResource("5_y0xbj")
+
+[node name="SchoolAve2" type="Sprite2D" parent="SchoolAveNight" unique_id=2069535395]
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("6_t6euk")
+
+[node name="SchoolAve3" type="Sprite2D" parent="SchoolAveNight" unique_id=1286487456]
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("8_gxibw")
+
+[node name="Epilogue" type="Sprite2D" parent="SchoolAveNight" unique_id=1283042031]
+scale = Vector2(1.0000002, 1.0000002)
+texture = ExtResource("7_l3x5n")
 
 [node name="To Silver Street" type="TextureButton" parent="." unique_id=1042117146]
-offset_left = 297.0
-offset_top = 530.0
-offset_right = 2297.0
-offset_bottom = 1101.0
-scale = Vector2(0.317, 0.245)
+offset_left = 215.99997
+offset_top = 537.0
+offset_right = 2216.0
+offset_bottom = 1108.0
+scale = Vector2(0.32194743, 0.23739439)
 offset_transform_enabled = true
 offset_transform_position_ratio = Vector2(0, -0.215)
 texture_hover = ExtResource("5_8x2bt")
 
-[node name="SchoolRoad" type="Sprite2D" parent="." unique_id=357480066]
-position = Vector2(670, 257.00003)
-scale = Vector2(0.17591043, 0.17591047)
-texture = ExtResource("6_cs0y0")
+[node name="Community Center Enter" type="TextureButton" parent="." unique_id=978549037]
+offset_left = 306.0
+offset_top = 215.0
+offset_right = 2143.0
+offset_bottom = 2052.0
+scale = Vector2(0.05574308, 0.06052775)
+texture_normal = ExtResource("8_g1ac1")
+texture_hover = ExtResource("9_e5gn7")
 
+[node name="To School" type="TextureButton" parent="." unique_id=1728754544]
+offset_left = 568.0
+offset_top = 125.00001
+offset_right = 2568.0
+offset_bottom = 598.0
+rotation = 0.38699776
+scale = Vector2(0.24328355, 0.25781634)
+texture_hover = ExtResource("10_l3x5n")
+
+[node name="SchoolSign" type="TextureButton" parent="." unique_id=420968486]
+offset_left = 702.00006
+offset_top = 110.0
+offset_right = 2124.0
+offset_bottom = 1529.0
+scale = Vector2(0.10442792, 0.111812286)
+texture_normal = ExtResource("24_bma23")
+texture_hover = ExtResource("25_5h8de")
+
+[node name="Epilogue2" type="Sprite2D" parent="." unique_id=1231018627]
+position = Vector2(570, 322)
+scale = Vector2(0.75648355, 0.8144558)
+texture = ExtResource("7_l3x5n")
+
+[node name="Epilogue" type="Node2D" parent="." unique_id=420101466]
+visible = false
+
+[node name="Epilogue" type="Sprite2D" parent="Epilogue" unique_id=1615804896]
+position = Vector2(570, 322)
+scale = Vector2(0.7564834, 0.8144556)
+texture = ExtResource("10_5bu13")
+
+[node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=146039442]
+position = Vector2(583, 305)
+scale = Vector2(0.42018038, 0.42018038)
+sprite_frames = SubResource("SpriteFrames_fodlp")
+autoplay = "default"
+
+[node name="Drops" type="AnimatedSprite2D" parent="Epilogue" unique_id=150966431]
+position = Vector2(616.99994, 355)
+rotation = -0.00789056
+scale = Vector2(0.3189879, 0.25128862)
+sprite_frames = SubResource("SpriteFrames_xmwbk")
+animation = &"drops"
+autoplay = "drops"
+
+[node name="Drops2" type="AnimatedSprite2D" parent="Epilogue" unique_id=254701795]
+position = Vector2(715, 228.00003)
+rotation = -0.00789056
+scale = Vector2(0.111903206, 0.116259895)
+sprite_frames = SubResource("SpriteFrames_xmwbk")
+animation = &"drops"
+autoplay = "drops"
+
+[node name="Epilogue3" type="Sprite2D" parent="Epilogue" unique_id=122239805]
+position = Vector2(566.99994, 322)
+scale = Vector2(0.7564834, 0.8144556)
+texture = ExtResource("22_gxibw")
+
+[node name="Epilogue2" type="Sprite2D" parent="Epilogue" unique_id=678542452]
+position = Vector2(570, 322)
+scale = Vector2(0.7564834, 0.8144556)
+texture = ExtResource("20_gxibw")
+
+[connection signal="pressed" from="To Silver Street" to="." method="_on_to_silver_street_pressed"]
 [connection signal="pressed" from="Community Center Enter" to="." method="_on_community_center_enter_pressed"]
 [connection signal="pressed" from="To School" to="." method="_on_to_school_pressed"]
-[connection signal="pressed" from="To Silver Street" to="." method="_on_to_silver_street_pressed"]
+[connection signal="pressed" from="SchoolSign" to="." method="_on_school_sign_pressed"]

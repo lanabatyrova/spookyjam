@@ -5,7 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://ba5xdux3cdi4n" path="res://assets/People/Juniper_1.png" id="3_as5ck"]
 [ext_resource type="Texture2D" uid="uid://gktckdjqeuqr" path="res://assets/Locations/Hallway_Night.png" id="3_lt4cs"]
 [ext_resource type="Script" uid="uid://kojof2x8xvyn" path="res://Scenes/Hallway/juniper_hallway.gd" id="4_84xge"]
-[ext_resource type="Texture2D" uid="uid://p3y2pm8kmv58" path="res://assets/People/Juniper_1_Hover.png" id="4_c1afe"]
 [ext_resource type="Texture2D" uid="uid://rdy4wum0owtx" path="res://assets/Locations/Hover Doors/school_door_exit.png" id="4_eiwj7"]
 [ext_resource type="BitMap" uid="uid://dp7wbt46ne45d" path="res://assets/People/Juniper_1_bitmap.png" id="5_0f3vm"]
 [ext_resource type="Texture2D" uid="uid://fr0578byryf1" path="res://assets/People/Barb_1.png" id="5_c1afe"]
@@ -13,7 +12,6 @@
 [ext_resource type="Script" uid="uid://dcp3dx2knhfih" path="res://Scenes/Hallway/barb_hallway.gd" id="6_5tr82"]
 [ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="6_67631"]
 [ext_resource type="Texture2D" uid="uid://bj4w3c54uhtjg" path="res://assets/Locations/Hover Doors/basement_door_entrance.png" id="6_wftu7"]
-[ext_resource type="Texture2D" uid="uid://cma3l10yvy1jg" path="res://assets/People/Barb_1_Hover.png" id="7_5tr82"]
 [ext_resource type="Texture2D" uid="uid://d26lkaukec6k5" path="res://assets/Locations/Hover Doors/basement_door_entrance_hover.png" id="7_214up"]
 [ext_resource type="Script" uid="uid://chdd2cyneau1s" path="res://Scenes/Hallway/noah_hallway.gd" id="8_dfkrl"]
 [ext_resource type="BitMap" uid="uid://c2ppsa32t31mx" path="res://assets/People/Barb_1_bitmap.png" id="9_hae4b"]
@@ -22,9 +20,11 @@
 [ext_resource type="Texture2D" uid="uid://1dvwwj7m35x3" path="res://assets/People/Noah_1_Hover.png" id="12_0f3vm"]
 [ext_resource type="Texture2D" uid="uid://o5cpumsbnc5y" path="res://assets/People/Noah_1.png" id="12_bogav"]
 [ext_resource type="BitMap" uid="uid://cd1bfd8fsbfn7" path="res://assets/People/Noah_1_bitmap.png" id="13_rtv73"]
+[ext_resource type="Texture2D" uid="uid://catrtb2rt1ms2" path="res://assets/People/Barb_Button.tres" id="14_67631"]
 [ext_resource type="Texture2D" uid="uid://c4x4kumo8qhh6" path="res://assets/Pickup Items/letter.png" id="15_hae4b"]
 [ext_resource type="Texture2D" uid="uid://bomqn53blpl7w" path="res://assets/Pickup Items/letter_hover.png" id="16_bogav"]
 [ext_resource type="BitMap" uid="uid://bs2x8wwm71wr8" path="res://assets/Pickup Items/letter_bitmap.png" id="18_rtv73"]
+[ext_resource type="Texture2D" uid="uid://cm0ctffromy0q" path="res://assets/People/Juniper_Hover.tres" id="19_67631"]
 [ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="21_67631"]
 [ext_resource type="AudioStream" uid="uid://3o33tjsyq2x8" path="res://audio/ambient sounds/school hallway.mp3" id="22_26o71"]
 [ext_resource type="Texture2D" uid="uid://khxrn6u1738p" path="res://assets/Locations/School/corkboard_hallway.png" id="27_l6o1j"]
@@ -105,7 +105,7 @@ offset_right = 1115.0001
 offset_bottom = 1977.0
 scale = Vector2(0.2079453, 0.2079453)
 texture_normal = ExtResource("5_c1afe")
-texture_hover = ExtResource("7_5tr82")
+texture_hover = ExtResource("14_67631")
 texture_click_mask = ExtResource("9_hae4b")
 script = ExtResource("6_5tr82")
 
@@ -128,7 +128,7 @@ offset_right = 678.7397
 offset_bottom = 1787.0411
 scale = Vector2(1.0264654, 1.0264654)
 texture_normal = ExtResource("3_as5ck")
-texture_hover = ExtResource("4_c1afe")
+texture_hover = ExtResource("19_67631")
 texture_click_mask = ExtResource("5_0f3vm")
 script = ExtResource("4_84xge")
 
