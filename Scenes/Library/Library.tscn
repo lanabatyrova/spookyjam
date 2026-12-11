@@ -17,7 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://cav45kmy3i0kj" path="res://assets/Locations/Library/library_V3_night.png" id="9_bxixl"]
 [ext_resource type="BitMap" uid="uid://kkiegcjf5lvx" path="res://assets/People/Dagger_1_bitmap.png" id="9_re8ce"]
 [ext_resource type="Script" uid="uid://b0udjftf53w77" path="res://Scenes/Library/dagger_library.gd" id="10_bybqk"]
-[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="10_re8ce"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="10_re8ce"]
 [ext_resource type="Texture2D" uid="uid://cq0g7iypq450x" path="res://assets/Locations/Library/library_V3_night_computerdesk.png" id="10_ws767"]
 [ext_resource type="Texture2D" uid="uid://o5cpumsbnc5y" path="res://assets/People/Noah_1.png" id="11_06v86"]
 [ext_resource type="Texture2D" uid="uid://rkgq4ai6fki5" path="res://assets/Locations/Library/library_V3_night_foreground.png" id="11_58lyv"]

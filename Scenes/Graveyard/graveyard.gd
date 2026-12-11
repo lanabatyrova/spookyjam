@@ -46,4 +46,5 @@ func _on_to_graveyard_way_pressed() -> void:
 
 
 func _on_dagger_button_pressed() -> void:
-	night.stop()
+	if !GameState.spoken_today["dagger"]:
+		night.stop()

@@ -16,7 +16,6 @@ func is_convinceable():
 
 
 func _on_pressed() -> void:
-	#here
 	match GameState.current_day:
 		1:
 			if !GameState.spoken_today["dagger"]:
