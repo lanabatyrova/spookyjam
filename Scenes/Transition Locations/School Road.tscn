@@ -221,6 +221,7 @@ position = Vector2(437.48364, 327.01904)
 scale = Vector2(0.8273728, 0.8907775)
 texture = ExtResource("20_gxibw")
 
+[connection signal="pressed" from="Gradsign" to="." method="_on_gradsign_pressed"]
 [connection signal="pressed" from="Community Center Enter" to="." method="_on_community_center_enter_pressed"]
 [connection signal="pressed" from="To School" to="." method="_on_to_school_pressed"]
 [connection signal="pressed" from="To Silver Street" to="." method="_on_to_silver_street_pressed"]
