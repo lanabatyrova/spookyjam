@@ -34,5 +34,5 @@ Valerie: see you, soon!
 set {Choices.C_1} = 0
 set {Choices.C_2} = 0
 
-leave --All--
-[background fade="0.2"]
+leave --All-- [animation="Fade Out Down"]
+[background arg="#000000ff" fade="1.0" wait="true"]
