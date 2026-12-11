@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://brlg0gwlgxqgf"]
 
 [ext_resource type="Texture2D" uid="uid://rh0eyiu0vskb" path="res://assets/Vermilion_Map_V3.png" id="1_mwk7m"]
+[ext_resource type="Script" uid="uid://cfl6b5t4taok" path="res://Scenes/Map/map.gd" id="1_to72p"]
 [ext_resource type="Script" uid="uid://b5s5x88ss2bh4" path="res://Scenes/Map/library_button.gd" id="2_2brea"]
 [ext_resource type="Texture2D" uid="uid://d36d2j21t1fut" path="res://assets/Map Overlays V2/Library_Button_Hover1.png" id="2_dqgt3"]
 [ext_resource type="BitMap" uid="uid://bcv57fkgv1rv8" path="res://assets/Map Overlays V2/Library_Button_Hoverbitmap.png" id="3_dqgt3"]
@@ -50,6 +51,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_to72p")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=429279297]
 layer = 25
@@ -120,13 +122,12 @@ texture_click_mask = ExtResource("17_to72p")
 script = ExtResource("6_mxgwm")
 
 [node name="TombButton" type="TextureButton" parent="CanvasLayer" unique_id=392880534]
-visible = false
-offset_left = 435.00003
-offset_top = 441.00003
-offset_right = 2182.0
-offset_bottom = 1082.0
+offset_left = 542.0
+offset_top = 461.0
+offset_right = 2289.0
+offset_bottom = 1102.0
 rotation = -0.18061097
-scale = Vector2(0.13768637, 0.13768637)
+scale = Vector2(0.11836526, 0.11836526)
 texture_normal = ExtResource("19_36xy7")
 texture_hover = ExtResource("20_wc7dp")
 script = ExtResource("7_0dbjg")

@@ -11,11 +11,11 @@ func _process(delta: float) -> void:
 	pass
 
 func _update_hover_state():
-	if !(GameState.current_day == 8):
+	if !(GameState.current_day in [7,8]):
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 	else:
 		mouse_filter = Control.MOUSE_FILTER_STOP
 
 func _on_pressed() -> void:
-	get_tree().change_scene_to_file("res://Scenes/Silver Mine/SilverMine.tscn")
+	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Mine Outside.tscn")
 	MenuManager.close_map()

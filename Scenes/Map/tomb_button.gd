@@ -11,7 +11,7 @@ func _process(delta: float) -> void:
 	pass
 
 func _update_hover_state():
-	if !GameState.current_day == 7:
+	if !GameState.current_day == 8:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 	else:
 		mouse_filter = Control.MOUSE_FILTER_STOP

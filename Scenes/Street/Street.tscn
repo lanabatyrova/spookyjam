@@ -18,7 +18,10 @@
 [ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="17_6py05"]
 [ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="18_m2htp"]
 [ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="19_80xbj"]
+[ext_resource type="Texture2D" uid="uid://b3qn8i2c6xqww" path="res://assets/People/epilogue_parents_button.png" id="20_hhygb"]
 [ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="20_r6jel"]
+[ext_resource type="Texture2D" uid="uid://cac4377oewnvq" path="res://assets/People/epilogue_parents_button_hover.png" id="21_6py05"]
+[ext_resource type="Script" uid="uid://bq5d74dnrxi0m" path="res://Scenes/Street/mom_and_dad_street.gd" id="22_hhygb"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
 animations = [{
@@ -162,7 +165,38 @@ autoplay = "Juniper"
 frame = 2
 frame_progress = 0.13736352
 
+[node name="ParentButton" type="Node2D" parent="." unique_id=879148921]
+position = Vector2(57, 1)
+scale = Vector2(0.91390973, 0.91390973)
+
+[node name="Mom and Dad" type="TextureButton" parent="ParentButton" unique_id=1758577128]
+offset_left = 215.0
+offset_top = 139.99998
+offset_right = 1265.0
+offset_bottom = 2140.0
+scale = Vector2(0.31191424, 0.31191424)
+texture_normal = ExtResource("20_hhygb")
+texture_hover = ExtResource("21_6py05")
+script = ExtResource("22_hhygb")
+
+[node name="Dad" type="AnimatedSprite2D" parent="ParentButton" unique_id=752659282]
+position = Vector2(323.99997, 420.99997)
+scale = Vector2(0.30819955, 0.3109016)
+sprite_frames = ExtResource("20_r6jel")
+animation = &"Dad"
+autoplay = "Dad"
+frame_progress = 0.8132958
+
+[node name="Mom" type="AnimatedSprite2D" parent="ParentButton" unique_id=1051117563]
+position = Vector2(431.99994, 430.99994)
+scale = Vector2(0.29207438, 0.29597744)
+sprite_frames = ExtResource("20_r6jel")
+animation = &"Mom"
+autoplay = "Mom"
+frame_progress = 0.2980665
+
 [connection signal="pressed" from="Door" to="." method="_on_door_pressed"]
 [connection signal="pressed" from="To Park Ave" to="." method="_on_to_park_ave_pressed"]
 [connection signal="pressed" from="To City Road" to="." method="_on_to_city_road_pressed"]
 [connection signal="pressed" from="JuniperButton/JuniperButton" to="JuniperButton/JuniperButton" method="_on_pressed"]
+[connection signal="pressed" from="ParentButton/Mom and Dad" to="ParentButton/Mom and Dad" method="_on_pressed"]

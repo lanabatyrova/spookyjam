@@ -12,5 +12,7 @@ func _process(delta: float) -> void:
 
 
 func _on_pressed() -> void:
-	if !GameState.spoken_today["dagger"]:
-		Dialogic.start("res://Timelines/Loop Epilogue/diner_ld_epilogue.dtl")
+	GameState.learn_dialogue_fact("epilogue_d_spoken")
+	GameState.learn_dialogue_fact("epilogue_k_spoken")
+	get_parent().get_parent().update_day(GameState.current_day)
+	Dialogic.start("res://Timelines/Loop Epilogue/diner_ld_epilogue.dtl")

@@ -1,6 +1,7 @@
 extends Node2D
 
 @onready var juniper = $JuniperButton
+@onready var parents = $ParentButton
 @onready var evening = $StreetNight
 @onready var epilogue = $Epilogue
 
@@ -18,7 +19,8 @@ func _process(delta: float) -> void:
 	pass
 
 func update_day(day: int, is_night):
-	juniper.visible = day in [5] && GameState.midpoint_reached
+	juniper.visible = (day in [8] && GameState.dialogue_facts["epilogue_j_spoken"]) || (day in [5] && GameState.midpoint_reached)
+	parents.visible = day in [8] && GameState.dialogue_facts["epilogue_parents_spoken"]
 	evening.visible = is_night
 	epilogue.visible = day in [8]
 

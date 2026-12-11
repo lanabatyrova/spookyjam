@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://cu1o5phmw5fym"
+path="res://.godot/imported/Lady_Knightmare_1_bitmap.png-42ecf960a4f47fbdb222f861da113f00.res"
+
+[deps]
+
+source_file="res://assets/People/Lady_Knightmare_1_bitmap.png"
+dest_files=["res://.godot/imported/Lady_Knightmare_1_bitmap.png-42ecf960a4f47fbdb222f861da113f00.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

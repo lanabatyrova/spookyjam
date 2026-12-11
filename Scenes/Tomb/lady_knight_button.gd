@@ -12,4 +12,5 @@ func _process(delta: float) -> void:
 
 
 func _on_pressed() -> void:
-	Dialogic.start("res://Timelines/Loop 7/tomb_m_7.dtl")
+	# Knightmare-Dagger epilogue dialogue
+	pass

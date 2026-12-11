@@ -53,7 +53,16 @@ var dialogue_facts = {
 	"example": false, #testing
 	"example_2": -1, #0 = burgers, 1 = fries, 2 = pizza
 	"v_car": false,
-	"d_monologue_1": false,
+	"d_monologue_1": false, #you hear dagger's graveyard monologue on day 1
+	"k_lost_found": false, #lady saw the lost and found on day 7
+	"parents_show_knowledge": false, #you tell your parents about the show
+	"epilogue_j_spoken": false, #talked to juniper in diner
+	"epilogue_b_spoken": false, #talked to barb in diner
+	"epilogue_n_spoken": false, #talked to noah in diner
+	"epilogue_d_spoken": false, #talked to dagger in diner
+	"epilogue_k_spoken": false, #talked to knightmare in diner
+	"epilogue_parents_spoken": false, #talked to parents in diner
+	"epilogue_v_spoken": false, #talked to valerie in diner
 	 #can't think of a better place to put this and i'm tired. designed to keep the j and d MGs separate
 	"juniper_minigame_5_done": false
 }

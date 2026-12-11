@@ -24,6 +24,13 @@
 [ext_resource type="Script" uid="uid://ckrdmsynysdyk" path="res://Scenes/Hallway/lost_found_no_belt.gd" id="15_2cxof"]
 [ext_resource type="Texture2D" uid="uid://bs0nvjexl8nu6" path="res://assets/Locations/Hover Doors/lost_found_nobelt.png" id="15_n0xpe"]
 [ext_resource type="Texture2D" uid="uid://53sxusbndvsg" path="res://assets/Locations/Hover Doors/lost and found hover.png" id="16_3hinq"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="25_uxmow"]
+[ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="26_83qs4"]
+[ext_resource type="Script" uid="uid://d37at60ug2vbd" path="res://Scenes/Hallway/dagger_office.gd" id="27_rbxj4"]
+[ext_resource type="Texture2D" uid="uid://vrefpe0mc0kf" path="res://assets/People/Lady-Knightmare_1.png" id="28_1r0gr"]
+[ext_resource type="Texture2D" uid="uid://xaevj0anadga" path="res://assets/People/Lady-Knightmare_1_Hover.png" id="29_xyu2c"]
+[ext_resource type="BitMap" uid="uid://c6h5tkfbf8ge3" path="res://assets/People/Lady-Knightmare_1_bitmap.png" id="30_pijqs"]
+[ext_resource type="Script" uid="uid://okunpvgn2bsn" path="res://Scenes/Hallway/lady_knight_office.gd" id="31_uxmow"]
 
 [node name="Node2D" type="Node2D" unique_id=1270136042]
 script = ExtResource("1_dulhp")
@@ -146,9 +153,44 @@ texture_hover = ExtResource("12_dulhp")
 
 [node name="Node2D" type="Node2D" parent="." unique_id=924122239]
 
+[node name="DaggerButton" type="Node2D" parent="." unique_id=2053286112]
+position = Vector2(-408, -18)
+scale = Vector2(0.8581354, 0.8581354)
+
+[node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=1635340677]
+offset_left = 738.00006
+offset_top = 139.0
+offset_right = 1793.0
+offset_bottom = 2173.0
+scale = Vector2(0.2835533, 0.2835533)
+texture_normal = ExtResource("25_uxmow")
+texture_hover = ExtResource("26_83qs4")
+script = ExtResource("27_rbxj4")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="DaggerButton" unique_id=403526199]
+position = Vector2(888.993, 442.9033)
+scale = Vector2(0.2799157, 0.30117354)
+sprite_frames = ExtResource("6_vc6jk")
+animation = &"Dagger"
+autoplay = "Dagger"
+frame_progress = 0.33197713
+
+[node name="LadyKnightButton" type="TextureButton" parent="." unique_id=1719058224]
+offset_left = 378.99997
+offset_top = 86.0
+offset_right = 1186.0
+offset_bottom = 2059.0
+scale = Vector2(0.25614914, 0.25614914)
+texture_normal = ExtResource("28_1r0gr")
+texture_hover = ExtResource("29_xyu2c")
+texture_click_mask = ExtResource("30_pijqs")
+script = ExtResource("31_uxmow")
+
 [connection signal="pressed" from="OfficeDay/Mr Bright" to="OfficeDay/Mr Bright" method="_on_pressed"]
 [connection signal="pressed" from="Mr_Bright/Mr Bright" to="Mr_Bright/Mr Bright" method="_on_pressed"]
 [connection signal="pressed" from="LostFound" to="LostFound" method="_on_pressed"]
 [connection signal="pressed" from="LostFoundNoBelt" to="LostFoundNoBelt" method="_on_pressed"]
 [connection signal="pressed" from="Belt" to="Belt" method="_on_pressed"]
 [connection signal="pressed" from="leave" to="." method="_on_leave_pressed"]
+[connection signal="pressed" from="DaggerButton/DaggerButton" to="DaggerButton/DaggerButton" method="_on_pressed"]
+[connection signal="pressed" from="LadyKnightButton" to="LadyKnightButton" method="_on_pressed"]

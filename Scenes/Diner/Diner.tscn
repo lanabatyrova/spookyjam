@@ -22,19 +22,23 @@
 [ext_resource type="BitMap" uid="uid://c2ppsa32t31mx" path="res://assets/People/Barb_1_bitmap.png" id="11_nbcyd"]
 [ext_resource type="Texture2D" uid="uid://cohxwdm51a3i4" path="res://sprites/Noah/Noah_Phone_Barb.png" id="11_pw08d"]
 [ext_resource type="Texture2D" uid="uid://ilucjt6jddmu" path="res://assets/Locations/Diner_Counter_day.png" id="22_clqby"]
+[ext_resource type="Script" uid="uid://djvpugtwjdd56" path="res://Scenes/Diner/epilogue.gd" id="22_s53jv"]
 [ext_resource type="Script" uid="uid://bblvy35qbvm8t" path="res://Scenes/Diner/Epilogue_dagger_and_lady.gd" id="23_3icix"]
+[ext_resource type="BitMap" uid="uid://cglm3kcct2ad3" path="res://assets/People/epilogue_ld_bitmap.png" id="25_1n7ct"]
 [ext_resource type="Texture2D" uid="uid://fr5ddcn2mlug" path="res://assets/People/epilogue_bjn_button.png" id="27_2ninr"]
 [ext_resource type="Script" uid="uid://cdak0g32f3fce" path="res://Scenes/Diner/epilogue_jnb.gd" id="27_yrqna"]
 [ext_resource type="Texture2D" uid="uid://c08aupo2efy0m" path="res://assets/People/epilogue_bjn_button_Hover.png" id="28_ywnvb"]
 [ext_resource type="Texture2D" uid="uid://b3qn8i2c6xqww" path="res://assets/People/epilogue_parents_button.png" id="29_ys6x5"]
 [ext_resource type="Script" uid="uid://dq0qihdax13xc" path="res://Scenes/Diner/mom_and_dad.gd" id="30_2ninr"]
+[ext_resource type="BitMap" uid="uid://dflxgpfhsf34c" path="res://assets/People/epilogue_bjn_bitmap.png" id="30_dlfrg"]
 [ext_resource type="Texture2D" uid="uid://cac4377oewnvq" path="res://assets/People/epilogue_parents_button_hover.png" id="30_vdb52"]
 [ext_resource type="Texture2D" uid="uid://dlpa3gs4nr7j3" path="res://assets/People/epilogue_ld_button.png" id="31_ngijv"]
 [ext_resource type="Texture2D" uid="uid://ce0nac5xdiihk" path="res://assets/People/epilogue_ld_button_hover.png" id="32_s53jv"]
 [ext_resource type="Texture2D" uid="uid://cuinl2o4vim0p" path="res://assets/People/Val_1.png" id="33_2hoyd"]
 [ext_resource type="BitMap" uid="uid://b7ix8eaqx2n1e" path="res://assets/People/Val_1_bitmap.png" id="33_2ninr"]
+[ext_resource type="BitMap" uid="uid://dhugmgkaj0x06" path="res://assets/People/epilogue_parents_bitmap.png" id="34_283gg"]
 [ext_resource type="Texture2D" uid="uid://bp1x25rh6pjun" path="res://assets/People/Val_1_Hover.png" id="34_hibcy"]
-[ext_resource type="Script" uid="uid://dfdnx43l2hm6s" path="res://Scenes/Library/valerie_library.gd" id="34_ywnvb"]
+[ext_resource type="Script" uid="uid://bv5v4mrnve607" path="res://Scenes/Diner/valerie_diner.gd" id="36_s53jv"]
 [ext_resource type="Texture2D" uid="uid://7o5m76xhvn71" path="res://sprites/Val/Face/val glasses.png" id="36_ys6x5"]
 [ext_resource type="Texture2D" uid="uid://0j3uh7oghnxd" path="res://assets/conquestion.png" id="37_vdb52"]
 [ext_resource type="Script" uid="uid://b4626q4cljui4" path="res://Scenes/Diner/wherearethey.gd" id="38_ngijv"]
@@ -157,22 +161,34 @@ texture_click_mask = ExtResource("6_0wn7f")
 script = ExtResource("4_hui2y")
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=1854509585]
-visible = false
 position = Vector2(191, 233.99998)
 scale = Vector2(0.22519131, 0.22519131)
+script = ExtResource("22_s53jv")
 
 [node name="DinerDay" type="Sprite2D" parent="Epilogue" unique_id=1968179332]
 position = Vector2(1711.8086, 395.2743)
 scale = Vector2(2.6787195, 2.6971934)
 texture = ExtResource("2_j2dj2")
 
-[node name="Dagger and Lady" type="TextureButton" parent="Epilogue" unique_id=466746183]
-offset_left = -475.15158
-offset_top = -519.5582
-offset_right = 958.8484
-offset_bottom = 1480.4418
+[node name="KDButton" type="Node2D" parent="Epilogue" unique_id=1468396737]
+position = Vector2(8.88147, 4.440796)
+scale = Vector2(1.0000004, 1.0000004)
+
+[node name="Dagger" type="AnimatedSprite2D" parent="Epilogue/KDButton" unique_id=1301785369]
+position = Vector2(-35.52539, 528.43945)
+scale = Vector2(0.9083046, 1.0060872)
+sprite_frames = ExtResource("10_ywnvb")
+animation = &"Dagger"
+autoplay = "Dagger"
+
+[node name="Dagger and Lady" type="TextureButton" parent="Epilogue/KDButton" unique_id=466746183]
+offset_left = -484.0329
+offset_top = -523.99896
+offset_right = 949.9671
+offset_bottom = 1476.001
 texture_normal = ExtResource("31_ngijv")
 texture_hover = ExtResource("32_s53jv")
+texture_click_mask = ExtResource("25_1n7ct")
 script = ExtResource("23_3icix")
 
 [node name="DinerDay2" type="Sprite2D" parent="Epilogue" unique_id=1313356845]
@@ -180,92 +196,113 @@ position = Vector2(1711.8086, 395.2744)
 scale = Vector2(2.6787198, 2.6971936)
 texture = ExtResource("22_clqby")
 
-[node name="Barb, Noah, and Juniper" type="TextureButton" parent="Epilogue" unique_id=287927326]
-offset_left = 390.77887
-offset_top = -75.4913
+[node name="RoomDoor" type="TextureButton" parent="Epilogue" unique_id=906238379]
+offset_left = 2446.8083
+offset_top = -195.38934
+offset_right = 3226.8083
+offset_bottom = 1637.6106
+scale = Vector2(0.50413966, 0.5225916)
+texture_hover = ExtResource("4_kafqh")
+
+[node name="Door" type="TextureButton" parent="Epilogue" unique_id=493948804]
+offset_left = 3494.807
+offset_top = -368.57544
+offset_right = 4274.8066
+offset_bottom = 1330.4246
+scale = Vector2(0.47306353, 0.49285263)
+texture_hover = ExtResource("5_j2dj2")
+
+[node name="BNJButton" type="Node2D" parent="Epilogue" unique_id=920285270]
+scale = Vector2(1.0000001, 1.0000001)
+
+[node name="Barb, Noah, and Juniper" type="TextureButton" parent="Epilogue/BNJButton" unique_id=287927326]
+offset_left = 390.7788
+offset_top = -75.49121
 offset_right = 2164.7788
-offset_bottom = 1716.5087
+offset_bottom = 1716.5088
 texture_normal = ExtResource("27_2ninr")
 texture_hover = ExtResource("28_ywnvb")
+texture_click_mask = ExtResource("30_dlfrg")
 script = ExtResource("27_yrqna")
 
-[node name="Mom and Dad" type="TextureButton" parent="Epilogue" unique_id=2138984301]
-offset_left = 2411.283
-offset_top = -324.1688
-offset_right = 3461.283
-offset_bottom = 1675.8312
-scale = Vector2(1.058782, 1.058782)
-texture_normal = ExtResource("29_ys6x5")
-texture_hover = ExtResource("30_vdb52")
-script = ExtResource("30_2ninr")
-
-[node name="ValerieButton" type="TextureButton" parent="Epilogue" unique_id=1270935363]
-offset_left = -976.94714
-offset_top = -230.9147
-offset_right = -220.94714
-offset_bottom = 1774.0853
-scale = Vector2(1.2918179, 1.2918179)
-texture_normal = ExtResource("33_2hoyd")
-texture_hover = ExtResource("34_hibcy")
-texture_click_mask = ExtResource("33_2ninr")
-script = ExtResource("34_ywnvb")
-
-[node name="Noah" type="AnimatedSprite2D" parent="Epilogue" unique_id=433650866]
-position = Vector2(1816.2336, 812.6426)
-scale = Vector2(0.98071235, 1.0799482)
+[node name="Noah" type="AnimatedSprite2D" parent="Epilogue/BNJButton" unique_id=433650866]
+position = Vector2(1816.2333, 812.6426)
+scale = Vector2(0.98071223, 1.0799481)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Noah"
 autoplay = "Noah"
 frame_progress = 0.04280295
 flip_h = true
 
-[node name="Barb" type="AnimatedSprite2D" parent="Epilogue" unique_id=1151092735]
-position = Vector2(1198.9807, 803.7612)
-scale = Vector2(0.99027175, 1.1650337)
+[node name="Barb" type="AnimatedSprite2D" parent="Epilogue/BNJButton" unique_id=1151092735]
+position = Vector2(1198.9806, 803.7612)
+scale = Vector2(0.99027157, 1.1650336)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Barb"
 autoplay = "Barb"
 
-[node name="Juniper" type="AnimatedSprite2D" parent="Epilogue" unique_id=1891324755]
-position = Vector2(754.91376, 732.71045)
-scale = Vector2(1.041042, 1.112988)
+[node name="Juniper" type="AnimatedSprite2D" parent="Epilogue/BNJButton" unique_id=1891324755]
+position = Vector2(754.9136, 732.7103)
+scale = Vector2(1.0410419, 1.1129879)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Juniper"
 autoplay = "Juniper"
 
-[node name="Dad" type="AnimatedSprite2D" parent="Epilogue" unique_id=1096229926]
-position = Vector2(2784.2993, 648.3376)
-scale = Vector2(1.0710511, 1.0804411)
+[node name="ParentButton" type="Node2D" parent="Epilogue" unique_id=1112020836]
+position = Vector2(-626.1343, 253.11813)
+scale = Vector2(1.3772926, 1.3772926)
+
+[node name="Mom and Dad" type="TextureButton" parent="Epilogue/ParentButton" unique_id=2138984301]
+offset_left = 2411.2822
+offset_top = -324.1687
+offset_right = 3461.2822
+offset_bottom = 1675.8313
+scale = Vector2(1.058782, 1.058782)
+texture_normal = ExtResource("29_ys6x5")
+texture_hover = ExtResource("30_vdb52")
+texture_click_mask = ExtResource("34_283gg")
+script = ExtResource("30_2ninr")
+
+[node name="Dad" type="AnimatedSprite2D" parent="Epilogue/ParentButton" unique_id=1096229926]
+position = Vector2(2784.2986, 648.3374)
+scale = Vector2(1.0710509, 1.0804409)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Dad"
 autoplay = "Dad"
 frame_progress = 0.8132958
 
-[node name="Mom" type="AnimatedSprite2D" parent="Epilogue" unique_id=233270605]
-position = Vector2(3148.434, 666.10046)
-scale = Vector2(0.99143654, 1.0046854)
+[node name="Mom" type="AnimatedSprite2D" parent="Epilogue/ParentButton" unique_id=233270605]
+position = Vector2(3148.4333, 666.1001)
+scale = Vector2(0.9914363, 1.0046852)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Mom"
 autoplay = "Mom"
 frame_progress = 0.2980665
 
-[node name="Dagger" type="AnimatedSprite2D" parent="Epilogue" unique_id=1301785369]
-position = Vector2(-35.52537, 528.43964)
-scale = Vector2(0.90830475, 1.0060874)
-sprite_frames = ExtResource("10_ywnvb")
-animation = &"Dagger"
-autoplay = "Dagger"
+[node name="ValButton" type="Node2D" parent="Epilogue" unique_id=1598649820]
+scale = Vector2(1.0000002, 1.0000002)
 
-[node name="Val" type="AnimatedSprite2D" parent="Epilogue" unique_id=125411696]
-position = Vector2(-497.35492, 994.70996)
-scale = Vector2(1.3513603, 1.3697029)
+[node name="ValerieButton" type="TextureButton" parent="Epilogue/ValButton" unique_id=1270935363]
+offset_left = -976.9469
+offset_top = -230.91467
+offset_right = -170.9469
+offset_bottom = 1803.0853
+scale = Vector2(1.2918179, 1.2918179)
+texture_normal = ExtResource("33_2hoyd")
+texture_hover = ExtResource("34_hibcy")
+texture_click_mask = ExtResource("33_2ninr")
+script = ExtResource("36_s53jv")
+
+[node name="Val" type="AnimatedSprite2D" parent="Epilogue/ValButton" unique_id=125411696]
+position = Vector2(-457.3888, 1105.7263)
+scale = Vector2(1.3154598, 1.3333151)
 sprite_frames = ExtResource("10_ywnvb")
 animation = &"Val"
 autoplay = "Val"
 
-[node name="ValGlasses" type="Sprite2D" parent="Epilogue" unique_id=1881782179]
-position = Vector2(-497.35492, 1012.4553)
-scale = Vector2(1.3520528, 1.4007981)
+[node name="ValGlasses" type="Sprite2D" parent="Epilogue/ValButton" unique_id=1881782179]
+position = Vector2(-457.38846, 1119.0313)
+scale = Vector2(1.316134, 1.3635844)
 texture = ExtResource("36_ys6x5")
 
 [node name="QuestionMark" type="TextureButton" parent="." unique_id=52647829]
@@ -285,8 +322,10 @@ script = ExtResource("38_ngijv")
 [connection signal="pressed" from="JuniperButton/JuniperButton" to="JuniperButton/JuniperButton" method="_on_pressed"]
 [connection signal="pressed" from="Door" to="." method="_on_door_pressed"]
 [connection signal="pressed" from="AllergyMeds" to="AllergyMeds" method="_on_pressed"]
-[connection signal="pressed" from="Epilogue/Dagger and Lady" to="Epilogue/Dagger and Lady" method="_on_pressed"]
-[connection signal="pressed" from="Epilogue/Barb, Noah, and Juniper" to="Epilogue/Barb, Noah, and Juniper" method="_on_pressed"]
-[connection signal="pressed" from="Epilogue/Mom and Dad" to="Epilogue/Mom and Dad" method="_on_pressed"]
-[connection signal="pressed" from="Epilogue/ValerieButton" to="Epilogue/ValerieButton" method="_on_pressed"]
+[connection signal="pressed" from="Epilogue/KDButton/Dagger and Lady" to="Epilogue/KDButton/Dagger and Lady" method="_on_pressed"]
+[connection signal="pressed" from="Epilogue/RoomDoor" to="." method="_on_room_door_pressed"]
+[connection signal="pressed" from="Epilogue/Door" to="." method="_on_door_pressed"]
+[connection signal="pressed" from="Epilogue/BNJButton/Barb, Noah, and Juniper" to="Epilogue/BNJButton/Barb, Noah, and Juniper" method="_on_pressed"]
+[connection signal="pressed" from="Epilogue/ParentButton/Mom and Dad" to="Epilogue/ParentButton/Mom and Dad" method="_on_pressed"]
+[connection signal="pressed" from="Epilogue/ValButton/ValerieButton" to="Epilogue/ValButton/ValerieButton" method="_on_pressed"]
 [connection signal="pressed" from="QuestionMark" to="." method="_on_question_mark_pressed"]

@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://cglm3kcct2ad3"
+path="res://.godot/imported/epilogue_ld_bitmap.png-9e41d7c9d5dd3ae5a6e2a01591812d4c.res"
+
+[deps]
+
+source_file="res://assets/People/epilogue_ld_bitmap.png"
+dest_files=["res://.godot/imported/epilogue_ld_bitmap.png-9e41d7c9d5dd3ae5a6e2a01591812d4c.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

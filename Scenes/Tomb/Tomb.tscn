@@ -6,10 +6,14 @@
 [ext_resource type="Script" uid="uid://nvorwrr6a1gh" path="res://Scenes/Tomb/lady_mac_tomb.gd" id="3_tg8e8"]
 [ext_resource type="Texture2D" uid="uid://c8p0mr4tndkhr" path="res://assets/People/Lady-MacDeath_1_Hover.png" id="4_ae0ni"]
 [ext_resource type="BitMap" uid="uid://d1uoemouek5yk" path="res://assets/People/Lady-MacDeath_1_bitmap.png" id="5_4uy4w"]
-[ext_resource type="Texture2D" uid="uid://vrefpe0mc0kf" path="res://assets/People/Lady-Knightmare_1.png" id="7_y6tjd"]
-[ext_resource type="Texture2D" uid="uid://xaevj0anadga" path="res://assets/People/Lady-Knightmare_1_Hover.png" id="8_gvqv7"]
-[ext_resource type="BitMap" uid="uid://c6h5tkfbf8ge3" path="res://assets/People/Lady-Knightmare_1_bitmap.png" id="9_lslfh"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="7_ki1ck"]
+[ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="8_8ncru"]
+[ext_resource type="Script" uid="uid://dy5rei2xhebhk" path="res://Scenes/Tomb/dagger_tomb.gd" id="9_us1m0"]
 [ext_resource type="Script" uid="uid://bf5xjo1bivts1" path="res://Scenes/Tomb/lady_knight_button.gd" id="10_4uy4w"]
+[ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="10_437x3"]
+[ext_resource type="Texture2D" uid="uid://cqper82xfrk7p" path="res://assets/People/Lady_Knightmare_1.png" id="11_ki1ck"]
+[ext_resource type="Texture2D" uid="uid://cixbb6myhumml" path="res://assets/People/Lady_Knightmare_1_Hover.png" id="12_8ncru"]
+[ext_resource type="BitMap" uid="uid://cu1o5phmw5fym" path="res://assets/People/Lady_Knightmare_1_bitmap.png" id="13_us1m0"]
 
 [node name="Tomb" type="Node2D" unique_id=1279382060]
 script = ExtResource("1_0068g")
@@ -36,17 +40,39 @@ texture_hover = ExtResource("4_ae0ni")
 texture_click_mask = ExtResource("5_4uy4w")
 script = ExtResource("3_tg8e8")
 
+[node name="DaggerButton" type="Node2D" parent="." unique_id=639430729]
+position = Vector2(-380, -21)
+scale = Vector2(0.9133562, 0.9133562)
+
+[node name="DaggerButton" type="TextureButton" parent="DaggerButton" unique_id=435283183]
+offset_left = 738.00006
+offset_top = 139.0
+offset_right = 1793.0
+offset_bottom = 2173.0
+scale = Vector2(0.2835533, 0.2835533)
+texture_normal = ExtResource("7_ki1ck")
+texture_hover = ExtResource("8_8ncru")
+script = ExtResource("9_us1m0")
+
+[node name="Blinking" type="AnimatedSprite2D" parent="DaggerButton" unique_id=329658343]
+position = Vector2(888.993, 442.9033)
+scale = Vector2(0.2799157, 0.30117354)
+sprite_frames = ExtResource("10_437x3")
+animation = &"Dagger"
+autoplay = "Dagger"
+frame_progress = 0.33197713
+
 [node name="LadyKnightButton" type="TextureButton" parent="." unique_id=2121829198]
-visible = false
 offset_left = 464.00003
 offset_top = 79.00001
 offset_right = 1271.0
 offset_bottom = 2052.0
 scale = Vector2(0.27263227, 0.27263227)
-texture_normal = ExtResource("7_y6tjd")
-texture_hover = ExtResource("8_gvqv7")
-texture_click_mask = ExtResource("9_lslfh")
+texture_normal = ExtResource("11_ki1ck")
+texture_hover = ExtResource("12_8ncru")
+texture_click_mask = ExtResource("13_us1m0")
 script = ExtResource("10_4uy4w")
 
 [connection signal="pressed" from="LadyMacButton" to="LadyMacButton" method="_on_pressed"]
+[connection signal="pressed" from="DaggerButton/DaggerButton" to="DaggerButton/DaggerButton" method="_on_pressed"]
 [connection signal="pressed" from="LadyKnightButton" to="LadyKnightButton" method="_on_pressed"]

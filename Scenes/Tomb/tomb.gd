@@ -1,6 +1,7 @@
 extends Node2D
 
-@onready var ladymac = $LadyMacButton
+@onready var ladyknight = $LadyKnightButton
+@onready var dagger = $DaggerButton
 
 var current_day: int
 
@@ -14,4 +15,5 @@ func _process(delta: float) -> void:
 	pass
 
 func update_day(day: int):
-	ladymac.visible = day in [6]
+	ladyknight.visible = day in [8] && GameState.dialogue_facts["epilogue_k_spoken"] && !GameState.dialogue_facts["k_lost_found"]
+	dagger.visible = day in [8] && GameState.dialogue_facts["epilogue_k_spoken"] && !GameState.dialogue_facts["k_lost_found"]
