@@ -111,7 +111,6 @@ func refresh_gamestate():
 	Dialogic.VAR.set_variable("cur_day", current_day)
 	print("Dialogic day = ", Dialogic.VAR.get_variable("cur_day"))
 	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
-	set_dialogic_layer()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -213,14 +212,6 @@ func reset_all_spoken_states():
 	"mr_bright": false,
 	"parents" : false
 }
-
-func set_dialogic_layer():
-	var dialogic_canvas = get_tree().root.find_child("DialogicLayout_DefaultStyle", true, false)
-	if dialogic_canvas:
-		print("Dialogic canvas layer set to 15")
-		dialogic_canvas.layer = 15
-	else:
-		print("error, no dialogic canvas found")
 
 func next_day():
 	current_day += 1

@@ -17,14 +17,7 @@ func _on_community_center_enter_pressed() -> void:
 	print("New ", ProgressionTracker.requirement_sets["8"]["parents_dialog"])
 	if GameState.current_day == 8:
 		if ProgressionTracker.is_requirement_met("8"):
-			Dialogic.VAR.set_variable("interaction", "complete")
-			Dialogic.start("res://Timelines/Loop Epilogue/Graduation_CommunityCenter.dtl") # TODO: CHANGE
-			var emitted_signal
-			while (emitted_signal != "ending_started"):
-					emitted_signal = await Dialogic.signal_event
-			get_tree().change_scene_to_file("res://Scenes/BlackScreen.tscn")
-			await Dialogic.timeline_ended
-			get_tree().change_scene_to_file("res://Scenes/Main Menu/The Game.tscn")
+			play_epilogue()
 		elif !ProgressionTracker.requirement_sets["8"]["parents_dialog"]:
 			Dialogic.VAR.set_variable("interaction", "parents_missing")
 			Dialogic.start("res://Timelines/Loop Epilogue/Graduation_CommunityCenter.dtl")
@@ -34,6 +27,16 @@ func _on_community_center_enter_pressed() -> void:
 	else:
 		get_tree().change_scene_to_file("res://Scenes/Transition Locations/Community Center.tscn")
 
+
+func play_epilogue():
+	Dialogic.signal_event.connect(_on_dialogic_signal)
+	Dialogic.VAR.set_variable("interaction", "complete")
+	Dialogic.start("res://Timelines/Loop Epilogue/Graduation_CommunityCenter.dtl")
+
+func _on_dialogic_signal(arg):
+	print("Signal sent! ",arg)
+	if arg == "game_finished":
+		get_tree().change_scene_to_file("res://Scenes/Main Menu/The Game.tscn")
 
 func _on_to_school_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/School_Outside.tscn")

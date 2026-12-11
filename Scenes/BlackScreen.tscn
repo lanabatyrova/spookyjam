@@ -2,19 +2,22 @@
 
 [ext_resource type="Texture2D" uid="uid://cp6rhej056lv5" path="res://assets/bgs/black screen.png" id="1_1vsqy"]
 
-[node name="Basement" type="Node2D" unique_id=1156537435]
+[node name="BlackScreen" type="Node2D" unique_id=1126287193]
 
-[node name="Panel" type="Panel" parent="." unique_id=1151496643]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1365606689]
+layer = 2
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=1151496643]
 offset_left = -9.1552734e-05
 offset_right = 1150.9999
 offset_bottom = 649.0
 
-[node name="Black" type="Sprite2D" parent="." unique_id=2014623844]
+[node name="Black" type="Sprite2D" parent="CanvasLayer" unique_id=2014623844]
 position = Vector2(578.5, 324.50003)
 scale = Vector2(0.6182292, 0.62685186)
 texture = ExtResource("1_1vsqy")
 
-[node name="Black2" type="Sprite2D" parent="." unique_id=942136268]
+[node name="Black2" type="Sprite2D" parent="CanvasLayer" unique_id=942136268]
 position = Vector2(578.5, 324.50003)
 scale = Vector2(0.6182292, 0.62685186)
 texture = ExtResource("1_1vsqy")
