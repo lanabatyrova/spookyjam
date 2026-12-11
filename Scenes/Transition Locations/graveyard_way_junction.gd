@@ -16,7 +16,7 @@ func _on_mine_street_pressed() -> void:
 
 
 func _on_city_road_pressed() -> void:
-	get_tree().change_scene_to_file("res://Scenes/Transition Locations/City Road.tscn")
+	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Inbetween Graveyard and Library.tscn")
 	
 
 

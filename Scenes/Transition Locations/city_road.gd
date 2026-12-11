@@ -21,7 +21,7 @@ func _on_library_enter_pressed() -> void:
 
 
 func _on_to_mine_street_pressed() -> void:
-	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Graveyard Way Junction.tscn")
+	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Inbetween Graveyard and Library.tscn")
 
 
 func _on_to_silver_street_pressed() -> void:

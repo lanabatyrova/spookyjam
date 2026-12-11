@@ -37,9 +37,14 @@ You have two hours to complete the exam.
 Once you're finished, make sure you put on your name at the top right.
 remember to show your work!
 VO: Alright, question 1.
+Question 1: A piecewise function has left branch 5x+1 for inputs below 4, and its right branch and function value both equal 21 at 4. Classify continuity at the target.
 VO: oh boy.
+[rustling pages]
+Question 9: A derivative is positive before -4, negative between -4 and 3, and positive after 3. Classify the two critical points.
 VO: uh....
-[One horrible exam later...]
+[even more rustling pages]
+Question 30: Solve dy over dx=1y with y(0)=5.
+VO: ...
 [background scene="res://Scenes/Cutscenes/Hallway_To_Scale.tscn" fade="0.0"]
 audio music "res://audio/Music/Water Prelude.mp3" [volume="-15.0"]
 join Barb (Animated) lefter [animation="Fade In" z_index="1" extra_data="show Eyes/Side"]

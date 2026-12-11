@@ -11,8 +11,9 @@ leave Valerie [animation="Fade Out" wait="true"]
 [background arg="res://Temp Assets/44036fde0f1d8e2ee343d15ee1341896--high-schools-theater-3799087699.jpg" fade="0.5"]
 join Lizzy (Half Wolf) righter [animation="Fade In"]
 join "Lady MacDeath" leftmost [animation="Fade In"]
-join Barb left [animation="Fade In"]
+join Barb left [animation="Fade In" z_index="1" extra_data="show Eyes/Side"]
 join "King Fear" midleft [animation="Fade In" mirrored="true"]
+join Foreground (King Fear Arm L 2) midleft [z_index="2"]
 update "King Fear" [animation="Bounce"]
 "King Fear": Blood will have blood!
 update "King Fear" [animation="Bounce"]
@@ -29,7 +30,7 @@ join Barb rightmost [animation="Fade In" length="0.3" mirrored="true"]
 join Lizzy midleft [animation="Fade In" length="0.3" mirrored="true"]
 join Valerie leftmost [animation="Fade In" length="0.3"]
 join Juniper righter [animation="Fade In" length="0.3" mirrored="true"]
-[background arg="res://assets/Locations/library_day.png" fade="0.3" wait="true"]
+[background arg="res://assets/Locations/Library/library chats.png" fade="0.3" wait="true"]
 update Noah [animation="Bounce"]
 Noah: So, the entire fate of the world depends on if Lizzy can pass Mr. Burke’s english final?
 update Lizzy [animation="Shake X" length="1.0"]
@@ -74,7 +75,7 @@ leave --All-- [animation="Fade Out" length="1.0"]
 [background arg="res://assets/bgs/IMG_6427.png" fade="1.0" wait="true"]
 AND THE VERMILION WOLVES TAKE ANOTHER VICTORY-
 join "King Fear" center [animation="Slide In Up" length="0.7"]
-"King Fear": King Fear\: Tonight is the day you die Springs!! Now is the winter of your discontent!
+"King Fear": Tonight is the day you die Springs!! Now is the winter of your discontent!
 join Lizzy (Animated) rightmost [animation="Slide From Right" z_index="1"]
 Lizzy: Here goes nothing
 join "Strike Ball" (Strike Ball Mini) center [animation="Slide From Right" length="0.4" wait="true" mirrored="true"]
@@ -82,9 +83,8 @@ update "King Fear" left [animation="Heartbeat" length="1.0"]
 leave "Strike Ball" [animation="Instant Out"]
 [wait time="0.5"]
 "King Fear": [aa=0.1]Urghh
-[wait time="1.3"]
-leave "King Fear" [animation="Slide Out Down" wait="true"]
-join "Lady MacDeath" leftmost
+update "King Fear" (Dead Lear) left [animation="Shake X" length="0.6" wait="true" move_time="0.2"]
+join "Lady MacDeath" leftmost [extra_data="show Eyes/Side"]
 "Lady MacDeath": My King! NOOOOO
 join Noah (Animated) midright [animation="Fade In Up" length="0.2"]
 [wait time="1.0"]

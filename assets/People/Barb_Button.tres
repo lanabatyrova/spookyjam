@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://catrtb2rt1ms2"]
+
+[ext_resource type="Texture2D" uid="uid://bbfq6nt15hygh" path="res://assets/People/Barb_1_Hover1.png" id="1_rwq2q"]
+[ext_resource type="Texture2D" uid="uid://du6riybmcnh38" path="res://assets/People/Barb_1_Hover2.png" id="2_x0ukj"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_rwq2q")
+frame_1/texture = ExtResource("2_x0ukj")
+frame_1/duration = 1.0

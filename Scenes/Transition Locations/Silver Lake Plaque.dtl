@@ -1,9 +1,21 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.0"]
 join "Strike Ball" (Silver Lake Plaque) center
-Silver Lake.
-VO: Named after the Silver family, who are secretly a long line of werewolves who defend the town against evil vampires.
-VO: and now there's none of them left.
-VO: It's up to me.
-VO: ...
+if {cur_day} == 8:
+	VO: So this whole thing was all just for television.
+	VO: The Silver family being secretly werewolves,
+	VO: mayor silver dying in my arms to kick start the plot...
+	VO: I wish I could tell him,
+	VO: that he made the only choice he could.
+	VO: that it wasn't his fault.
+	VO: or maybe he knows.
+	VO: where ever dead fictional characters go.
+	VO: ...
+	VO: maybe he's hanging out with grandpa and Noah's mom.
+else
+	VO: Silver Lake.
+	VO: Named after the Silver family, who are secretly a long line of werewolves who defend the town against evil vampires.
+	VO: and now there's none of them left.
+	VO: ...
+	VO: It's up to me.
 [background fade="0.0"]
 leave --All--

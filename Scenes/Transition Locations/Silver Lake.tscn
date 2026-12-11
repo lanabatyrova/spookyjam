@@ -1,18 +1,295 @@
 [gd_scene format=3 uid="uid://bx3wpsn6sb02b"]
 
-[ext_resource type="Texture2D" uid="uid://cph4ucvaocv6v" path="res://assets/Locations/Temp/Silver Lake View.png" id="1_72ffr"]
 [ext_resource type="Script" uid="uid://duq2c8mhhewgn" path="res://Scenes/Transition Locations/silver_lake.gd" id="1_ucvaf"]
 [ext_resource type="Texture2D" uid="uid://dcafcom1fygfx" path="res://assets/Locations/Temp/Silver Lake Plaque.png" id="2_ajmof"]
+[ext_resource type="Texture2D" uid="uid://cevfg7ykhd3mb" path="res://assets/Locations/Lake/Lake_View_Day.png" id="2_cjb5r"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="3_cnwi2"]
 [ext_resource type="Texture2D" uid="uid://c6aoptychxp35" path="res://assets/Locations/Temp/Silver Lake Plaque Hover.png" id="3_ucvaf"]
+[ext_resource type="Texture2D" uid="uid://b7v1f8tsmi068" path="res://assets/Locations/Lake/Lake_View_Day_Foreground.png" id="3_vu0d5"]
+[ext_resource type="Texture2D" uid="uid://oabntokw3s24" path="res://assets/Locations/Lake/clouds.png" id="4_twqb7"]
+[ext_resource type="Texture2D" uid="uid://22o0vrudjuuh" path="res://assets/Locations/Lake/Lake_View_Night.png" id="8_twqb7"]
+[ext_resource type="Texture2D" uid="uid://bti2aphr2csjt" path="res://assets/Locations/Lake/Lake_View_Night_Foreground.png" id="9_qaphe"]
+[ext_resource type="Texture2D" uid="uid://byj0cetrlordw" path="res://assets/Locations/Lake/Lake_View_LakeStars1.png" id="9_vosl3"]
+[ext_resource type="Texture2D" uid="uid://cl46tbv1i0hcl" path="res://assets/Locations/Lake/Lake_View_Stars1.png" id="10_5802e"]
+[ext_resource type="Texture2D" uid="uid://c2ncdpg50t11b" path="res://assets/Locations/Lake/Lake_View_LakeStars2.png" id="10_odhbl"]
+[ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="11_414c4"]
+[ext_resource type="Texture2D" uid="uid://b5856f5jvj6ub" path="res://assets/Locations/Lake/Lake_View_Day_Epilogue.png" id="11_rsjwd"]
+[ext_resource type="Texture2D" uid="uid://cxld64q0prduj" path="res://assets/Locations/Lake/Lake_View_Stars2.png" id="11_vosl3"]
+[ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="12_rsjwd"]
+[ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="13_rjb8q"]
+[ext_resource type="Texture2D" uid="uid://d4djxhc461vt4" path="res://assets/effects/rain_4.png" id="14_jxnba"]
+[ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="15_qir5c"]
+[ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="16_u4n11"]
+[ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="17_0588c"]
+
+[sub_resource type="Animation" id="Animation_qaphe"]
+resource_name = "Clouds"
+length = 6.0333333
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Clouds2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 6.0333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-71.74243, 0), Vector2(-3141.3025, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Clouds3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 6.0333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(2911.8696, 0), Vector2(-71.742676, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fbd7c"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(271.56592, -387.7744)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Clouds2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-71.74243, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Clouds3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-71.742676, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5802e"]
+_data = {
+&"Clouds": SubResource("Animation_qaphe"),
+&"RESET": SubResource("Animation_fbd7c")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("10_5802e")
+}, {
+"duration": 2.0,
+"texture": ExtResource("11_vosl3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("9_vosl3")
+}, {
+"duration": 2.0,
+"texture": ExtResource("10_odhbl")
+}],
+"loop": 1,
+"name": &"reflection",
+"speed": 1.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oogej"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_414c4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rsjwd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_rjb8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_jxnba")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yhtb7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_qir5c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_u4n11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0588c")
+}],
+"loop": 1,
+"name": &"drops",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_414c4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rsjwd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_rjb8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_jxnba")
+}],
+"loop": 1,
+"name": &"rain",
+"speed": 5.0
+}]
 
 [node name="Node2D" type="Node2D" unique_id=1405551933]
 script = ExtResource("1_ucvaf")
 
-[node name="SilverLakeView" type="Sprite2D" parent="." unique_id=579986350]
+[node name="LakeView" type="Sprite2D" parent="." unique_id=579986350]
 position = Vector2(581.00006, 317)
 scale = Vector2(0.6186342, 0.6240741)
-texture = ExtResource("1_72ffr")
+texture = ExtResource("2_cjb5r")
+
+[node name="Node2D" type="Node2D" parent="LakeView" unique_id=220888835]
+position = Vector2(271.56592, -387.7744)
+scale = Vector2(0.7538656, 0.75386566)
+
+[node name="Clouds2" type="Sprite2D" parent="LakeView/Node2D" unique_id=1782615166]
+position = Vector2(-71.74243, 0)
+texture = ExtResource("4_twqb7")
+
+[node name="Clouds3" type="Sprite2D" parent="LakeView/Node2D" unique_id=529985132]
+position = Vector2(-71.742676, 0)
+texture = ExtResource("4_twqb7")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="LakeView/Node2D" unique_id=1282316692]
+libraries/ = SubResource("AnimationLibrary_5802e")
+autoplay = &"Clouds"
+speed_scale = 0.02
+
+[node name="LakeView2" type="Sprite2D" parent="LakeView" unique_id=1208572586]
+scale = Vector2(0.99999994, 1)
+texture = ExtResource("3_vu0d5")
+
+[node name="LakeViewNight" type="Sprite2D" parent="." unique_id=818965824]
+visible = false
+position = Vector2(581.00006, 317)
+scale = Vector2(0.6186342, 0.6240741)
+texture = ExtResource("8_twqb7")
+
+[node name="Node2D" type="Node2D" parent="LakeViewNight" unique_id=240978725]
+position = Vector2(271.56586, -387.7744)
+scale = Vector2(0.7538656, 0.75386566)
+
+[node name="LakeView2" type="Sprite2D" parent="LakeViewNight" unique_id=369095950]
+scale = Vector2(0.99999994, 1)
+texture = ExtResource("9_qaphe")
+
+[node name="STARS" type="AnimatedSprite2D" parent="LakeViewNight" unique_id=84344332]
+scale = Vector2(0.99999994, 1)
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+autoplay = "default"
+frame = 1
+frame_progress = 0.07678368
+
+[node name="LAKE" type="AnimatedSprite2D" parent="LakeViewNight" unique_id=600371320]
+scale = Vector2(0.99999994, 1)
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"reflection"
+autoplay = "reflection"
+frame = 1
+frame_progress = 0.3453244
+
+[node name="Epilogue" type="Node2D" parent="." unique_id=1240898909]
+
+[node name="LakeView" type="Sprite2D" parent="Epilogue" unique_id=1888207358]
+position = Vector2(581.00006, 317)
+scale = Vector2(0.6186342, 0.6240741)
+texture = ExtResource("11_rsjwd")
+
+[node name="Node2D" type="Node2D" parent="Epilogue/LakeView" unique_id=349643597]
+position = Vector2(271.56592, -387.7744)
+scale = Vector2(0.7538656, 0.75386566)
+
+[node name="Rain2" type="AnimatedSprite2D" parent="Epilogue" unique_id=47211658]
+position = Vector2(614, 140)
+scale = Vector2(0.32930633, 0.32930633)
+sprite_frames = SubResource("SpriteFrames_oogej")
+autoplay = "default"
+flip_h = true
+flip_v = true
+
+[node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=1396165314]
+position = Vector2(530, 204)
+scale = Vector2(0.42018038, 0.42018038)
+sprite_frames = SubResource("SpriteFrames_oogej")
+autoplay = "default"
+
+[node name="Drops" type="AnimatedSprite2D" parent="Epilogue" unique_id=693036169]
+position = Vector2(582, 293)
+rotation = -0.00789056
+scale = Vector2(0.3138653, 0.23615132)
+sprite_frames = SubResource("SpriteFrames_yhtb7")
+animation = &"drops"
+autoplay = "drops"
+
+[node name="LakeView2" type="Sprite2D" parent="Epilogue" unique_id=655899322]
+position = Vector2(581.00006, 317)
+scale = Vector2(0.61863416, 0.6240741)
+texture = ExtResource("3_vu0d5")
+
+[node name="Drops2" type="AnimatedSprite2D" parent="Epilogue" unique_id=1332293164]
+position = Vector2(585, 574)
+rotation = -0.00789056
+scale = Vector2(0.363717, 0.15751842)
+sprite_frames = SubResource("SpriteFrames_yhtb7")
+animation = &"drops"
+autoplay = "drops"
 
 [node name="To Mine Street" type="TextureButton" parent="." unique_id=869470281]
 offset_top = 556.0

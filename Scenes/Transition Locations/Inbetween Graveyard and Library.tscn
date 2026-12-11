@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://vhx8nset0gsk"]
+
+[ext_resource type="Script" uid="uid://t8pcpl234j3b" path="res://Scenes/Transition Locations/inbetween_graveyard_and_library.gd" id="1_m0gv6"]
+[ext_resource type="Texture2D" uid="uid://d1642dek4lcml" path="res://assets/Locations/Main-Silver.png" id="2_wa1gx"]
+[ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="3_ef241"]
+[ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="4_3t6sk"]
+
+[node name="Node2D" type="Node2D" unique_id=1834525153]
+script = ExtResource("1_m0gv6")
+
+[node name="MainSilver" type="Sprite2D" parent="." unique_id=865617345]
+position = Vector2(570.00006, 324)
+scale = Vector2(0.6280927, 0.68390816)
+texture = ExtResource("2_wa1gx")
+
+[node name="MainSilverNight" type="Sprite2D" parent="." unique_id=146407363]
+position = Vector2(570.00006, 324)
+scale = Vector2(0.6280927, 0.68390816)
+texture = ExtResource("2_wa1gx")
+
+[node name="MainStreet" type="TextureButton" parent="." unique_id=1201312863]
+offset_left = 1522.0002
+offset_top = 371.00003
+offset_right = 3522.0002
+offset_bottom = 844.0
+rotation = 3.1343668
+scale = Vector2(0.3694945, 0.22858483)
+texture_hover = ExtResource("3_ef241")
+
+[node name="To Silver" type="TextureButton" parent="." unique_id=894841553]
+offset_left = -80.999954
+offset_top = 483.99997
+offset_right = 1919.0
+offset_bottom = 1055.0
+scale = Vector2(0.67814404, 0.28313103)
+texture_hover = ExtResource("4_3t6sk")
+
+[connection signal="pressed" from="MainStreet" to="." method="_on_main_street_pressed"]
+[connection signal="pressed" from="To Silver" to="." method="_on_to_silver_pressed"]
