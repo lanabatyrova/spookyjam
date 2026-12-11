@@ -61,6 +61,7 @@ directories/dch_directory={
 "etc": "res://Characters/etc.dch"
 }
 directories/dtl_directory={
+"Bed": "res://Scenes/Lizzy's Room/Bed.dtl",
 "CommunityCenter_1": "res://Timelines/Loop 1/CommunityCenter_1.dtl",
 "Credits": "res://Timelines/Loop Epilogue/Credits.dtl",
 "Grad Poster": "res://Scenes/Transition Locations/Grad Poster.dtl",

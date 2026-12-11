@@ -31,6 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://vx8npm5qfrky" path="res://sprites/Juniper/Face/Juniper mouth smile.png" id="13_eo6xe"]
 [ext_resource type="Texture2D" uid="uid://deh5ffh35dp7t" path="res://sprites/Juniper/Face/Juniper mouth pursed.png" id="14_r5ono"]
 [ext_resource type="Texture2D" uid="uid://sd6bbbbvv5mc" path="res://sprites/Juniper/Face/Juniper brows default.png" id="15_6l2ou"]
+[ext_resource type="Texture2D" uid="uid://diko51o7nwr6n" path="res://sprites/Juniper/Arms/Juniper arm letter.png" id="16_o2xxf"]
 [ext_resource type="Texture2D" uid="uid://dc7olufod3jhv" path="res://sprites/Juniper/Face/Juniper brows up.png" id="16_plvp6"]
 [ext_resource type="Texture2D" uid="uid://ci6p7r5xcpbaj" path="res://sprites/Juniper/Face/Juniper brows confused.png" id="17_p5cq4"]
 [ext_resource type="Texture2D" uid="uid://dj5jjbilueoce" path="res://sprites/Juniper/Face/Juniper brows concerned.png" id="18_shs6g"]
@@ -244,6 +245,10 @@ texture = ExtResource("9_shs6g")
 
 [node name="3" type="Sprite2D" parent="Arms_L" unique_id=865655662]
 texture = ExtResource("10_rt3dn")
+
+[node name="letter" type="Sprite2D" parent="Arms_L" unique_id=1727996717]
+visible = false
+texture = ExtResource("16_o2xxf")
 
 [node name="Arms_crossed" type="Sprite2D" parent="." unique_id=1382518488]
 visible = false

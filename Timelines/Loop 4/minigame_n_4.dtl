@@ -1,8 +1,8 @@
 do GameState.start_minigame()
 [background arg="res://assets/Minigame/minigame_bg.png" fade="1.0" transition="Push Up"]
-audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
+join MGBG center [extra_data="show N" animation="Fade In" length="1.0" z_index="-8"]
 join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="-5"]
-join MGBG center [extra_data="show N" animation="Fade In" length="0.3" z_index="-8"]
+audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
 join Noah (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" z_index="-6" extra_data="show Eyes/Side"]
 join Item (Machine) center [animation="Fade In" z_index="-7"]
 
@@ -93,22 +93,27 @@ else:
 set {is_success} = false
 if {strikes_number} < 3.0:
 	jump Journal Select
-leave Minigame [animation="Fade Out" length="1.0"]
-update Noah left [move_time="0.5"]
+leave MGBG [animation="Fade Out" length="1.5"]
+leave Minigame [animation="Fade Out" length="1.5"]
+[background arg="res://assets/Locations/basement boilerroom.png" fade="1.5" wait="true"]
 audio music - [fade="4.0"]
+join Noah left
 Noah: i guess I have no choice but to believe you.
-join Lizzy right [animation="Slide From Right"]
+join Lizzy right [animation="Slide From Right" extra_data="show Eyes/Side"]
 Lizzy: you say that like you totally weren't on board before
 Noah: oh, yeah, I am soo psyched this is happening.
 Noah: Thanks for the save with Kenzie. That would've been bad.
 Lizzy: no problem.
 Noah: So what's your plan now?
-Lizzy: Not sure. Valerie and Barb already know everything, we've been meeting up at the library.
-Noah: They're "in the loop", you could say.
-Noah: Also no fair! Why am I like almost the last one to find out?
-Lizzy: Not my fault you were so hard to convince!
-Lizzy: Anyway, you should probably join them when you get the chance.
-Lizzy: I'm hoping to talk to Juniper about this soon, but she's been really slippery.
+Lizzy: Not sure.
+Lizzy: Valerie and Barb already know everything, we've been meeting up at the library.
+Noah: They're "in the loop", haha.
+Noah: Also what gives!
+Noah: Why am I like almost the last one to find out?
+Lizzy: It's not my fault you were so hard to convince.
+Noah: I am a rascal.
+Lizzy: You should probably join them when you get the chance.
+Lizzy: I'm hoping to "loop in" Juniper soon, but she's been really slippery.
 Noah: Aye aye, captain!
 Noah: Let me just hide this thing somewhere else first, since apparently the basement is the school's new hot tourist destination.
 Noah: i can't really blame them.

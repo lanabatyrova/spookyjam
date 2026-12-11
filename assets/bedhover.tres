@@ -1,0 +1,10 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://cx8o70egjchsl"]
+
+[ext_resource type="Texture2D" uid="uid://b5u2fuwioto5o" path="res://assets/bed_hover1.png" id="1_iyo8s"]
+[ext_resource type="Texture2D" uid="uid://ce08202nlmogq" path="res://assets/bed_hover2.png" id="2_g37yc"]
+
+[resource]
+frames = 2
+frame_0/texture = ExtResource("1_iyo8s")
+frame_1/texture = ExtResource("2_g37yc")
+frame_1/duration = 1.0

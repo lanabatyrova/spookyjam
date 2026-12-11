@@ -7,3 +7,11 @@ do GameState.reach_midpoint()
 do SaveManager.auto_save()
 [wait time="4.0"]
 [background fade="5.0" wait="true"]
+
+VO: I could try and catch Juniper before the day resets,
+VO:but  it might also be good to figure out what Lady MacDeath's next move is.
+VO: Dagger would probably know.
+VO: he usually hangs out in the graveyard by now.
+VO: ...
+VO: ugh.
+VO: this is a lot to keep track of.

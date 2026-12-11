@@ -24,9 +24,10 @@ Juniper: well,
 Juniper: other than you guys knowing about it,
 Juniper: the rain is new.
 Barb: Great.
+update Barb [extra_data="show Eyes/Roll"]
 Barb: It just had to rain on the day where if my clothes get wet they're ruined,
 Barb: on the most important night of our lives.
-update Barb [mirrored="true"]
+update Barb [mirrored="true" extra_data="hide Eyes/Roll"]
 Barb: and before any of you goes to argue against me again,
 Barb: this may be the last night we ever experience,
 Barb: ever.
@@ -37,17 +38,20 @@ update Noah [mirrored="true"]
 Noah: I never thought I'd say this.
 Noah: you're right, Barb.
 Noah: it is the most important night of our lives.
+update Barb [extra_data="hide Eyes/Side"]
 Barb: So you better not do anything to ruin it, okay?
 Noah: I pinky promise.
 Barb: you're totally crossing your fingers right now.
 Noah: no i'm not.
+update Barb [extra_data="show Eyes/Side"]
 Lizzy: it's nice to see everything back to normal.
 Lizzy: well, not normal, normal,
 Lizzy: considering,
 Lizzy: but familiar.
 Juniper: Yeah.
 Juniper: I've missed you guys.
-Barb: Lizzy, I've got to go fix my dress now.
+Barb: okay, nice chat.
+Barb: Lizzy.
 Lizzy: yeah?
 Barb: I need your sewing kit.
 Lizzy: oh, right.
@@ -55,11 +59,12 @@ join "Strike Ball" (Sewing Kit) right
 Lizzy: here you go.
 do GameState.give_away_item("sewing_kit")
 update "Strike Ball" center [move_time="0.8"]
+[wait time="0.5"]
+leave "Strike Ball"
+update Barb [extra_data="hide ArmR/1, show ArmR/Sewing"]
 Lizzy: don't lose it.
 Barb: who do you take me for?
-Barb: see you all at graduation.
 leave Barb
-leave "Strike Ball"
 Noah: okay, now that Barb's gone...
 Noah: Lizzy—
 Lizzy: let me guess.
@@ -69,33 +74,44 @@ Lizzy: Sure, knock yourself out.
 join "Strike Ball" (Belt) right
 do GameState.give_away_item("belt")
 update "Strike Ball" midleft [move_time="0.5"]
+[wait time="0.5"]
+leave "Strike Ball"
+update Noah [extra_data="show ArmL/Belt, hide ArmL/Down"]
 Noah: Yippee!
+join "Strike Ball" (Meds) right
 Lizzy: and also take your allergy meds.
+update "Strike Ball" midleft [move_time="0.5"]
+[wait time="0.5"]
 do GameState.give_away_item("allergy_meds")
+leave "Strike Ball"
+update Noah [extra_data="show ArmR/Meds, hide ArmR/Down"]
 Noah: oh man, I totally forgot about that.
 Noah: thanks dude!
 Noah: get ready for the best night ever!!!
 leave Noah
-leave "Strike Ball"
 update Juniper midleft [move_time="1.1"]
 Lizzy: well,
 Lizzy: since I'm emptying my pockets now,
-join "Strike Ball" (Letter Closed Hold) right
+join "Strike Ball" (Letter_Epilogue) right
 Lizzy: do you want your letter?
 Juniper: sure.
 update "Strike Ball" midleft [move_time="0.5"]
-Juniper: I still don't know how you managed to find it.
+[wait time="0.5"]
 leave "Strike Ball"
+update Juniper [extra_data="hide Arms_L/3, show Arms_L/letter"]
+Juniper: I still don't know how you managed to find it.
 do GameState.give_away_item("acceptance_letter")
 Lizzy: it was just on the ground.
 Juniper: I must've dropped it.
+update Juniper [extra_data="show Arms_L/3, hide Arms_L/letter"]
 Lizzy: I know you probably still think that after tonight the world is going to cease existing,
+Lizzy: and honestly, maybe I'm thinking that a little bit too,
 Lizzy: but on the off chance that it doesn't,
 Lizzy: i think you should go to Emmerdale.
 Juniper: I'll consider it.
 Lizzy: you better mean that.
 Juniper: I do.
-Juniper: after twenty-six years of doing the same highschool classes over and over again,
+Juniper: after doing the same highschool classes over and over again,
 Juniper: I'm warming up to the idea of post secondary education.
 
 set {current_decision} = GameState.spoken_today["parents"]
@@ -109,6 +125,6 @@ else:
 	Lizzy: I think my mom and dad are ready to go now.
 	Juniper: Let's go.
 	Juniper: maybe we can beat Barb and Noah if we run fast enough.
-do ProgressionTracker.complete_requirement("8","jbn_dialog")
+do ProgressionTracker.complete_requirement("8", "jbn_dialog")
 leave --All-- [animation="Fade Out Down"]
 [background arg="#000000ff" fade="1.0" wait="true"]

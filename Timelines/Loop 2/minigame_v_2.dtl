@@ -1,9 +1,9 @@
 do GameState.start_minigame()
-[background arg="res://assets/Minigame/minigame_bg.png" fade="1.0" transition="Push Up"]
+[background arg="res://assets/Minigame/minigame_bg.png" fade="0.7" transition="Simple Fade" wait="true"]
+join MGBG center [animation="Slide In Up" length="1.0" extra_data="show V"]
+join Minigame (Strike0) center [animation="Slide In Up" length="1.0" wait="true" z_index="2"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
-join Minigame (Strike0) center [animation="Slide In Up" length="1.3" z_index="2"]
-join MGBG center [extra_data="show V" animation="Fade In" length="0.3" z_index="0"]
-join Valerie (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0"]
+join Valerie (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" z_index="1"]
 [wait time="1.5"]
 Lizzy: I have proof!
 Valerie: Alright then.
@@ -51,17 +51,20 @@ if {is_success} == true:
 else:
 	Valerie: What does this have to do with your time loop theory?
 	Lizzy: Nothing, just wanted to show you.
-	Valerie: ...
-	[V.O] I'll have to try something else.
+	Valerie: Curosity should be nurtured,
+	Valerie: I suppose...
+	VO: I'll have to try something else.
 set {is_success} = false
 if {strikes_number} < 3.0:
 	jump Journal Select
-leave Minigame [animation="Fade Out" length="1.0"]
-update Valerie left [move_time="0.5"]
+leave MGBG [animation="Fade Out" length="1.5"]
+leave Minigame [animation="Fade Out" length="1.5"]
+[background arg="res://assets/Locations/Library/library_to_scale.png" fade="1.5" wait="true"]
 audio music - [fade="4.0"]
+join Valerie left
 Valerie: A time loop?
 Valerie: Now this is troubling...
-join Lizzy right [animation="Slide From Right"]
+join Lizzy right [animation="Slide From Right" extra_data="show Eyes/Side"]
 Lizzy: This is what I've been dealing with.
 Valerie: Well, I'm sure we can figure this out together.
 Lizzy: Thank god! I really didn't want to do this alone.

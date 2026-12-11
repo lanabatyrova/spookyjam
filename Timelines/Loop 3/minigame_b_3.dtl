@@ -1,9 +1,9 @@
 do GameState.start_minigame()
-[background arg="res://assets/Minigame/minigame_bg.png" fade="1.0" transition="Push Up"]
+[background arg="res://assets/Minigame/minigame_bg.png" fade="0.7" transition="Simple Fade" wait="true"]
+join MGBG center [animation="Slide In Up" length="1.0" extra_data="show B"]
+join Minigame (Strike0) center [animation="Slide In Up" length="1.0" wait="true" z_index="2"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
-join Minigame (Strike0) center [animation="Slide In Up" length="1.3" z_index="2"]
-join MGBG center [extra_data="show B" animation="Fade In" length="0.3" z_index="0"]
-join Barb (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0"]
+join Barb (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" z_index="1"]
 Lizzy: I have proof!
 Barb: This is going to be good.
 label Journal Select
@@ -19,6 +19,7 @@ if {is_success} == true:
 		Barb: I haven't told anyone that yet.
 		Lizzy: You want to be a movie monster.
 		Barb: Okay... that's a bit specific...
+		...
 	elif {current_item} == "sewing_kit":
 		Lizzy: I brought this with me to fix your dress.
 		Barb: There's nothing wrong with my dress. It's perfect.
@@ -27,13 +28,16 @@ if {is_success} == true:
 		Barb: Um, that's a bit rude.
 		Lizzy: The allowance is all messed up, but I bet you one million dollars that with a few self adjustments your dress will fit like a glove.
 		Lizzy: Which is why I'm giving you this.
-		Barb: ...
+		update Barb [extra_data="hide ArmR/1, show ArmR/Sewing"]
+		...
 		Lizzy: Use the floppy ruler—
 		Barb: I know how to use a sewing kit, okay? Stop hovering.
-		Barb: ...
+		...
 		Barb: What the... You're right. It's off by a few inches.
 		Barb: I gave them specific measurements.
 		Barb: What the hell?!
+		update Barb [extra_data="show ArmR/1, hide ArmR/Sewing"]
+		...
 	elif {current_item} == "b_camp_story":
 		Lizzy: You got lost in the woods for three days at Little Oaks Summer Camp when you were six.
 		Barb: What-
@@ -45,10 +49,13 @@ if {is_success} == true:
 		Lizzy: You ate a pinecone and a poisonous bug.
 		Lizzy: All to show up that bitch from cabin five.
 		Lizzy: Your words, not mine.
-		Barb: ...
+		update Barb [extra_data="show Eyes/Side"]
+		...
 		Barb: She was a bitch.
+		update Barb [extra_data="hide Eyes/Side"]
+		...
 	set {strikes_number} += 1.0
-	join "Strike Ball" leftmost [animation="Zoom In" length="9.0"]
+	join "Strike Ball" leftmost [animation="Zoom In" length="9.0" z_index="3"]
 	leave "Strike Ball" [animation="Slide To Right" length="1.1" wait="true"]
 	if {strikes_number} == 1.0:
 		update Minigame (Strike1)
@@ -64,10 +71,11 @@ else:
 set {is_success} = false
 if {strikes_number} < 3.0:
 	jump Journal Select
-leave Minigame [animation="Fade Out" length="1.0"]
-[background arg="res://assets/Locations/Girls_Bathroom.png" fade="0.0"]
+leave MGBG [animation="Fade Out" length="1.5"]
+leave Minigame [animation="Fade Out" length="1.5"]
+[background arg="res://assets/Locations/Girls_Bathroom.png" fade="1.5" wait="true"]
+audio music - [fade="4.0"]
 join Barb (Close Up) left [extra_data="show Eyes/Side"]
-audio music - [fade="4.0" volume="-1.0"]
 Barb: A time loop?
 Barb: Figures.
 Barb: There always has to be something weird happening.

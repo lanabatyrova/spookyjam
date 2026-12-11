@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c5vqucqy4cqe8" path="res://sprites/Noah/Noah_Default_1.png" id="2_jnfwn"]
 [ext_resource type="Texture2D" uid="uid://bd7nyxvrqwhve" path="res://sprites/Noah/Noah_Default_Blinking.png" id="3_0w2nv"]
 [ext_resource type="SpriteFrames" uid="uid://cam2xgmhnyfre" path="res://Characters/Layered Portraits/new_sprite_frames.tres" id="3_h8l3m"]
+[ext_resource type="Texture2D" uid="uid://w7asbhn3mevh" path="res://sprites/Noah/Arms/noah arm meds.png" id="5_a5j1u"]
 [ext_resource type="Texture2D" uid="uid://bsut0grow71rx" path="res://sprites/Noah/Face/noah eyes closed.png" id="5_bxq6k"]
 [ext_resource type="Texture2D" uid="uid://dga7h0ptwulkx" path="res://sprites/Noah/Noah_Legs.png" id="5_uqf8y"]
 [ext_resource type="Texture2D" uid="uid://bpf4ldiil8w6f" path="res://sprites/Barb/Barb_Walking.png" id="6_pxkp5"]
@@ -45,6 +46,7 @@
 [ext_resource type="Texture2D" uid="uid://dor50mb87ijh4" path="res://sprites/Noah/Face/noah mouth talking pursed 2.png" id="35_1m6rw"]
 [ext_resource type="Texture2D" uid="uid://bkfut8wqrekfv" path="res://sprites/Noah/Face/noah mouth talking pursed.png" id="35_ku8dx"]
 [ext_resource type="Texture2D" uid="uid://dfx085kxgvefk" path="res://sprites/Extras/Graduation/Noah graduation gown.png" id="37_4hom0"]
+[ext_resource type="Texture2D" uid="uid://bidsm33vxt3eo" path="res://sprites/Noah/Arms/noah arm belt.png" id="41_sdsmo"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xbwwy"]
 animations = [{
@@ -185,6 +187,10 @@ texture = ExtResource("7_xlmjx")
 visible = false
 texture = ExtResource("8_48ae4")
 
+[node name="Meds" type="Sprite2D" parent="ArmR" unique_id=424948183]
+visible = false
+texture = ExtResource("5_a5j1u")
+
 [node name="Body" type="Node2D" parent="." unique_id=239251551]
 
 [node name="Legs" type="Sprite2D" parent="Body" unique_id=279363368]
@@ -305,6 +311,10 @@ texture = ExtResource("14_n4jfr")
 [node name="Pointing" type="Sprite2D" parent="ArmL" unique_id=58194330]
 visible = false
 texture = ExtResource("17_n4jfr")
+
+[node name="Belt" type="Sprite2D" parent="ArmL" unique_id=702186680]
+visible = false
+texture = ExtResource("41_sdsmo")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=910375175]
 sprite_frames = SubResource("SpriteFrames_vgl7g")

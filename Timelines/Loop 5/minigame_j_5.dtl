@@ -1,12 +1,10 @@
 do GameState.start_minigame()
-[background arg="res://assets/Minigame/minigame_bg.png" fade="1.0" transition="Push Up"]
+[background arg="res://assets/Minigame/minigame_bg.png" fade="0.7" transition="Simple Fade" wait="true"]
+join MGBG center [animation="Slide In Up" length="1.0" extra_data="show J1"]
+join Minigame (Strike0) center [animation="Slide In Up" length="1.0" wait="true" z_index="2"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
-join Minigame (Strike0) center [animation="Slide In Up" length="1.3" z_index="2"]
-join MGBG center [extra_data="show J1" animation="Fade In" length="0.3" z_index="0"]
 join Juniper (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" extra_data="show Mouth/Unamused, hide Mouth/Default, show Brows/Concerned, hide Brows/Default" z_index="1"]
-
-
-[wait time="0.5"]
+[wait time="1.5"]
 Lizzy: I know it sounds crazy, but trust me.
 Lizzy: I can prove it.
 ...
@@ -54,7 +52,7 @@ if {is_success} == true:
 		Juniper: Nothing is wrong.
 	
 	set {strikes_number} += 1.0
-	join "Strike Ball" leftmost [animation="Zoom In" length="9.0"]
+	join "Strike Ball" leftmost [animation="Zoom In" length="9.0" z_index="3"]
 	leave "Strike Ball" [animation="Slide To Right" length="1.1" wait="true"]
 	if {strikes_number} == 1.0:
 		update Minigame (Strike1)
@@ -72,9 +70,12 @@ else:
 set {is_success} = false
 if {strikes_number} < 3.0:
 	jump Journal Select
-leave Minigame [animation="Fade Out" length="1.0"]
-update Juniper left [move_time="0.5"]
+
+leave MGBG [animation="Fade Out" length="1.5"]
+leave Minigame [animation="Fade Out" length="1.5"]
+[background arg="res://assets/Locations/street night cropped.png" fade="1.5" wait="true"]
 audio music - [fade="4.0"]
+
 do GameState.end_minigame()
 do GameState.learn_dialogue_fact("juniper_minigame_5_done")
 Juniper: Enough!
