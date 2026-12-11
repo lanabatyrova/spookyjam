@@ -49,3 +49,7 @@ func _on_to_school_pressed() -> void:
 
 func _on_to_silver_street_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Park Ave.tscn")
+
+
+func _on_gradsign_pressed() -> void:
+	pass # Replace with function body.

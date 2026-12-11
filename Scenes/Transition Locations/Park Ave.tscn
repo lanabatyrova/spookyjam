@@ -2,10 +2,71 @@
 
 [ext_resource type="Script" uid="uid://cxphkd60srut8" path="res://Scenes/Transition Locations/park_ave.gd" id="1_x22wb"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="2_tf0af"]
-[ext_resource type="Texture2D" uid="uid://u8q8i0gub1n6" path="res://assets/Locations/Temp/Park Ave Flipped.png" id="2_x22wb"]
+[ext_resource type="Texture2D" uid="uid://dyshf065acwh4" path="res://assets/Locations/Temp/Park Ave Day.png" id="2_x22wb"]
+[ext_resource type="Texture2D" uid="uid://d3kprl0s0vmb2" path="res://assets/Locations/Temp/Park Ave Night.png" id="3_kauvm"]
 [ext_resource type="Texture2D" uid="uid://2x63vul124dm" path="res://assets/Locations/Hover Doors/Arrow 2.png" id="3_vcnlk"]
-[ext_resource type="Texture2D" uid="uid://cc5hd7sx0ovsf" path="res://assets/Locations/Hover Doors/Graveyard Sign.png" id="4_rbp3f"]
 [ext_resource type="Texture2D" uid="uid://bpvydh0xrh76t" path="res://assets/Locations/Hover Doors/Park Ave and Silver Street Flipped.png" id="6_kauvm"]
+[ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="7_0vqe0"]
+[ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="8_sqopi"]
+[ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="9_vy8m2"]
+[ext_resource type="Texture2D" uid="uid://d4djxhc461vt4" path="res://assets/effects/rain_4.png" id="10_5pj0m"]
+[ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="11_x03lj"]
+[ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="12_rtlp6"]
+[ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="13_27cvc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_slpwr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_0vqe0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sqopi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vy8m2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5pj0m")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g0w06"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_x03lj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rtlp6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_27cvc")
+}],
+"loop": 1,
+"name": &"drops",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_0vqe0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sqopi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vy8m2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5pj0m")
+}],
+"loop": 1,
+"name": &"rain",
+"speed": 5.0
+}]
 
 [node name="Node2D" type="Node2D" unique_id=891295357]
 script = ExtResource("1_x22wb")
@@ -14,6 +75,17 @@ script = ExtResource("1_x22wb")
 position = Vector2(594.00006, 331)
 scale = Vector2(0.9, 0.9)
 texture = ExtResource("2_x22wb")
+
+[node name="ParkAveNight" type="Sprite2D" parent="." unique_id=1589162566]
+visible = false
+position = Vector2(594.00006, 331)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("3_kauvm")
+
+[node name="ParkAveAndSilverStreet" type="Sprite2D" parent="." unique_id=1884128794]
+position = Vector2(656.99994, 246)
+scale = Vector2(0.094184235, 0.11255612)
+texture = ExtResource("6_kauvm")
 
 [node name="To Graveyard Way" type="TextureButton" parent="." unique_id=985672737]
 offset_left = 625.0
@@ -24,32 +96,47 @@ scale = Vector2(0.16898811, -0.0976263)
 texture_hover = ExtResource("2_tf0af")
 
 [node name="To Silver Street" type="TextureButton" parent="." unique_id=1396591311]
-offset_left = 144.00002
-offset_top = 412.99997
-offset_right = 2144.0
-offset_bottom = 984.0
-rotation = 0.13551064
-scale = Vector2(0.51529825, 0.3005056)
+offset_left = -12.000004
+offset_top = 466.0
+offset_right = 1988.0
+offset_bottom = 1037.0
+rotation = -0.014087483
+scale = Vector2(0.5913727, 0.36105552)
 texture_hover = ExtResource("2_tf0af")
 
 [node name="To School Road" type="TextureButton" parent="." unique_id=171172686]
-offset_left = 197.00006
-offset_top = 299.0
-offset_right = 2197.0
-offset_bottom = 1853.0
+offset_left = 246.00002
+offset_top = 326.0
+offset_right = 2246.0
+offset_bottom = 1880.0
 scale = Vector2(0.14352581, 0.051492885)
 texture_hover = ExtResource("3_vcnlk")
 flip_h = true
 
-[node name="GraveyardSign" type="Sprite2D" parent="." unique_id=1896157667]
-position = Vector2(948, 283)
-scale = Vector2(0.09506439, 0.09506437)
-texture = ExtResource("4_rbp3f")
+[node name="Epilogue" type="Node2D" parent="." unique_id=1639610362]
+visible = false
 
-[node name="ParkAveAndSilverStreet" type="Sprite2D" parent="." unique_id=1884128794]
-position = Vector2(596, 246.99998)
-scale = Vector2(0.117239214, 0.11723921)
-texture = ExtResource("6_kauvm")
+[node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=281674879]
+position = Vector2(581, 305)
+scale = Vector2(0.42018038, 0.42018038)
+sprite_frames = SubResource("SpriteFrames_slpwr")
+autoplay = "default"
+
+[node name="Drops" type="AnimatedSprite2D" parent="Epilogue" unique_id=217044216]
+position = Vector2(566.00006, 384.00003)
+rotation = -0.00789056
+scale = Vector2(0.3189879, 0.3312868)
+sprite_frames = SubResource("SpriteFrames_g0w06")
+animation = &"drops"
+autoplay = "drops"
+
+[node name="Drops2" type="AnimatedSprite2D" parent="Epilogue" unique_id=1434678521]
+position = Vector2(644.99994, 286)
+rotation = -0.00789056
+scale = Vector2(0.18875183, 0.17977907)
+sprite_frames = SubResource("SpriteFrames_g0w06")
+animation = &"drops"
+autoplay = "drops"
 
 [connection signal="pressed" from="To Graveyard Way" to="." method="_on_to_graveyard_way_pressed"]
 [connection signal="pressed" from="To Silver Street" to="." method="_on_to_silver_street_pressed"]

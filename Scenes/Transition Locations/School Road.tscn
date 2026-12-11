@@ -182,7 +182,6 @@ frame_progress = 0.55649805
 flip_h = true
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=679799490]
-visible = false
 position = Vector2(170, 23)
 scale = Vector2(0.9143199, 0.9143199)
 
@@ -192,6 +191,7 @@ scale = Vector2(0.8273728, 0.8907775)
 texture = ExtResource("10_5bu13")
 
 [node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=1909174087]
+z_index = 2
 position = Vector2(483.4195, 225.30408)
 scale = Vector2(0.42018038, 0.42018038)
 sprite_frames = SubResource("SpriteFrames_gxibw")
