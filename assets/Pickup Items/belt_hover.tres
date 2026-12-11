@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://dpkkakmss3civ"]
+
+[ext_resource type="Texture2D" uid="uid://dk7jdx7lqmwtg" path="res://assets/Pickup Items/belt_hover1.png" id="1_82i17"]
+[ext_resource type="Texture2D" uid="uid://eaisyjq7gypf" path="res://assets/Pickup Items/belt_hover2.png" id="2_6qpom"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_82i17")
+frame_1/texture = ExtResource("2_6qpom")
+frame_1/duration = 1.0

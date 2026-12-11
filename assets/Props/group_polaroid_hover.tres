@@ -1,0 +1,10 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://q8boxk0v6ype"]
+
+[ext_resource type="Texture2D" uid="uid://bwv18oct448ac" path="res://assets/Props/Group Polaroid hover1.png" id="1_4yc2i"]
+[ext_resource type="Texture2D" uid="uid://bhfng0fgrvlb" path="res://assets/Props/Group Polaroid hover2.png" id="2_7mbo6"]
+
+[resource]
+frames = 2
+frame_0/texture = ExtResource("1_4yc2i")
+frame_1/texture = ExtResource("2_7mbo6")
+frame_1/duration = 1.0

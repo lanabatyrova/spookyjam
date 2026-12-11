@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://be0qh86k4rjau"]
+
+[ext_resource type="Texture2D" uid="uid://bxebkgtaobk8q" path="res://assets/Props/Bottle_Hover1.png" id="1_j0mnj"]
+[ext_resource type="Texture2D" uid="uid://c20l0hep6rskd" path="res://assets/Props/Bottle_Hover2.png" id="2_5wxlr"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_j0mnj")
+frame_1/texture = ExtResource("2_5wxlr")
+frame_1/duration = 1.0

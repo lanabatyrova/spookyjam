@@ -1,3 +1,11 @@
 [gd_resource type="AnimatedTexture" format=3 uid="uid://ca4rhxh1dpdub"]
 
+[ext_resource type="Texture2D" uid="uid://tqu5ryy3fgb3" path="res://assets/People/dagger_button_hover1.png" id="1_5toft"]
+[ext_resource type="Texture2D" uid="uid://cohs5l8ls40ok" path="res://assets/People/dagger_button_hover2.png" id="2_hnypl"]
+
 [resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_5toft")
+frame_1/texture = ExtResource("2_hnypl")
+frame_1/duration = 1.0

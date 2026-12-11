@@ -4,8 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://bwk2k5pb1ygkw" path="res://assets/Locations/Hover Doors/MINE ENTRANCE SIGN.png" id="2_4kao1"]
 [ext_resource type="Texture2D" uid="uid://cw0bpxllhuwia" path="res://assets/Locations/MineEntrance_day.png" id="2_6na8s"]
 [ext_resource type="Texture2D" uid="uid://bttasfa8t6wm7" path="res://assets/Locations/MineEntrance_Night.png" id="3_kadr1"]
-[ext_resource type="Texture2D" uid="uid://btht7sw8ar88l" path="res://assets/Locations/Hover Doors/DinerDoorHover.png" id="3_rg8qe"]
+[ext_resource type="Texture2D" uid="uid://q3t0bvg034ga" path="res://assets/Locations/Hover Doors/mineentrancehover.tres" id="4_rxti0"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="5_rg8qe"]
+[ext_resource type="BitMap" uid="uid://dgyv08do1n6fm" path="res://assets/Locations/Hover Doors/MineEntrancehovermask - Copy.png" id="5_rxti0"]
 [ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="7_m8jx8"]
 [ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="8_rxti0"]
 [ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="9_nxp6f"]
@@ -83,12 +84,13 @@ scale = Vector2(0.61018527, 0.6101852)
 texture = ExtResource("3_kadr1")
 
 [node name="Mine enter" type="TextureButton" parent="." unique_id=323860613]
-offset_left = 445.0
-offset_top = 261.0
-offset_right = 685.0
-offset_bottom = 711.0
-scale = Vector2(1, 0.44)
-texture_hover = ExtResource("3_rg8qe")
+offset_left = -15.0
+offset_top = -10.0
+offset_right = 1905.0
+offset_bottom = 1070.0
+scale = Vector2(0.613378, 0.61538565)
+texture_hover = ExtResource("4_rxti0")
+texture_click_mask = ExtResource("5_rxti0")
 
 [node name="MineEntranceSign" type="Sprite2D" parent="." unique_id=1296830098]
 visible = false

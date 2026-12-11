@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://bo1pplmox0x47"]
+
+[ext_resource type="Texture2D" uid="uid://cqi7shf36802f" path="res://assets/conquestion1.png" id="1_v4k60"]
+[ext_resource type="Texture2D" uid="uid://0j3uh7oghnxd" path="res://assets/conquestion.png" id="2_kusb0"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_v4k60")
+frame_1/texture = ExtResource("2_kusb0")
+frame_1/duration = 1.0

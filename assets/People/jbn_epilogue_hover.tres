@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://cvt4e5jgn0ghx"]
+
+[ext_resource type="Texture2D" uid="uid://c8hg22mgb7wq3" path="res://assets/People/epilogue_bjn_button_Hover1.png" id="1_qoof2"]
+[ext_resource type="Texture2D" uid="uid://d2igts4o6wt54" path="res://assets/People/epilogue_bjn_button_Hover2.png" id="2_wqxpp"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_qoof2")
+frame_1/texture = ExtResource("2_wqxpp")
+frame_1/duration = 1.0

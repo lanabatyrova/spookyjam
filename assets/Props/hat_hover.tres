@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://cno1fvcvd6x82"]
+
+[ext_resource type="Texture2D" uid="uid://cyr38tlcx4noa" path="res://assets/Props/Top_hat_Hover1.png" id="1_oiano"]
+[ext_resource type="Texture2D" uid="uid://bskdxft4p2mly" path="res://assets/Props/Top_hat_Hover2.png" id="2_h8nm1"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_oiano")
+frame_1/texture = ExtResource("2_h8nm1")
+frame_1/duration = 1.0

@@ -5,8 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://brnxm1i5cnfsc" path="res://assets/Locations/School/corkboard.png" id="2_4q3vo"]
 [ext_resource type="Texture2D" uid="uid://bdstfvll4sliq" path="res://assets/Locations/School/corkboard_noah.png" id="3_gxtur"]
 [ext_resource type="Texture2D" uid="uid://bxsag4tnh8d0q" path="res://assets/Locations/School/corkboard exit.png" id="4_gxtur"]
-[ext_resource type="Texture2D" uid="uid://bpbipp28qpvds" path="res://assets/Locations/School/corkboard_noah_hover.png" id="4_mi5x5"]
 [ext_resource type="Script" uid="uid://cnv033npwgnr0" path="res://Scenes/Hallway/Corkboard/NoahAd.gd" id="5_8ayvm"]
+[ext_resource type="Texture2D" uid="uid://dsmm7doc1lq81" path="res://assets/Locations/School/corkboard_noah_poster.tres" id="6_gxtur"]
 
 [node name="Node2D" type="Node2D" unique_id=115332956]
 script = ExtResource("1_4q3vo")
@@ -37,7 +37,7 @@ offset_right = 1096.0
 offset_bottom = 1558.0
 scale = Vector2(0.15565734, 0.15565734)
 texture_normal = ExtResource("3_gxtur")
-texture_hover = ExtResource("4_mi5x5")
+texture_hover = ExtResource("6_gxtur")
 script = ExtResource("5_8ayvm")
 
 [connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]

@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://drotonvwhwoqa"]
+
+[ext_resource type="Texture2D" uid="uid://bxtdcv00wyfil" path="res://assets/Props/Racket_Hover1.png" id="1_66rel"]
+[ext_resource type="Texture2D" uid="uid://bkglv7x78dw53" path="res://assets/Props/Racket_Hover2.png" id="2_kqvj7"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_66rel")
+frame_1/texture = ExtResource("2_kqvj7")
+frame_1/duration = 1.0

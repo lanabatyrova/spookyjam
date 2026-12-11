@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://dgyv08do1n6fm"
+path="res://.godot/imported/MineEntrancehovermask - Copy.png-52deb84119292946a7496fa98d05db97.res"
+
+[deps]
+
+source_file="res://assets/Locations/Hover Doors/MineEntrancehovermask - Copy.png"
+dest_files=["res://.godot/imported/MineEntrancehovermask - Copy.png-52deb84119292946a7496fa98d05db97.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

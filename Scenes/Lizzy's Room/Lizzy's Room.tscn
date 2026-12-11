@@ -2,12 +2,12 @@
 
 [ext_resource type="Script" uid="uid://l5houlgo4v1l" path="res://Scenes/Lizzy's Room/lizzy's_room.gd" id="1_2ymcl"]
 [ext_resource type="Texture2D" uid="uid://bwcihf5fljjfg" path="res://assets/Pickup Items/sewing_kit.png" id="3_qpxkf"]
-[ext_resource type="Texture2D" uid="uid://dxfcqnkeof5fn" path="res://assets/Pickup Items/sewing_kit_hover.png" id="4_r7hqq"]
 [ext_resource type="Script" uid="uid://dhbdd7gs3fsw6" path="res://Scenes/Lizzy's Room/sewing_kit.gd" id="4_wdvmo"]
 [ext_resource type="BitMap" uid="uid://bkm5tgg1pduwk" path="res://assets/Pickup Items/sewing_kit_bitmap.png" id="5_jlpgp"]
 [ext_resource type="Texture2D" uid="uid://boomcv1mvkfeo" path="res://assets/Pickup Items/belt.png" id="6_jlpgp"]
 [ext_resource type="Script" uid="uid://dncv7q0ecgvbb" path="res://Scenes/Lizzy's Room/belt.gd" id="6_l8lln"]
 [ext_resource type="Texture2D" uid="uid://clcl8u1yg681k" path="res://assets/Pickup Items/belt_hover.png" id="7_q7j6m"]
+[ext_resource type="Texture2D" uid="uid://c1qaqf1ts0ebq" path="res://assets/Pickup Items/meds_hover.tres" id="9_c32kn"]
 [ext_resource type="BitMap" uid="uid://dqaatxbj0o8mp" path="res://assets/Pickup Items/belt_bitmap.png" id="9_q7j6m"]
 [ext_resource type="AudioStream" uid="uid://bumedealt00y0" path="res://audio/ambient sounds/Lizzys room.mp3" id="12_5csp6"]
 [ext_resource type="Texture2D" uid="uid://c0yvae0vo8rqp" path="res://assets/Locations/Lizzy_Bedroom_Day.png" id="13_1302f"]
@@ -50,7 +50,7 @@ offset_right = 2274.0
 offset_bottom = 2306.0
 scale = Vector2(0.040171288, 0.040171288)
 texture_normal = ExtResource("3_qpxkf")
-texture_hover = ExtResource("4_r7hqq")
+texture_hover = ExtResource("9_c32kn")
 texture_click_mask = ExtResource("5_jlpgp")
 script = ExtResource("4_wdvmo")
 

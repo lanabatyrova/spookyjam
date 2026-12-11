@@ -11,29 +11,29 @@
 [ext_resource type="Texture2D" uid="uid://cqper82xfrk7p" path="res://assets/People/Lady_Knightmare_1.png" id="6_luw7s"]
 [ext_resource type="Texture2D" uid="uid://cpjxckqlvxwvr" path="res://sprites/Lady/Lady_Default_1.png" id="6_re8ce"]
 [ext_resource type="Texture2D" uid="uid://bsouqh2nj146w" path="res://assets/Locations/Library/library_V3_day_computerdesk.png" id="7_o46wp"]
-[ext_resource type="Texture2D" uid="uid://cixbb6myhumml" path="res://assets/People/Lady_Knightmare_1_Hover.png" id="7_uc0od"]
 [ext_resource type="Script" uid="uid://b86sjsqlik6wy" path="res://Scenes/Library/knightmare_button.gd" id="8_1b55p"]
 [ext_resource type="Texture2D" uid="uid://d3w214f0u6uh1" path="res://assets/Locations/Library/library_V3_day_foreground.png" id="8_26jy7"]
 [ext_resource type="Script" uid="uid://lrkki6l17hps" path="res://Scenes/Library/noah_library.gd" id="8_hi2wh"]
 [ext_resource type="Texture2D" uid="uid://cav45kmy3i0kj" path="res://assets/Locations/Library/library_V3_night.png" id="9_bxixl"]
 [ext_resource type="BitMap" uid="uid://kkiegcjf5lvx" path="res://assets/People/Dagger_1_bitmap.png" id="9_re8ce"]
 [ext_resource type="Script" uid="uid://b0udjftf53w77" path="res://Scenes/Library/dagger_library.gd" id="10_bybqk"]
-[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="10_re8ce"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="10_re8ce"]
 [ext_resource type="Texture2D" uid="uid://cq0g7iypq450x" path="res://assets/Locations/Library/library_V3_night_computerdesk.png" id="10_ws767"]
 [ext_resource type="Texture2D" uid="uid://o5cpumsbnc5y" path="res://assets/People/Noah_1.png" id="11_06v86"]
 [ext_resource type="Texture2D" uid="uid://rkgq4ai6fki5" path="res://assets/Locations/Library/library_V3_night_foreground.png" id="11_58lyv"]
-[ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="11_t63kn"]
 [ext_resource type="Script" uid="uid://my8fu5o6jxvf" path="res://Scenes/Library/lady_library.gd" id="12_rjhi6"]
-[ext_resource type="Texture2D" uid="uid://1dvwwj7m35x3" path="res://assets/People/Noah_1_Hover.png" id="12_t63kn"]
 [ext_resource type="Texture2D" uid="uid://pkrqhmndarn6" path="res://assets/Locations/Library/library door closed.png" id="12_vryq2"]
 [ext_resource type="Texture2D" uid="uid://oehjgyox0vf" path="res://assets/Locations/Library/library door open.png" id="13_2r0rc"]
 [ext_resource type="BitMap" uid="uid://cd1bfd8fsbfn7" path="res://assets/People/Noah_1_bitmap.png" id="13_luw7s"]
 [ext_resource type="Texture2D" uid="uid://7o5m76xhvn71" path="res://sprites/Val/Face/val glasses.png" id="15_1b55p"]
-[ext_resource type="Texture2D" uid="uid://bp1x25rh6pjun" path="res://assets/People/Val_1_Hover.png" id="16_uc0od"]
+[ext_resource type="Texture2D" uid="uid://d2rsbw3fn3lr2" path="res://assets/People/Valerie_Hover.tres" id="15_02s6i"]
 [ext_resource type="BitMap" uid="uid://b7ix8eaqx2n1e" path="res://assets/People/Val_1_bitmap.png" id="17_1b55p"]
 [ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="18_uc0od"]
-[ext_resource type="Texture2D" uid="uid://cma3l10yvy1jg" path="res://assets/People/Barb_1_Hover.png" id="20_am823"]
+[ext_resource type="Texture2D" uid="uid://ca4rhxh1dpdub" path="res://assets/People/Dagger_Hover.tres" id="21_02s6i"]
 [ext_resource type="BitMap" uid="uid://c2ppsa32t31mx" path="res://assets/People/Barb_1_bitmap.png" id="21_7pdhs"]
+[ext_resource type="Texture2D" uid="uid://bbgt2h88vkoiw" path="res://assets/People/Knightmare_Hover.tres" id="25_o46wp"]
+[ext_resource type="Texture2D" uid="uid://dysuna1n04uy" path="res://assets/People/Noah_Hover.tres" id="28_26jy7"]
+[ext_resource type="Texture2D" uid="uid://catrtb2rt1ms2" path="res://assets/People/Barb_Button.tres" id="32_bxixl"]
 
 [node name="Library" type="Node2D" unique_id=1495003555]
 script = ExtResource("1_3kh1m")
@@ -104,7 +104,7 @@ offset_right = 1179.0
 offset_bottom = 2188.0
 scale = Vector2(0.223599, 0.223599)
 texture_normal = ExtResource("3_3kh1m")
-texture_hover = ExtResource("16_uc0od")
+texture_hover = ExtResource("15_02s6i")
 texture_click_mask = ExtResource("17_1b55p")
 flip_h = true
 script = ExtResource("4_3kh1m")
@@ -134,7 +134,7 @@ offset_right = 1708.0
 offset_bottom = 2176.0
 scale = Vector2(0.2483333, 0.2483333)
 texture_normal = ExtResource("10_re8ce")
-texture_hover = ExtResource("11_t63kn")
+texture_hover = ExtResource("21_02s6i")
 texture_click_mask = ExtResource("9_re8ce")
 script = ExtResource("10_bybqk")
 
@@ -156,7 +156,7 @@ offset_right = 1721.0
 offset_bottom = 2123.0
 scale = Vector2(0.26887244, 0.26887244)
 texture_normal = ExtResource("6_luw7s")
-texture_hover = ExtResource("7_uc0od")
+texture_hover = ExtResource("25_o46wp")
 script = ExtResource("8_1b55p")
 
 [node name="NoahButton" type="Node2D" parent="." unique_id=1428700369]
@@ -170,7 +170,7 @@ offset_right = 722.0
 offset_bottom = 1968.0
 scale = Vector2(0.22489813, 0.22489813)
 texture_normal = ExtResource("11_06v86")
-texture_hover = ExtResource("12_t63kn")
+texture_hover = ExtResource("28_26jy7")
 texture_click_mask = ExtResource("13_luw7s")
 script = ExtResource("8_hi2wh")
 metadata/_edit_use_anchors_ = true
@@ -193,7 +193,7 @@ offset_right = 991.0
 offset_bottom = 2005.0
 scale = Vector2(0.21423393, 0.21423393)
 texture_normal = ExtResource("5_6apm7")
-texture_hover = ExtResource("20_am823")
+texture_hover = ExtResource("32_bxixl")
 texture_click_mask = ExtResource("21_7pdhs")
 script = ExtResource("6_1rjaq")
 

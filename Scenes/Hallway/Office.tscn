@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://clcl8u1yg681k" path="res://assets/Pickup Items/belt_hover.png" id="7_up33r"]
 [ext_resource type="BitMap" uid="uid://dqaatxbj0o8mp" path="res://assets/Pickup Items/belt_bitmap.png" id="8_dulhp"]
 [ext_resource type="Script" uid="uid://dncv7q0ecgvbb" path="res://Scenes/Lizzy's Room/belt.gd" id="9_5cm7y"]
+[ext_resource type="Texture2D" uid="uid://drp5eypqopxmr" path="res://assets/People/Bright_Hover.tres" id="9_uxmow"]
 [ext_resource type="Texture2D" uid="uid://c7dhegqavct1c" path="res://assets/Locations/Hover Doors/lost_found.png" id="11_lsbmt"]
 [ext_resource type="Texture2D" uid="uid://jxa1svbndvlm" path="res://assets/Locations/Hover Doors/office leave.png" id="11_up33r"]
 [ext_resource type="Texture2D" uid="uid://br4ebovlffqnq" path="res://assets/Locations/Hover Doors/office leave hover.png" id="12_dulhp"]
@@ -24,11 +25,11 @@
 [ext_resource type="Script" uid="uid://ckrdmsynysdyk" path="res://Scenes/Hallway/lost_found_no_belt.gd" id="15_2cxof"]
 [ext_resource type="Texture2D" uid="uid://bs0nvjexl8nu6" path="res://assets/Locations/Hover Doors/lost_found_nobelt.png" id="15_n0xpe"]
 [ext_resource type="Texture2D" uid="uid://53sxusbndvsg" path="res://assets/Locations/Hover Doors/lost and found hover.png" id="16_3hinq"]
-[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="25_uxmow"]
-[ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="26_83qs4"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="25_uxmow"]
+[ext_resource type="Texture2D" uid="uid://ca4rhxh1dpdub" path="res://assets/People/Dagger_Hover.tres" id="27_83qs4"]
 [ext_resource type="Script" uid="uid://d37at60ug2vbd" path="res://Scenes/Hallway/dagger_office.gd" id="27_rbxj4"]
-[ext_resource type="Texture2D" uid="uid://vrefpe0mc0kf" path="res://assets/People/Lady-Knightmare_1.png" id="28_1r0gr"]
-[ext_resource type="Texture2D" uid="uid://xaevj0anadga" path="res://assets/People/Lady-Knightmare_1_Hover.png" id="29_xyu2c"]
+[ext_resource type="Texture2D" uid="uid://cqper82xfrk7p" path="res://assets/People/Lady_Knightmare_1.png" id="29_rbxj4"]
+[ext_resource type="Texture2D" uid="uid://bbgt2h88vkoiw" path="res://assets/People/Knightmare_Hover.tres" id="30_1r0gr"]
 [ext_resource type="Script" uid="uid://okunpvgn2bsn" path="res://Scenes/Hallway/lady_knight_office.gd" id="31_uxmow"]
 
 [node name="Node2D" type="Node2D" unique_id=1270136042]
@@ -82,7 +83,7 @@ offset_right = 937.1935
 offset_bottom = 1637.5022
 scale = Vector2(0.37608382, 0.37608382)
 texture_normal = ExtResource("3_7y8d0")
-texture_hover = ExtResource("4_ci00b")
+texture_hover = ExtResource("9_uxmow")
 texture_click_mask = ExtResource("5_vc6jk")
 script = ExtResource("6_7y8d0")
 
@@ -163,7 +164,7 @@ offset_right = 1793.0
 offset_bottom = 2173.0
 scale = Vector2(0.2835533, 0.2835533)
 texture_normal = ExtResource("25_uxmow")
-texture_hover = ExtResource("26_83qs4")
+texture_hover = ExtResource("27_83qs4")
 script = ExtResource("27_rbxj4")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="DaggerButton" unique_id=403526199]
@@ -180,8 +181,8 @@ offset_top = 86.0
 offset_right = 1186.0
 offset_bottom = 2059.0
 scale = Vector2(0.25614914, 0.25614914)
-texture_normal = ExtResource("28_1r0gr")
-texture_hover = ExtResource("29_xyu2c")
+texture_normal = ExtResource("29_rbxj4")
+texture_hover = ExtResource("30_1r0gr")
 script = ExtResource("31_uxmow")
 
 [connection signal="pressed" from="OfficeDay/Mr Bright" to="OfficeDay/Mr Bright" method="_on_pressed"]

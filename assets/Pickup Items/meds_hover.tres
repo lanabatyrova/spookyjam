@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://c1qaqf1ts0ebq"]
+
+[ext_resource type="Texture2D" uid="uid://napps4olmuev" path="res://assets/Pickup Items/sewing_kit_hover1.png" id="1_lrd4t"]
+[ext_resource type="Texture2D" uid="uid://dsmr40seoclvw" path="res://assets/Pickup Items/sewing_kit_hover2.png" id="2_voyi3"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_lrd4t")
+frame_1/texture = ExtResource("2_voyi3")
+frame_1/duration = 1.0

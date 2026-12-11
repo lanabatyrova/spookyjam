@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://bv5fchsirond5"]
+
+[ext_resource type="Texture2D" uid="uid://bxod5i8ygg6k0" path="res://assets/Props/Poms_Hover1.png" id="1_wur2v"]
+[ext_resource type="Texture2D" uid="uid://p3024u5h6old" path="res://assets/Props/Poms_Hover2.png" id="2_0xsf4"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_wur2v")
+frame_1/texture = ExtResource("2_0xsf4")
+frame_1/duration = 1.0

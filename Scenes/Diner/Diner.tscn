@@ -4,7 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://bk4xbqc4keqr" path="res://assets/Locations/Diner_Day_V2.png" id="2_j2dj2"]
 [ext_resource type="Texture2D" uid="uid://b3cm2u0t2umsl" path="res://assets/Pickup Items/meds.png" id="3_2l1dh"]
 [ext_resource type="Texture2D" uid="uid://bsjhnwfyu08nj" path="res://assets/Locations/Diner_Night_V2.png" id="3_kafqh"]
-[ext_resource type="Texture2D" uid="uid://bhwh7q8ooi1cs" path="res://assets/Pickup Items/meds_hover.png" id="4_0wn7f"]
 [ext_resource type="Script" uid="uid://d16ufkis4lu1b" path="res://Scenes/Diner/allergy_meds.gd" id="4_hui2y"]
 [ext_resource type="Texture2D" uid="uid://br78usfg2bfc0" path="res://assets/Locations/Hover Doors/diner home hover.png" id="4_kafqh"]
 [ext_resource type="Texture2D" uid="uid://btht7sw8ar88l" path="res://assets/Locations/Hover Doors/DinerDoorHover.png" id="4_p231a"]
@@ -13,33 +12,34 @@
 [ext_resource type="BitMap" uid="uid://xm3kppnk80f7" path="res://assets/Pickup Items/meds_bitmap.png" id="6_0wn7f"]
 [ext_resource type="Texture2D" uid="uid://fr0578byryf1" path="res://assets/People/Barb_1.png" id="6_1j8du"]
 [ext_resource type="Script" uid="uid://6h8bgwjcv5si" path="res://Scenes/Diner/juniper_diner.gd" id="6_7cxi7"]
-[ext_resource type="Texture2D" uid="uid://p3y2pm8kmv58" path="res://assets/People/Juniper_1_Hover.png" id="6_pw08d"]
+[ext_resource type="Texture2D" uid="uid://catrtb2rt1ms2" path="res://assets/People/Barb_Button.tres" id="7_1n7ct"]
 [ext_resource type="BitMap" uid="uid://dp7wbt46ne45d" path="res://assets/People/Juniper_1_bitmap.png" id="7_cmmlo"]
 [ext_resource type="Script" uid="uid://c00nqv68qugmj" path="res://Scenes/Diner/barb_diner.gd" id="8_jhg32"]
-[ext_resource type="Texture2D" uid="uid://cma3l10yvy1jg" path="res://assets/People/Barb_1_Hover.png" id="9_3ntpo"]
 [ext_resource type="Script" uid="uid://d27dgr26uvnlj" path="res://Scenes/Diner/noah_diner.gd" id="10_pw08d"]
 [ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="10_ywnvb"]
 [ext_resource type="BitMap" uid="uid://c2ppsa32t31mx" path="res://assets/People/Barb_1_bitmap.png" id="11_nbcyd"]
 [ext_resource type="Texture2D" uid="uid://cohxwdm51a3i4" path="res://sprites/Noah/Noah_Phone_Barb.png" id="11_pw08d"]
+[ext_resource type="Texture2D" uid="uid://cm0ctffromy0q" path="res://assets/People/Juniper_Hover.tres" id="14_dlfrg"]
+[ext_resource type="Texture2D" uid="uid://cx8wnetfj7snp" path="res://assets/Pickup Items/sewingkit_hover.tres" id="19_1n7ct"]
 [ext_resource type="Texture2D" uid="uid://ilucjt6jddmu" path="res://assets/Locations/Diner_Counter_day.png" id="22_clqby"]
 [ext_resource type="Script" uid="uid://djvpugtwjdd56" path="res://Scenes/Diner/epilogue.gd" id="22_s53jv"]
 [ext_resource type="Script" uid="uid://bblvy35qbvm8t" path="res://Scenes/Diner/Epilogue_dagger_and_lady.gd" id="23_3icix"]
+[ext_resource type="Texture2D" uid="uid://cf0r0lws2xcc0" path="res://assets/People/dm_epilogue_hover.tres" id="24_1n7ct"]
 [ext_resource type="BitMap" uid="uid://cglm3kcct2ad3" path="res://assets/People/epilogue_ld_bitmap.png" id="25_1n7ct"]
 [ext_resource type="Texture2D" uid="uid://fr5ddcn2mlug" path="res://assets/People/epilogue_bjn_button.png" id="27_2ninr"]
 [ext_resource type="Script" uid="uid://cdak0g32f3fce" path="res://Scenes/Diner/epilogue_jnb.gd" id="27_yrqna"]
-[ext_resource type="Texture2D" uid="uid://c08aupo2efy0m" path="res://assets/People/epilogue_bjn_button_Hover.png" id="28_ywnvb"]
+[ext_resource type="Texture2D" uid="uid://cvt4e5jgn0ghx" path="res://assets/People/jbn_epilogue_hover.tres" id="29_dlfrg"]
 [ext_resource type="Texture2D" uid="uid://b3qn8i2c6xqww" path="res://assets/People/epilogue_parents_button.png" id="29_ys6x5"]
 [ext_resource type="Script" uid="uid://dq0qihdax13xc" path="res://Scenes/Diner/mom_and_dad.gd" id="30_2ninr"]
 [ext_resource type="BitMap" uid="uid://dflxgpfhsf34c" path="res://assets/People/epilogue_bjn_bitmap.png" id="30_dlfrg"]
-[ext_resource type="Texture2D" uid="uid://cac4377oewnvq" path="res://assets/People/epilogue_parents_button_hover.png" id="30_vdb52"]
 [ext_resource type="Texture2D" uid="uid://dlpa3gs4nr7j3" path="res://assets/People/epilogue_ld_button.png" id="31_ngijv"]
-[ext_resource type="Texture2D" uid="uid://ce0nac5xdiihk" path="res://assets/People/epilogue_ld_button_hover.png" id="32_s53jv"]
 [ext_resource type="Texture2D" uid="uid://cuinl2o4vim0p" path="res://assets/People/Val_1.png" id="33_2hoyd"]
 [ext_resource type="BitMap" uid="uid://b7ix8eaqx2n1e" path="res://assets/People/Val_1_bitmap.png" id="33_2ninr"]
+[ext_resource type="Texture2D" uid="uid://b3xcyf1u1bwxj" path="res://assets/People/parents_hover.tres" id="33_283gg"]
 [ext_resource type="BitMap" uid="uid://dhugmgkaj0x06" path="res://assets/People/epilogue_parents_bitmap.png" id="34_283gg"]
-[ext_resource type="Texture2D" uid="uid://bp1x25rh6pjun" path="res://assets/People/Val_1_Hover.png" id="34_hibcy"]
 [ext_resource type="Script" uid="uid://bv5v4mrnve607" path="res://Scenes/Diner/valerie_diner.gd" id="36_s53jv"]
 [ext_resource type="Texture2D" uid="uid://7o5m76xhvn71" path="res://sprites/Val/Face/val glasses.png" id="36_ys6x5"]
+[ext_resource type="Texture2D" uid="uid://d2rsbw3fn3lr2" path="res://assets/People/Valerie_Hover.tres" id="37_r0b6h"]
 [ext_resource type="Texture2D" uid="uid://0j3uh7oghnxd" path="res://assets/conquestion.png" id="37_vdb52"]
 [ext_resource type="Script" uid="uid://b4626q4cljui4" path="res://Scenes/Diner/wherearethey.gd" id="38_ngijv"]
 
@@ -87,7 +87,7 @@ offset_right = 1170.0
 offset_bottom = 2033.0
 scale = Vector2(0.213211, 0.213211)
 texture_normal = ExtResource("6_1j8du")
-texture_hover = ExtResource("9_3ntpo")
+texture_hover = ExtResource("7_1n7ct")
 texture_click_mask = ExtResource("11_nbcyd")
 flip_h = true
 script = ExtResource("8_jhg32")
@@ -129,7 +129,7 @@ offset_right = 861.0
 offset_bottom = 2056.0
 scale = Vector2(0.22519131, 0.22519131)
 texture_normal = ExtResource("5_qitao")
-texture_hover = ExtResource("6_pw08d")
+texture_hover = ExtResource("14_dlfrg")
 texture_click_mask = ExtResource("7_cmmlo")
 script = ExtResource("6_7cxi7")
 
@@ -156,11 +156,12 @@ offset_bottom = 1326.0
 rotation = 0.34837958
 scale = Vector2(0.07735448, 0.07735448)
 texture_normal = ExtResource("3_2l1dh")
-texture_hover = ExtResource("4_0wn7f")
+texture_hover = ExtResource("19_1n7ct")
 texture_click_mask = ExtResource("6_0wn7f")
 script = ExtResource("4_hui2y")
 
 [node name="Epilogue" type="Node2D" parent="." unique_id=1854509585]
+visible = false
 position = Vector2(191, 233.99998)
 scale = Vector2(0.22519131, 0.22519131)
 script = ExtResource("22_s53jv")
@@ -187,7 +188,7 @@ offset_top = -523.99896
 offset_right = 949.9671
 offset_bottom = 1476.001
 texture_normal = ExtResource("31_ngijv")
-texture_hover = ExtResource("32_s53jv")
+texture_hover = ExtResource("24_1n7ct")
 texture_click_mask = ExtResource("25_1n7ct")
 script = ExtResource("23_3icix")
 
@@ -221,7 +222,7 @@ offset_top = -75.49121
 offset_right = 2164.7788
 offset_bottom = 1716.5088
 texture_normal = ExtResource("27_2ninr")
-texture_hover = ExtResource("28_ywnvb")
+texture_hover = ExtResource("29_dlfrg")
 texture_click_mask = ExtResource("30_dlfrg")
 script = ExtResource("27_yrqna")
 
@@ -259,7 +260,7 @@ offset_right = 3461.2822
 offset_bottom = 1675.8313
 scale = Vector2(1.058782, 1.058782)
 texture_normal = ExtResource("29_ys6x5")
-texture_hover = ExtResource("30_vdb52")
+texture_hover = ExtResource("33_283gg")
 texture_click_mask = ExtResource("34_283gg")
 script = ExtResource("30_2ninr")
 
@@ -289,7 +290,7 @@ offset_right = -170.9469
 offset_bottom = 1803.0853
 scale = Vector2(1.2918179, 1.2918179)
 texture_normal = ExtResource("33_2hoyd")
-texture_hover = ExtResource("34_hibcy")
+texture_hover = ExtResource("37_r0b6h")
 texture_click_mask = ExtResource("33_2ninr")
 script = ExtResource("36_s53jv")
 
