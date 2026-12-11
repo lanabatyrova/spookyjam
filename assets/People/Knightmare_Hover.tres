@@ -1,3 +1,11 @@
 [gd_resource type="AnimatedTexture" format=3 uid="uid://bbgt2h88vkoiw"]
 
+[ext_resource type="Texture2D" uid="uid://dfkw4r8s4hnsg" path="res://assets/People/Lady_Knightmare_1_Hover1.png" id="1_62pwi"]
+[ext_resource type="Texture2D" uid="uid://c5qfx2je1wejn" path="res://assets/People/Lady_Knightmare_1_Hover2.png" id="2_dtkkr"]
+
 [resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_62pwi")
+frame_1/texture = ExtResource("2_dtkkr")
+frame_1/duration = 1.0

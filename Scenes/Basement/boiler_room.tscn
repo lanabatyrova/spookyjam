@@ -8,9 +8,9 @@
 [ext_resource type="Texture2D" uid="uid://o5cpumsbnc5y" path="res://assets/People/Noah_1.png" id="5_8et35"]
 [ext_resource type="Texture2D" uid="uid://dhmmx35r33ivm" path="res://assets/con2.png" id="5_i28sg"]
 [ext_resource type="Texture2D" uid="uid://v38ldb0hi5q4" path="res://assets/con3.png" id="6_eq1tr"]
-[ext_resource type="Texture2D" uid="uid://1dvwwj7m35x3" path="res://assets/People/Noah_1_Hover.png" id="6_hcmt4"]
-[ext_resource type="Texture2D" uid="uid://0j3uh7oghnxd" path="res://assets/conquestion.png" id="7_h1738"]
+[ext_resource type="Texture2D" uid="uid://bo1pplmox0x47" path="res://assets/question.tres" id="7_eq1tr"]
 [ext_resource type="Script" uid="uid://cimtny27ajyeh" path="res://Scenes/Basement/noah_basement.gd" id="7_wrcba"]
+[ext_resource type="Texture2D" uid="uid://dysuna1n04uy" path="res://assets/People/Noah_Hover.tres" id="10_eq1tr"]
 [ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="12_eq1tr"]
 [ext_resource type="Texture2D" uid="uid://c2rb6s0ou623s" path="res://assets/Locations/Hover Doors/basement boiler exit closed.png" id="12_i28sg"]
 [ext_resource type="Texture2D" uid="uid://d33yrgjlrxj20" path="res://assets/Locations/Hover Doors/basement boiler exit.png" id="13_eq1tr"]
@@ -61,7 +61,7 @@ offset_top = -87.40167
 offset_right = 2722.9834
 offset_bottom = 2329.5984
 scale = Vector2(0.43515167, 0.39412698)
-texture_hover = ExtResource("7_h1738")
+texture_hover = ExtResource("7_eq1tr")
 
 [node name="NoahContraption" type="TextureButton" parent="." unique_id=2095061814]
 offset_left = 379.0
@@ -80,7 +80,7 @@ offset_right = 656.0001
 offset_bottom = 1755.0
 scale = Vector2(0.22519131, 0.22519131)
 texture_normal = ExtResource("5_8et35")
-texture_hover = ExtResource("6_hcmt4")
+texture_hover = ExtResource("10_eq1tr")
 script = ExtResource("7_wrcba")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="NoahButton" unique_id=895557999]

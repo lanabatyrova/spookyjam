@@ -1,3 +1,11 @@
 [gd_resource type="AnimatedTexture" format=3 uid="uid://dysuna1n04uy"]
 
+[ext_resource type="Texture2D" uid="uid://yj76di1y18rv" path="res://assets/People/Noah_1_Hover1.png" id="1_xg2dq"]
+[ext_resource type="Texture2D" uid="uid://d3u0srr6xd5f0" path="res://assets/People/Noah_1_Hover2.png" id="2_oquyi"]
+
 [resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_xg2dq")
+frame_1/texture = ExtResource("2_oquyi")
+frame_1/duration = 1.0

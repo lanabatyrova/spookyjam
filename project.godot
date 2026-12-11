@@ -211,6 +211,7 @@ text/text_reveal_skip_delay=0.1
 text/advance_delay=0.1
 text/autoadvance_per_character_delay=0.1
 text/autoadvance_ignored_characters_enabled=true
+animations/join_default_length=0.5
 animations/join_default_wait=false
 animations/leave_default_length=0.5
 animations/leave_default_wait=false
@@ -253,7 +254,6 @@ history/save_on_save=true
 history/save_on_autosave=false
 text/input_action="dialogic_default_action"
 glossary/glossary_files=[]
-animations/join_default_length=0.5
 
 [display]
 

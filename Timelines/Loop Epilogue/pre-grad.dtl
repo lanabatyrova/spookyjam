@@ -55,7 +55,7 @@ elif {interaction} == "Valerie":
 	Valerie: I love not knowing.
 	Valerie: It makes learning that much more fun!
 	VO: this is awesome.
-	
+
 
 elif {interaction} == "Juniper":
 	Juniper: it's been so long since it's rained.
@@ -83,7 +83,7 @@ elif {interaction} == "Knightmare":
 		Knightmare: in the name of Happily Ever After!
 		Lizzy: I don't think it's that kind of party,
 		Lizzy: but, we can damn well try.
-		
+
 elif {interaction} == "Parents":
 	if [truth known]
 		Dad: you gave us a lot to think about, Kiddo.

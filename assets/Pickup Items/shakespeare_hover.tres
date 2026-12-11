@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://e35l87720qjf"]
+
+[ext_resource type="Texture2D" uid="uid://cjow7y75n2oyp" path="res://assets/Pickup Items/skespeare_hover1.png" id="1_a4wgv"]
+[ext_resource type="Texture2D" uid="uid://ccjfkjhwiyvem" path="res://assets/Pickup Items/skespeare_hover2.png" id="2_l8ec4"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_a4wgv")
+frame_1/texture = ExtResource("2_l8ec4")
+frame_1/duration = 1.0

@@ -1,7 +1,11 @@
 extends Node2D
 
 @onready var noah = $NoahButton
+@onready var night = $SchoolAveNight
+@onready var epilogue = $Epilogue
 
+
+var current_day: int
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	update_day(GameState.current_day)
@@ -12,6 +16,8 @@ func _process(delta: float) -> void:
 
 func update_day(day: int):
 	noah.visible = day in [8] && GameState.dialogue_facts["epilogue_n_spoken"]
+	night.visible = GameState.midpoint_reached
+	epilogue.visible = day in [8]
 
 func _on_community_center_enter_pressed() -> void:
 	if GameState.current_day == 8:

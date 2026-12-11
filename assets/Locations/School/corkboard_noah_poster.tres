@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://dsmm7doc1lq81"]
+
+[ext_resource type="Texture2D" uid="uid://xr7h6xbi7er5" path="res://assets/Locations/School/corkboard_noah_hover1.png" id="1_iepk8"]
+[ext_resource type="Texture2D" uid="uid://bwj0bjyrpnef7" path="res://assets/Locations/School/corkboard_noah_hover2.png" id="2_lnlhb"]
+
+[resource]
+frames = 2
+speed_scale = 1.5
+frame_0/texture = ExtResource("1_iepk8")
+frame_1/texture = ExtResource("2_lnlhb")
+frame_1/duration = 1.0

@@ -6,13 +6,13 @@
 [ext_resource type="Script" uid="uid://nvorwrr6a1gh" path="res://Scenes/Tomb/lady_mac_tomb.gd" id="3_tg8e8"]
 [ext_resource type="Texture2D" uid="uid://c8p0mr4tndkhr" path="res://assets/People/Lady-MacDeath_1_Hover.png" id="4_ae0ni"]
 [ext_resource type="BitMap" uid="uid://d1uoemouek5yk" path="res://assets/People/Lady-MacDeath_1_bitmap.png" id="5_4uy4w"]
-[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="7_ki1ck"]
-[ext_resource type="Texture2D" uid="uid://c0x5pexsyn82q" path="res://assets/People/dagger_button_hover.png" id="8_8ncru"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="7_ki1ck"]
+[ext_resource type="Texture2D" uid="uid://ca4rhxh1dpdub" path="res://assets/People/Dagger_Hover.tres" id="8_ki1ck"]
 [ext_resource type="Script" uid="uid://dy5rei2xhebhk" path="res://Scenes/Tomb/dagger_tomb.gd" id="9_us1m0"]
 [ext_resource type="Script" uid="uid://bf5xjo1bivts1" path="res://Scenes/Tomb/lady_knight_button.gd" id="10_4uy4w"]
 [ext_resource type="SpriteFrames" uid="uid://wj2705gfu0xc" path="res://PeopleButtons.tres" id="10_437x3"]
 [ext_resource type="Texture2D" uid="uid://cqper82xfrk7p" path="res://assets/People/Lady_Knightmare_1.png" id="11_ki1ck"]
-[ext_resource type="Texture2D" uid="uid://cixbb6myhumml" path="res://assets/People/Lady_Knightmare_1_Hover.png" id="12_8ncru"]
+[ext_resource type="Texture2D" uid="uid://bbgt2h88vkoiw" path="res://assets/People/Knightmare_Hover.tres" id="12_8ncru"]
 [ext_resource type="BitMap" uid="uid://cu1o5phmw5fym" path="res://assets/People/Lady_Knightmare_1_bitmap.png" id="13_us1m0"]
 
 [node name="Tomb" type="Node2D" unique_id=1279382060]
@@ -51,7 +51,7 @@ offset_right = 1793.0
 offset_bottom = 2173.0
 scale = Vector2(0.2835533, 0.2835533)
 texture_normal = ExtResource("7_ki1ck")
-texture_hover = ExtResource("8_8ncru")
+texture_hover = ExtResource("8_ki1ck")
 script = ExtResource("9_us1m0")
 
 [node name="Blinking" type="AnimatedSprite2D" parent="DaggerButton" unique_id=329658343]
