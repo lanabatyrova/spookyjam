@@ -82,24 +82,6 @@ func morning_branch():
 		_: print("how did this even happen???")
 	
 	
-func handle_morning_1():
-	pass
-func handle_morning_2():
-	pass
-func handle_morning_3():
-	pass
-func handle_morning_4():
-	pass
-func handle_morning_5():
-	pass
-func handle_morning_6():
-	pass
-func handle_morning_7():
-	pass
-	
-	
-	
-	
 func evening_branch():
 	match GameState.current_day:
 		1:

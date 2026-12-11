@@ -1,6 +1,6 @@
 join Valerie (Close Up) left [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
-join Lizzy (Close Up) right [animation="Bounce In"]
+join Lizzy (Close Up) right [animation="Slide From Right"]
 Lizzy: Val-
 Valerie: Ah, Elizabeth, aren’t you supposed to be-
 Lizzy: I need your help.

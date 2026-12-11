@@ -27,7 +27,7 @@ join Valerie (Animated) right [mirrored="true"]
 join Dagger (Animated) righter [z_index="-1"]
 join Knightmare rightmost [z_index="-2"]
 join Barb (Animated) center [animation="Fade In Up" mirrored="true" extra_data="show Eyes/Side"]
-Barb: Just because you know you’re in a TV show doesn’t mean you need to pull out the cliche dialogue.
+Barb: Just because you know you’re in a TV show doesn’t mean you need to pull out the cliche dialog.
 Barb: also, wow,
 update Barb [extra_data="show Face/Blush1"]
 Barb: Lizzy, your sleeves are totally ripped.
