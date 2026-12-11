@@ -27,7 +27,6 @@ func _on_community_center_enter_pressed() -> void:
 	else:
 		get_tree().change_scene_to_file("res://Scenes/Transition Locations/Community Center.tscn")
 
-
 func play_epilogue():
 	Dialogic.signal_event.connect(_on_dialogic_signal)
 	Dialogic.VAR.set_variable("interaction", "complete")
