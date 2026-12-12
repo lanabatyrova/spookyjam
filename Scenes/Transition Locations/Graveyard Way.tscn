@@ -6,6 +6,67 @@
 [ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="3_bxv0u"]
 [ext_resource type="Texture2D" uid="uid://dmcpfee28vms3" path="res://assets/Locations/Temp/Graveyard Way Night.png" id="3_thjwb"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="4_rqi2k"]
+[ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="7_7rt4w"]
+[ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="8_l4o2w"]
+[ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="9_qs42a"]
+[ext_resource type="Texture2D" uid="uid://d4djxhc461vt4" path="res://assets/effects/rain_4.png" id="10_ye65u"]
+[ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="11_1l0to"]
+[ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="12_oo3hd"]
+[ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="13_5s508"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3fspg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_7rt4w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_l4o2w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qs42a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ye65u")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6q2a1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_1l0to")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_oo3hd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_5s508")
+}],
+"loop": 1,
+"name": &"drops",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_7rt4w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_l4o2w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qs42a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ye65u")
+}],
+"loop": 1,
+"name": &"rain",
+"speed": 5.0
+}]
 
 [node name="Node2D" type="Node2D" unique_id=1014007777]
 script = ExtResource("1_rqi2k")
@@ -16,6 +77,7 @@ scale = Vector2(0.6101851, 0.6101851)
 texture = ExtResource("1_ab2lm")
 
 [node name="Night" type="Sprite2D" parent="." unique_id=960305398]
+visible = false
 position = Vector2(582.5555, 320.49997)
 scale = Vector2(0.6101851, 0.6101851)
 texture = ExtResource("3_thjwb")
@@ -51,6 +113,23 @@ offset_right = 1856.0
 offset_bottom = 1129.0
 scale = Vector2(0.601984, 0.15086551)
 texture_hover = ExtResource("4_rqi2k")
+
+[node name="Epilogue" type="Node2D" parent="." unique_id=1948717164]
+visible = false
+
+[node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=2057986858]
+position = Vector2(583, 305)
+scale = Vector2(0.42018038, 0.42018038)
+sprite_frames = SubResource("SpriteFrames_3fspg")
+autoplay = "default"
+
+[node name="Drops" type="AnimatedSprite2D" parent="Epilogue" unique_id=2061345529]
+position = Vector2(611, 307.00003)
+rotation = -0.00789056
+scale = Vector2(0.3189879, 0.3312868)
+sprite_frames = SubResource("SpriteFrames_6q2a1")
+animation = &"drops"
+autoplay = "drops"
 
 [connection signal="pressed" from="To Mine Street" to="." method="_on_to_mine_street_pressed"]
 [connection signal="pressed" from="Graveyard Door" to="." method="_on_graveyard_door_pressed"]

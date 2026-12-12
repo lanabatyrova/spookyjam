@@ -3,10 +3,14 @@
 [ext_resource type="Script" uid="uid://cfwf5d8exox4f" path="res://addons/dialogic/Modules/LayeredPortrait/custom_layered_portrait.gd" id="1_uubi5"]
 [ext_resource type="Texture2D" uid="uid://dqywtbkoow0pm" path="res://sprites/Lady/Lady_Base.png" id="2_srhsx"]
 [ext_resource type="Texture2D" uid="uid://bpb08lxm5hrxr" path="res://sprites/Lady/Lady_Normal.png" id="3_0ojp1"]
+[ext_resource type="Texture2D" uid="uid://cqvdh18t1px6u" path="res://sprites/Lady/Knightmare/Knightmare_Body.png" id="3_8pgg8"]
 [ext_resource type="Texture2D" uid="uid://dbeexbx324ker" path="res://sprites/Lady/Lady_Talking.png" id="4_7qa3q"]
 [ext_resource type="Texture2D" uid="uid://55jnch2q4cxf" path="res://sprites/Lady/Lady_Sword.png" id="5_d668d"]
 [ext_resource type="Texture2D" uid="uid://db44jcthixrpu" path="res://sprites/Lady/Lady_hands.png" id="6_8t4fr"]
 [ext_resource type="Texture2D" uid="uid://b2bou2vahgi63" path="res://sprites/Lady/Lady_Grad.png" id="7_0ojp1"]
+[ext_resource type="Texture2D" uid="uid://deexxuxcvt5jm" path="res://sprites/Lady/Knightmare/Knightmare_Book.png" id="9_8g3qk"]
+[ext_resource type="Texture2D" uid="uid://sybierl7skwo" path="res://sprites/Lady/Knightmare/Knightmare_ArmL.png" id="10_5v4rf"]
+[ext_resource type="Texture2D" uid="uid://cd6hb7oqepiv2" path="res://sprites/Lady/Knightmare/Knightmare_ArmL2.png" id="11_gac0s"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -67,7 +71,7 @@ script = ExtResource("1_uubi5")
 texture = ExtResource("2_srhsx")
 
 [node name="Body" type="Sprite2D" parent="." unique_id=1981466780]
-texture = ExtResource("3_0ojp1")
+texture = ExtResource("3_8pgg8")
 
 [node name="Animated" type="Node2D" parent="." unique_id=1121316128]
 visible = false
@@ -93,3 +97,16 @@ texture = ExtResource("6_8t4fr")
 [node name="Grad" type="Sprite2D" parent="." unique_id=2120986199]
 visible = false
 texture = ExtResource("7_0ojp1")
+
+[node name="Book" type="Sprite2D" parent="." unique_id=543490624]
+visible = false
+texture = ExtResource("9_8g3qk")
+
+[node name="ArmL" type="Node2D" parent="." unique_id=1375408666]
+
+[node name="1" type="Sprite2D" parent="ArmL" unique_id=628781350]
+texture = ExtResource("10_5v4rf")
+
+[node name="2" type="Sprite2D" parent="ArmL" unique_id=2134099098]
+visible = false
+texture = ExtResource("11_gac0s")

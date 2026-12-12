@@ -10,6 +10,67 @@
 [ext_resource type="Texture2D" uid="uid://d3vw5b7rwep0p" path="res://assets/Locations/Mine/to lodge button.png" id="6_l8gxa"]
 [ext_resource type="BitMap" uid="uid://b4ugng1vpgsl4" path="res://assets/Locations/Mine/to lake bitmap.png" id="7_6udja"]
 [ext_resource type="Texture2D" uid="uid://bxrya8j7syra7" path="res://assets/Locations/Mine/to lake button.png" id="8_rc7mj"]
+[ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="11_83sv7"]
+[ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="12_euoqf"]
+[ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="13_yqfsw"]
+[ext_resource type="Texture2D" uid="uid://d4djxhc461vt4" path="res://assets/effects/rain_4.png" id="14_ydcx1"]
+[ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="15_e1cig"]
+[ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="16_mjylp"]
+[ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="17_l6ygc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kwgsv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_83sv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_euoqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_yqfsw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ydcx1")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k8pyx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_e1cig")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_mjylp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_l6ygc")
+}],
+"loop": 1,
+"name": &"drops",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_83sv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_euoqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_yqfsw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ydcx1")
+}],
+"loop": 1,
+"name": &"rain",
+"speed": 5.0
+}]
 
 [node name="Node2D" type="Node2D" unique_id=1869647786]
 script = ExtResource("1_7xdx8")
@@ -55,6 +116,23 @@ offset_right = 2394.0
 offset_bottom = 1083.4983
 scale = Vector2(0.30519003, 0.22230628)
 texture_hover = ExtResource("2_xt0wj")
+
+[node name="Epilogue" type="Node2D" parent="." unique_id=169120520]
+visible = false
+
+[node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=1756692712]
+position = Vector2(583, 305)
+scale = Vector2(0.42018038, 0.42018038)
+sprite_frames = SubResource("SpriteFrames_kwgsv")
+autoplay = "default"
+
+[node name="Drops" type="AnimatedSprite2D" parent="Epilogue" unique_id=1372129074]
+position = Vector2(611, 307.00003)
+rotation = -0.00789056
+scale = Vector2(0.3189879, 0.3312868)
+sprite_frames = SubResource("SpriteFrames_k8pyx")
+animation = &"drops"
+autoplay = "drops"
 
 [connection signal="pressed" from="Mine" to="." method="_on_to_mine_pressed"]
 [connection signal="pressed" from="Lake" to="." method="_on_lake_pressed"]

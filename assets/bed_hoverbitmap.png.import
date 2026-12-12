@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://drbidy8n2iw3o"
+path="res://.godot/imported/bed_hoverbitmap.png-c6ff202c751db41c977da4aff9f3a65c.res"
+
+[deps]
+
+source_file="res://assets/bed_hoverbitmap.png"
+dest_files=["res://.godot/imported/bed_hoverbitmap.png-c6ff202c751db41c977da4aff9f3a65c.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

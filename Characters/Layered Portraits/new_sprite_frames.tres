@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://bnxea0w4e1ymo" path="res://sprites/Juniper/Face/Juniper mouth talking.png" id="6_y6b68"]
 [ext_resource type="Texture2D" uid="uid://dftrfebwab80v" path="res://sprites/Juniper/Juniper_Serious_1.png" id="7_uds0a"]
 [ext_resource type="Texture2D" uid="uid://brnv1exyh4fdp" path="res://sprites/Juniper/Juniper_Serious_2.png" id="8_y6b68"]
+[ext_resource type="Texture2D" uid="uid://cw6i5d5epdh48" path="res://sprites/Dagger/Side/side dagger mouth talking.png" id="9_d1ki5"]
 [ext_resource type="Texture2D" uid="uid://cdeaglq18vs10" path="res://sprites/Lady/Body/Lady Base.png" id="9_uds0a"]
 [ext_resource type="Texture2D" uid="uid://cqsc8m1e2fcu6" path="res://sprites/Juniper/Serious/Juniper_Down_MouthTalking.png" id="10_ukb5w"]
 [ext_resource type="Texture2D" uid="uid://hv762i0ywa1t" path="res://sprites/Lady/Face/Lady Mouth Open.png" id="10_y6b68"]
@@ -79,6 +80,17 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Dagger Default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_uds0a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_d1ki5")
+}],
+"loop": 1,
+"name": &"Dagger_side_talking",
 "speed": 5.0
 }, {
 "frames": [{

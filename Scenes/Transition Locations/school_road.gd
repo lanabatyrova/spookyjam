@@ -52,4 +52,4 @@ func _on_to_silver_street_pressed() -> void:
 
 
 func _on_gradsign_pressed() -> void:
-	pass # Replace with function body.
+	Dialogic.start("res://Scenes/Hallway/Grad_Sign.dtl")

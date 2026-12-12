@@ -10,8 +10,10 @@
 [ext_resource type="Texture2D" uid="uid://c1qaqf1ts0ebq" path="res://assets/Pickup Items/meds_hover.tres" id="9_c32kn"]
 [ext_resource type="BitMap" uid="uid://dqaatxbj0o8mp" path="res://assets/Pickup Items/belt_bitmap.png" id="9_q7j6m"]
 [ext_resource type="AudioStream" uid="uid://bumedealt00y0" path="res://audio/ambient sounds/Lizzys room.mp3" id="12_5csp6"]
+[ext_resource type="Texture2D" uid="uid://cx8o70egjchsl" path="res://assets/bedhover.tres" id="13_68aec"]
 [ext_resource type="Texture2D" uid="uid://c0yvae0vo8rqp" path="res://assets/Locations/Lizzy_Bedroom_Day.png" id="13_1302f"]
 [ext_resource type="Texture2D" uid="uid://bj07tb2krexk0" path="res://assets/Locations/lizzy bedroom exit.png" id="13_bbpvs"]
+[ext_resource type="BitMap" uid="uid://drbidy8n2iw3o" path="res://assets/bed_hoverbitmap.png" id="14_68aec"]
 [ext_resource type="Texture2D" uid="uid://w5cwcpl7vu25" path="res://assets/Locations/Lizzy_Bedroom_Night.png" id="14_bbpvs"]
 
 [node name="Lizzy\'sRoom" type="Node2D" unique_id=1457501583]
@@ -63,6 +65,15 @@ rotation = -0.0019488996
 scale = Vector2(0.6186468, 0.5525574)
 texture_hover = ExtResource("13_bbpvs")
 
+[node name="Bed" type="TextureButton" parent="." unique_id=726357568]
+offset_left = 592.0
+offset_top = -21.000002
+offset_right = 2470.0
+offset_bottom = 1973.0
+scale = Vector2(0.33955726, 0.33856687)
+texture_hover = ExtResource("13_68aec")
+texture_click_mask = ExtResource("14_68aec")
+
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=91442729]
 stream = ExtResource("12_5csp6")
 volume_db = -4.763
@@ -72,3 +83,4 @@ parameters/looping = true
 [connection signal="pressed" from="Belt" to="Belt" method="_on_pressed"]
 [connection signal="pressed" from="SewingKit" to="SewingKit" method="_on_pressed"]
 [connection signal="pressed" from="HallwayButton" to="." method="_on_hallway_button_pressed"]
+[connection signal="pressed" from="Bed" to="." method="_on_bed_pressed"]

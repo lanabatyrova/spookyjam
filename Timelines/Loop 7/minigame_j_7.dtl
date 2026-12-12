@@ -133,13 +133,16 @@ if {is_success} == true:
 		Valerie: is from a place of uncertainty, which is completely normal for someone your age.
 		Valerie: You may feel in control,
 		Valerie: but this time loop is trapping you just as much as it’s trapping us.
-		Valerie: There is no winning.
-		Valerie: no gaming the system.
-		Valerie: You must see that.
-		Valerie: Don’t ignore that feeling of fear.
+		Juniper: It's better than the alternative.
+		Juniper: You're a logical person, Valerie.
+		Juniper: this is the only way to keep everyone safe.
+		Valerie: There is no winning against the inevitable...
+		Valerie: Hold onto that feeling of fear, see where it guides you.
 		Valerie: We will face it together.
 		Valerie: As a team.
+		Valerie: you are not alone.
 		Lizzy: Well said, Val.
+		Juniper: the inevitable...
 		...
 		leave Valerie
 		leave Foreground [animation="Instant Out"]

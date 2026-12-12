@@ -60,7 +60,7 @@ if {current_decision} == true:
 	- TWO by FOur. that's the wood thing.
 	- I've totally done this exam before.
 	- yeah, I got nothing.
-	[background scene="res://Scenes/Cutscenes/Hallway_To_Scale.tscn" fade="0.5"]
+	[background scene="res://assets/Locations/School/hallway_to_scale.png" fade="0.5"]
 	join Barb lefter [animation="Fade In" z_index="1"]
 	join Juniper midleft [animation="Fade In" wait="true" mirrored="true"]
 	[wait time="0.2"]

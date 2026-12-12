@@ -42,6 +42,7 @@
 [ext_resource type="Texture2D" uid="uid://d1x774ytfek0p" path="res://sprites/Barb/Grad/Barb_Grad_Arm1.png" id="22_mi4ng"]
 [ext_resource type="Texture2D" uid="uid://cm5kyhf8blx68" path="res://sprites/Barb/Face/Barb_Hair_Above.png" id="37_bm8g0"]
 [ext_resource type="Texture2D" uid="uid://bl45cyppdk3t6" path="res://sprites/Extras/Graduation/Barb Graduation.png" id="40_bqxga"]
+[ext_resource type="Texture2D" uid="uid://cn0i66rbxlqb5" path="res://sprites/Barb/Arms/Barb_Arm_Item.png" id="42_sbva4"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6ylmb"]
 animations = [{
@@ -291,6 +292,10 @@ texture = ExtResource("17_ugbqm")
 [node name="2" type="Sprite2D" parent="ArmR" unique_id=1040054384]
 visible = false
 texture = ExtResource("18_agfrc")
+
+[node name="Sewing" type="Sprite2D" parent="ArmR" unique_id=1483302047]
+visible = false
+texture = ExtResource("42_sbva4")
 
 [node name="Cap" type="Sprite2D" parent="." unique_id=668384224]
 visible = false

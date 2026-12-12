@@ -45,7 +45,7 @@ VO: uh....
 [even more rustling pages]
 Question 30: Solve dy over dx=1y with y(0)=5.
 VO: ...
-[background scene="res://Scenes/Cutscenes/Hallway_To_Scale.tscn" fade="0.0"]
+[background scene="res://assets/Locations/School/hallway_to_scale.png" fade="0.0"]
 audio music "res://audio/Music/Water Prelude.mp3" [volume="-15.0"]
 join Barb (Animated) lefter [animation="Fade In" z_index="1" extra_data="show Eyes/Side"]
 join Juniper (Animated) midleft [animation="Fade In" wait="true" mirrored="true"]

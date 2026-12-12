@@ -34,9 +34,19 @@
 [ext_resource type="Texture2D" uid="uid://cochuaks2sn4l" path="res://sprites/Dagger/Arms/dagger arm R 1.png" id="26_10sf3"]
 [ext_resource type="Texture2D" uid="uid://cjexqg62vegnq" path="res://sprites/Dagger/Arms/dagger arm r 2.png" id="27_3xu05"]
 [ext_resource type="Texture2D" uid="uid://62fpfvlo0y1" path="res://sprites/Dagger/Arms/dagger arm R 3.png" id="28_b6xcg"]
+[ext_resource type="Texture2D" uid="uid://dbisffvyq015i" path="res://sprites/Dagger/Side/side dagger eye closed.png" id="29_0ik5q"]
 [ext_resource type="Texture2D" uid="uid://bd7aapisuv1ss" path="res://sprites/Dagger/Grad/Dagger_Grad_Arm2.png" id="30_02kx4"]
 [ext_resource type="Texture2D" uid="uid://sjfr3iowvwql" path="res://sprites/Dagger/Grad/Dagger_Grad_Body.png" id="31_p6gha"]
 [ext_resource type="Texture2D" uid="uid://fsl74dnnum42" path="res://sprites/Dagger/Grad/Dagger_Grad_Arm1.png" id="32_yct3w"]
+[ext_resource type="Texture2D" uid="uid://br6mwf0x8rrid" path="res://sprites/Dagger/Face/dagger brows sad.png" id="34_3xu05"]
+[ext_resource type="Texture2D" uid="uid://bx5f3djax1ckn" path="res://sprites/Dagger/Side/side dagger face.png" id="34_10sf3"]
+[ext_resource type="Texture2D" uid="uid://cbc675sc5axo5" path="res://sprites/Dagger/Side/side dagger eye default.png" id="35_3xu05"]
+[ext_resource type="Texture2D" uid="uid://ble2dat5n6ag0" path="res://sprites/Dagger/Side/side dagger eye side.png" id="36_b6xcg"]
+[ext_resource type="Texture2D" uid="uid://b36374kffyn7f" path="res://sprites/Dagger/Side/side dagger brow default.png" id="37_y5j01"]
+[ext_resource type="Texture2D" uid="uid://bhrf812doardt" path="res://sprites/Dagger/Side/side dagger brow down.png" id="38_20qfx"]
+[ext_resource type="Texture2D" uid="uid://bethjnbix0ppm" path="res://sprites/Dagger/Side/side dagger bro concerned.png" id="39_4nrp1"]
+[ext_resource type="Texture2D" uid="uid://cfdar8jta1shr" path="res://sprites/Dagger/Side/side dagger brow up.png" id="40_e3oe0"]
+[ext_resource type="Texture2D" uid="uid://h1q1vnia5kb8" path="res://sprites/Dagger/Side/side dagger hair front.png" id="41_mlf87"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_i2tuu"]
 animations = [{
@@ -85,6 +95,17 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Dagger Blinking V2",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 7.0,
+"texture": ExtResource("2_ejb31")
+}, {
+"duration": 0.5,
+"texture": ExtResource("29_0ik5q")
+}],
+"loop": 1,
+"name": &"Dagger side blinking",
 "speed": 2.0
 }, {
 "frames": [],
@@ -229,8 +250,46 @@ texture = ExtResource("20_rd4wj")
 visible = false
 texture = ExtResource("21_xlirh")
 
-[node name="Animated" type="Node2D" parent="." unique_id=116267026]
+[node name="Sad" type="Sprite2D" parent="Brows" unique_id=791152550]
 visible = false
+texture = ExtResource("34_3xu05")
+
+[node name="Side" type="Node2D" parent="." unique_id=1328790120]
+visible = false
+
+[node name="Head" type="Sprite2D" parent="Side" unique_id=158049940]
+texture = ExtResource("34_10sf3")
+
+[node name="Eye" type="Sprite2D" parent="Side" unique_id=1840746058]
+texture = ExtResource("35_3xu05")
+
+[node name="Side" type="Sprite2D" parent="Side" unique_id=2046169226]
+visible = false
+texture = ExtResource("36_b6xcg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Side" unique_id=1598774703]
+visible = false
+sprite_frames = SubResource("SpriteFrames_vgl7g")
+animation = &"Dagger side blinking"
+autoplay = "Dagger side blinking"
+frame_progress = 0.5993158
+
+[node name="Brow" type="Sprite2D" parent="Side" unique_id=2099223951]
+texture = ExtResource("37_y5j01")
+
+[node name="BrowSad" type="Sprite2D" parent="Side" unique_id=1724972794]
+visible = false
+texture = ExtResource("38_20qfx")
+
+[node name="BrowMad" type="Sprite2D" parent="Side" unique_id=1652124079]
+visible = false
+texture = ExtResource("39_4nrp1")
+
+[node name="BrowUp" type="Sprite2D" parent="Side" unique_id=1315593797]
+visible = false
+texture = ExtResource("40_e3oe0")
+
+[node name="Animated" type="Node2D" parent="." unique_id=116267026]
 
 [node name="Talking" type="AnimatedSprite2D" parent="Animated" unique_id=1314271138]
 sprite_frames = ExtResource("3_m4g7y")
@@ -242,6 +301,21 @@ libraries/ = SubResource("AnimationLibrary_iodpf")
 autoplay = &"Talking"
 
 [node name="Layer2" type="Sprite2D" parent="Animated" unique_id=117471692]
+
+[node name="Side" type="AnimatedSprite2D" parent="Animated" unique_id=815260769]
+visible = false
+sprite_frames = ExtResource("3_m4g7y")
+animation = &"Dagger_side_talking"
+autoplay = "Dagger_side_talking"
+frame_progress = 0.6430078
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Animated/Side" unique_id=1107467048]
+libraries/ = SubResource("AnimationLibrary_iodpf")
+autoplay = &"Talking"
+
+[node name="sidehairfront" type="Sprite2D" parent="." unique_id=18936115]
+visible = false
+texture = ExtResource("41_mlf87")
 
 [node name="Trenchcoat_front" type="Sprite2D" parent="." unique_id=1629035811]
 texture = ExtResource("25_0ik5q")

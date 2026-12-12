@@ -63,7 +63,7 @@ else:
 	VO: i hate it when he's right.
 
 label C1
-if {choice} == 3.0:
+if {choice} == 4.0:
 	jump C1_after
 else:
 	jump C1_choices
@@ -72,7 +72,8 @@ label C1_choices
 	set {Choices.C_1} += 1.0
 	Lizzy: are you two going to grad?
 	Dagger: are we invited
-	Lizzy: sure, why not.
+	Lizzy: sure,
+	Lizzy: why not.
 	Lizzy: i think it's going to be pretty awesome.
 	Knightmare: i would be honored to attend the festival.
 	Lizzy: it's not really a festival...
@@ -112,25 +113,44 @@ label C1_choices
 	VO: it's probably best if they stay far away from each other.
 	jump C1
 
+- [VO] I should give back Lady's book. | [if {Choices.C_4} == 0.0] [else="hide"]
+	set {Choices.C_4} += 1.0
+	Lizzy: Oh, before I forget.
+	join "Strike Ball" (Shakespeare_Epilogue) midright [z_index="3"]
+	Lizzy: Here's your book back, Lady.
+	do GameState.give_away_item("pocket_shakespeare")
+	update "Strike Ball" left [z_index="3" move_time="0.5"]
+	Knightmare: Ah.
+	Knightmare: that's where it went.
+	leave "Strike Ball" [animation="Fade Out Up" wait="true"]
+	update Knightmare [extra_data="show ArmL/2, hide ArmL/1, show Book"]
+	Lizzy: I found it in one of the loops.
+	Lizzy: and then you stabbed me with a sword.
+	update Knightmare [extra_data="hide ArmL/2, show ArmL/1, hide Book"]
+	Knightmare: classic.
+	Knightmare: thank you for returning it.
+	Knightmare: I will spend the next hour burning it to symbolize the burning of my old persona,
+	Knightmare: using one of your industrial ovens.
+	Lizzy: sounds fun!
+	Lizzy: but maybe don't do that.
+	Knightmare: It has already been decided.
+	VO: Dad will probably understand.
+	VO: he's all about supporting women.
+
 label C1_after
 Lizzy: well, I gotta go.
 Dagger: see you shortly, Elizabeth.
 Knightmare: show your enemies no mercy.
-Lizzy: Oh, before I forget.
-Lizzy: Here's your book back, Lady.
-do GameState.give_away_item("pocket_shakespeare")
-Knightmare: Ah.
-Knightmare: that's where it went.
-Lizzy: I found it in one of the loops.
-Lizzy: and then you stabbed me with a sword.
-Knightmare: classic.
-Knightmare: thank you for returning it.
-Knightmare: I will spend the next hour burning it to symbolize the burning of my old persona.
-Lizzy: sounds fun!
-Lizzy: bye.
+Lizzy: you know, Knightmare,
+Lizzy: you were once my enemy.
+Knightmare: funny that you think otherwise.
+VO: hm.
+VO: I'm not going to think too deeply about that.
+Lizzy: bye, i guess.
+Dagger: farewell.
 set {Choices.C_1} = 0
 set {Choices.C_2} = 0
 set {Choices.C_3} = 0
-do ProgressionTracker.complete_requirement("8","ld_dialog")
+do ProgressionTracker.complete_requirement("8", "ld_dialog")
 leave --All-- [animation="Fade Out Down"]
 [background arg="#000000ff" fade="1.0" wait="true"]
