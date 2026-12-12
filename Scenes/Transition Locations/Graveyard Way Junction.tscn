@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://cyrr4taechjl0" path="res://Scenes/Transition Locations/graveyard_way_junction.gd" id="1_i3qat"]
 [ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="3_i3qat"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="3_u2sd0"]
+[ext_resource type="Texture2D" uid="uid://i2t4oi5qrsr5" path="res://assets/Locations/Temp/Graveyard Way to Mine Street and City Road Night.png" id="3_ycbig"]
 [ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="5_ru58a"]
 [ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="6_ycbig"]
 [ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="7_5yf0b"]
@@ -75,9 +76,10 @@ scale = Vector2(0.60838026, 0.60838026)
 texture = ExtResource("1_h7m7u")
 
 [node name="Night" type="Sprite2D" parent="." unique_id=330645853]
+visible = false
 position = Vector2(578, 325.99997)
 scale = Vector2(0.60838026, 0.60838026)
-texture = ExtResource("1_h7m7u")
+texture = ExtResource("3_ycbig")
 
 [node name="Mine Street" type="TextureButton" parent="." unique_id=2009761370]
 offset_left = -106.00003

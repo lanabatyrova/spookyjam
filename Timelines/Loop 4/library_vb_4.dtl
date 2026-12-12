@@ -1,7 +1,6 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
 join Barb (Close Up) left [animation="Fade In Up"]
 join Valerie (Close Up) right [animation="Fade In Up" mirrored="true"]
-update Barb (Close Up) [animation="Fade In Up"]
 Barb: I just don’t think it’s going to be easy reaching through to him.
 Barb: There’s nothing in there. Just cartoons and like, those swirly lollipops you get at the amusement park.
 update Valerie

@@ -36,7 +36,7 @@ if {is_success} == true:
 		Juniper: It’s for the best.
 		Lizzy: You don’t have to protect my feelings, Jay.
 		Lizzy: I’m proud of you.
-		Juniper: ...
+		 ...
 		Juniper: It’s not that...
 		Juniper: You wouldn’t understand...
 		VO: Hm. It doesn’t seem to be working.
@@ -78,6 +78,7 @@ audio music - [fade="4.0"]
 
 do GameState.end_minigame()
 do GameState.learn_dialogue_fact("juniper_minigame_5_done")
+update Juniper (Animated) left
 Juniper: Enough!
 join Lizzy right [animation="Slide From Right"]
 Lizzy: I don't get it, I feel like I'm making valid points here!
@@ -119,5 +120,5 @@ Dagger: Have you considered the stress of your day-to-day life has finally gotte
 VO: He sounds like Valerie before I convinced her.
 VO: If I’m going to stop Lady MacDeath, I should probably get him on board.
 VO: Here goes nothing I guess.
-leave Lizzy [animation="Fade Out Down"]
+leave --All-- [animation="Fade Out Down"]
 jump minigame_d_5/

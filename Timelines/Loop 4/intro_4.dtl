@@ -44,7 +44,7 @@ Barb: Like golf.
 join "black screen" center [animation="Fade In" length="2.0" wait="true" z_index="1"]
 VO: She's just going to keep going like this forever.
 join "Strike Ball" (Watch) righter
-update Lizzy right [mirrored="true" extra_data="show Loop3,  hide ArmsR/1, hide ArmsL/1"]
+update Lizzy right [mirrored="true" extra_data="show Loop3,  hide ArmsR/1, hide ArmL/1"]
 update "Strike Ball" [animation="Bounce" length="1.9" repeat_forever="true"]
 leave "black screen" [animation="Fade Out" length="1.1" wait="true"]
 Barb: eventually they figure out what's going on,
@@ -64,7 +64,7 @@ Lizzy: oh I still have it.
 Lizzy: yeah, I guess so.
 Barb: this is terrible!
 Barb: how do I get stuff to stay in my pockets?
-Lizzy: to be completely honest, I don't know
+Lizzy: to be completely honest, I don't know.
 Barb: ugh
 Barb: you better figure it out because I'm this close to loosing it.
 [wait time="1.3"]
@@ -84,5 +84,6 @@ leave Barb [animation="Fade Out Down"]
 audio "res://audio/Phone Close.mp3"
 [Phone clicks]
 VO: not even a goodbye?
+update Lizzy [extra_data="hide Eyes/Side"]
 VO: I should probably tell Noah and Juniper about the time loop next,
 VO: leaving Valerie with Barb seems unnecessarily cruel.
