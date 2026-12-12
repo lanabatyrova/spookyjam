@@ -5,7 +5,7 @@ audio music "res://audio/Music/Lizzy Springs theme edited.wav"
 audio music -
 [background arg="res://Temp Assets/wp3597497-3635545115.jpg" fade="0.0"]
 [clear time="1.0"]
-if {cur_day} == "0":
-	jump prologue_1/
-else
+if {cur_day} >= 5.0:
 	jump intro_epilogue/
+else:
+	jump prologue_1/

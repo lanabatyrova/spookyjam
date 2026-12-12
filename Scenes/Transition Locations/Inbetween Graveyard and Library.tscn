@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://t8pcpl234j3b" path="res://Scenes/Transition Locations/inbetween_graveyard_and_library.gd" id="1_m0gv6"]
 [ext_resource type="Texture2D" uid="uid://d1642dek4lcml" path="res://assets/Locations/Main-Silver.png" id="2_wa1gx"]
 [ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="3_ef241"]
+[ext_resource type="Texture2D" uid="uid://cccej7l88fxos" path="res://assets/Locations/Main-Silver_night.png" id="3_m04v3"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="4_3t6sk"]
 [ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="5_3pxte"]
 [ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="6_m04v3"]
@@ -78,7 +79,7 @@ texture = ExtResource("2_wa1gx")
 visible = false
 position = Vector2(570.00006, 324)
 scale = Vector2(0.6280927, 0.68390816)
-texture = ExtResource("2_wa1gx")
+texture = ExtResource("3_m04v3")
 
 [node name="MainStreet" type="TextureButton" parent="." unique_id=1201312863]
 offset_left = 1522.0002

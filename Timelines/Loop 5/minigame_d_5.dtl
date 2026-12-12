@@ -74,7 +74,7 @@ leave MGBG [animation="Fade Out" length="1.5"]
 leave Minigame [animation="Fade Out" length="1.5"]
 [background arg="res://assets/Locations/street night cropped.png" fade="1.5" wait="true"]
 audio music - [fade="4.0"]
-update Dagger left [move_time="0.5"]
+update Dagger (Animated) left [move_time="0.5"]
 Dagger: It doesn’t make any sense.
 join Lizzy right [animation="Slide From Right"]
 Lizzy: Like it or not, she's added trapping me in an endless time loop to her ultimate revenge plan, so that's great.

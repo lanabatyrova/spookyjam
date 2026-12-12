@@ -1,6 +1,6 @@
 join Valerie (Close Up) left [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
-join Lizzy (Close Up) right [animation="Slide From Right"]
+join Lizzy (Close Up) right [animation="Slide From Right" extra_data="show Eyes/Side"]
 do GameState.learn_fact("j_clairvoyance")
 Valerie: Elizabeth, excellent. How are you faring?
 Lizzy: All I've managed to accomplish so far is be eaten by zombies twice and stabbed.

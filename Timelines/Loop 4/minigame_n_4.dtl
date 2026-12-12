@@ -1,7 +1,7 @@
 do GameState.start_minigame()
 [background arg="res://assets/Minigame/minigame_bg.png" fade="1.0" transition="Push Up"]
 join MGBG center [extra_data="show N" animation="Fade In" length="1.0" z_index="-8"]
-join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="-5"]
+join Minigame (Strike0) center [animation="Slide In Up" length="1.0" z_index="1"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
 join Noah (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" z_index="-6" extra_data="show Eyes/Side"]
 join Item (Machine) center [animation="Fade In" z_index="-7"]
@@ -27,6 +27,7 @@ if {is_success} == true:
 		Lizzy: but actually you dropped the bottle and all of them fell down the toilet.
 		...
 		Noah: lucky guess.
+		...
 	elif {current_item} == "belt":
 		Lizzy: your machines fan belt may look like its in pristine condish, but actually it isn't!
 		Lizzy: Check for yourself, the material is cheap fake leather.
@@ -38,6 +39,7 @@ if {is_success} == true:
 		Noah: I owe you one.
 		Lizzy: how about you believe me about the time loop.
 		Noah: I'll think about it.
+		...
 	
 	elif {current_item} == "n_detention":
 		Lizzy: any second Principal Kenzie is going to walk in and catch you red handed with your machine.
@@ -75,7 +77,7 @@ if {is_success} == true:
 		Lizzy: Time. Loop.
 	
 	set {strikes_number} += 1.0
-	join "Strike Ball" leftmost [animation="Zoom In" length="9.0"]
+	join "Strike Ball" leftmost [animation="Zoom In" length="9.0" extra_data="3"]
 	leave "Strike Ball" [animation="Slide To Right" length="1.1" wait="true"]
 	if {strikes_number} == 1.0:
 		update Minigame (Strike1)

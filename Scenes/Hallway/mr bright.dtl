@@ -41,15 +41,29 @@ elif {cur_day} == 5.0:
 	"Mr Bright": Feel free to look in the lost and found before you head out.
 	"Mr Bright": There's a bunch of stuff nobody's claimed yet.
 elif {cur_day} == 6.0:
-	"Mr Bright": Hey, Lizzy.
-	Lizzy: I am so excited for graduation.
-	"Mr Bright": oh, excellent.
-	"Mr Bright": Your progress in school was remarkable,
-	"Mr Bright": You should be proud of all your hard work.
-	VO: Mr. Bright is a nice guy.
-	VO: I wonder if he believes in time loops.
-	"Mr Bright": Feel free to look in the lost and found before you head out.
-	"Mr Bright": There's a bunch of stuff nobody's claimed yet.
+	if {interaction} == "night":
+		join Noah (Close Up) midright [z_index="-1" mirrored="true"]
+		join Barb (Close Up) righter [mirrored="true"]
+		"Mr Bright": Hey, Lizzy,
+		"Mr Bright": and Barb and Noah.
+		Barb: Hello.
+		Noah: heya!
+		"Mr Bright": Can I help you guys with anything?
+		Lizzy: we just wanted to say hi.
+		"Mr Bright": you really should be getting ready for graduation tomorrow!
+		Lizzy: bye, Mr. Bright.
+	else:
+		"Mr Bright": Hey, Lizzy.
+		Lizzy: I am so excited for graduation.
+		"Mr Bright": oh, excellent.
+		"Mr Bright": Your progress in school was remarkable,
+		"Mr Bright": You should be proud of all your hard work.
+		VO: Mr. Bright is a nice guy.
+		VO: I wonder if he believes in time loops.
+		"Mr Bright": Feel free to look in the lost and found before you head out.
+		"Mr Bright": There's a bunch of stuff nobody's claimed yet.
+
+
 elif {cur_day} == 7.0:
 	join Noah (Close Up) midright [z_index="-1" mirrored="true"]
 	join Barb (Close Up) righter [mirrored="true"]

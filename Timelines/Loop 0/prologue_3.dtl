@@ -2,8 +2,8 @@
 [dress shopping montage]
 [background scene="res://Scenes/Cutscenes/Diner_Prologue.tscn" fade="0.0"]
 join Foreground center [z_index="1"]
-join Lizzy (Close Up) righter [animation="Fade In" length="1.0" extra_data="hide Legs/Legs2"]
-join Barb (Close Up) lefter [animation="Fade In" length="1.0" extra_data="hide Legs"]
+join Lizzy (Close Up) righter [animation="Fade In" length="1.0" extra_data="hide Legs/Legs2, show Eyes/Side"]
+join Barb (Close Up) lefter [animation="Fade In" length="1.0" extra_data="hide Legs, show Eyes/Side"]
 join Juniper (Close Up) midleft [animation="Fade In" length="1.0" z_index="-1" extra_data="hide Body/Legs"]
 join etc (Diner Legs 1) center [animation="Instant In" z_index="-2"]
 Lizzy: I never want to see a dress again.

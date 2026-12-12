@@ -6,14 +6,14 @@ Lizzy: there you are.
 update Barb [extra_data="show Eyes/Side"]
 Barb: uh, can I help you?
 Lizzy: I need to talk with you about something important.
-Barb: can you make it quick because I'm going dress shopping with Juniper.
-Barb: You're welcome to come by the way,
-Barb: kinda rude of you to ignore us all day only to demand council with me right now.
+Barb: can you make this quick,
+Barb: because I'm in the middle of grad prep.
+Lizzy: stop what you're doing right now.
+Barb: kinda rude of you to ignore me all day only to demand my attention right now.
 Lizzy: Once I tell you what's been going on,
-Lizzy: buying a dress will the least of your problems.
+Lizzy: your dress will be the least of your worries.
 Lizzy: We're stuck in a time loop.
 update Barb [extra_data="show Eyes/Roll"]
-Barb: You are unbelievable.
 Barb: I don't know what I expected.
 update Barb [extra_data="hide Eyes/Roll"]
 Lizzy: I swear I'm telling the truth!

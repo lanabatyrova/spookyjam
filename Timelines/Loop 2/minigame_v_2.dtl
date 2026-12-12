@@ -3,7 +3,7 @@ do GameState.start_minigame()
 join MGBG center [animation="Slide In Up" length="1.0" extra_data="show V"]
 join Minigame (Strike0) center [animation="Slide In Up" length="1.0" wait="true" z_index="2"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
-join Valerie (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" z_index="1"]
+join Valerie (Minigame) center [mirrored="false" fade="Fade Cross" fade_length="0.9" move_time="1.0" z_index="1" extra_data="show Eyes/Side"]
 [wait time="1.5"]
 Lizzy: I have proof!
 Valerie: Alright then.
@@ -20,23 +20,26 @@ if {is_success} == true:
 		Lizzy: you used it to disprove my time loop theory.
 		Lizzy: you also told me he was killed in a sailing accident?
 		Valerie: it was never proven a murder, but I have my suspicions...
+		...
 	
 	elif {current_item} == "v_future_worries":
 		Lizzy: you didn't always want to be a keeper, but you felt pressured by your father and your grandma.
 		Lizzy: It became too much so you dropped out of university,
 		Lizzy: and then travelled around Scotland for two years and hung out with sheep.
 		Lizzy: Eventually your dad dragged you back and you agreed to work with him.
-		Valerie: ...
+		...
 		Valerie: I don't see how you would know...
 		Valerie: Unless you contacted my father, but that's rather unlikely.
+		...
 	
 	elif {current_item} == "pocket_watch":
 		Lizzy: well, if I'm not in a time loop, then why do I have your pocket watch?
 		Valerie: huh, that's strange. It's not in my pocket...
 		Lizzy: yeah, because you gave it to me, for good luck because you thought I was having a mental breakdown.
 		Valerie: it's quite lucky.
-		Valerie: ...
+		...
 		Valerie: that is strange.
+		...
 	
 	set {strikes_number} += 1.0
 	join "Strike Ball" leftmost [animation="Zoom In" length="9.0" z_index="3"]

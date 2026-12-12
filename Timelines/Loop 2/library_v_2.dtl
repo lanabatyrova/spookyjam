@@ -1,6 +1,6 @@
 join Valerie (Close Up) left [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
-join Lizzy (Close Up) right [animation="Slide From Right"]
+join Lizzy (Close Up) right [animation="Slide From Right" extra_data="show Eyes/Side"]
 Lizzy: Val-
 Valerie: Ah, Elizabeth, aren’t you supposed to be-
 Lizzy: I need your help.
@@ -21,5 +21,5 @@ VO: There has to be a way to convince her. Think, Lizzy, Think!
 VO: It’s just like the pitcher’s mound.
 VO: Ready the ball,
 VO: and throw!
-leave Lizzy [animation="Fade Out Down" wait="true"]
+leave --All--  [animation="Fade Out Down" wait="true"]
 jump minigame_v_2/

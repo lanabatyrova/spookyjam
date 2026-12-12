@@ -30,7 +30,7 @@ join Barb rightmost [animation="Fade In" length="0.3" mirrored="true"]
 join Lizzy midleft [animation="Fade In" length="0.3" mirrored="true"]
 join Valerie leftmost [animation="Fade In" length="0.3"]
 join Juniper righter [animation="Fade In" length="0.3" mirrored="true"]
-[background arg="res://assets/Locations/Library/library chats.png" fade="0.3" wait="true"]
+[background arg="res://assets/Locations/Library/library_to_scale.png" fade="0.3" wait="true"]
 update Noah [animation="Bounce"]
 Noah: So, the entire fate of the world depends on if Lizzy can pass Mr. Burke’s english final?
 update Lizzy [animation="Shake X" length="1.0"]

@@ -75,9 +75,8 @@ elif {interaction} == "hat":
 		VO: they all look brand new too.
 		VO: weird...
 	elif {cur_day} == 5:
-		VO: Maybe I should hire Noah to make a poster for me.
-		VO: Help! Trapped in a time loop!
-		VO: he'd probably do it.
+		VO: This isn't silk...
+		VO: but it's close enough.
 	elif {cur_day} == 6:
 		VO: "LSMHW Prop Department, Vancouver, British Columbia."
 		VO: huh,
@@ -178,3 +177,9 @@ elif {interaction} == "pompoms":
 		VO: what is she planning?
 	elif {cur_day} == 8:
 		VO: here's to another epic cheer routine.
+		
+elif {interaction} == "6":
+			Barb: oh no,
+			Barb: don't tell me you took that awesome belt and gave it to Noah!
+			Noah: hehe.
+			Lizzy: for the greater good, barb!

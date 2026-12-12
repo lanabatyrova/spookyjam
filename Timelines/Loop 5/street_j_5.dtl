@@ -8,6 +8,6 @@ Juniper: Lizzy, I’ve been meaning to talk to you too.
 Lizzy: Listen, we’re stuck in a time loop and it’s all because Lady MacDeath wants to make me suffer or something,
 update Juniper [extra_data="show Mouth/Unamused, hide Mouth/Default"]
 ...
-leave Lizzy [animation="Fade Out Down"]
+leave --All--  [animation="Fade Out Down"]
 
 jump minigame_j_5/

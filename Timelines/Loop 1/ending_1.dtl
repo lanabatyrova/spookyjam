@@ -1,5 +1,5 @@
 [wait time="0.5"]
-join Lizzy (Animated) right [animation="Fade In" length="0.9"]
+join Lizzy (Animated) right [animation="Fade In" length="0.9" extra_data="show Eyes/Side"]
 [background arg="res://assets/Locations/street night new.png" fade="1.0"]
 VO: Well, that could've been better.
 [wait time="0.4"]
@@ -18,12 +18,12 @@ Lizzy: See, check my pulse!
 Lizzy: actually you can probably hear it with your creepy vampire powers or what ever.
 Lizzy: When will you get it through your thick lucious curls!
 Lizzy: There’s more going on.
-Dagger: …
+ …
 Dagger: I apologize for getting in the way.
 update Dagger offleft [wait="true" mirrored="true" move_time="0.5"]
 Lizzy: Dagger—
 Lizzy: I didn’t.
-Lizzy: …
+…
 leave Lizzy [animation="Fade Out"]
 [background arg="#000000ff" fade="1.0" wait="true"]
 [background arg="res://assets/to be continued.png" fade="1.0" wait="true"]

@@ -1,17 +1,18 @@
-join Lizzy (Animated) center [animation="Fade In" length="0.9" extra_data="show Mouth/Closed, hide Mouth/Default"]
+join Lizzy (Animated) center [animation="Fade In" length="0.9" extra_data="show Mouth/Closed, hide Mouth/Default, show Eyes/Wide"]
 [background arg="res://assets/Locations/graveyard_night.png" fade="1.0"]
 audio music "res://audio/Music/Celtic Impulse.mp3" [volume="-10.0"]
-join "Strike Ball" (Shakespeare) center
+join "Strike Ball" (Shakespeare) midleft
 VO: Huh. What's this?
 VO: The Complete works of shakespeare?
 VO: ...
 VO: Wow, this this is heavily annotated.
 VO: Not a casual fan.
+update Lizzy [extra_data="show Eyes/Side, hide Eyes/Wide"]
 leave "Strike Ball" 
 VO: Alright, time to stop this once and for all.
 VO: I hope i'm not too late.
-join "Lady MacDeath" left [animation="Fade In" length="3.0" wait="true" extra_data="show Mouth/Smile wide, show Eyes/Side"]
-update Lizzy right [animation="Bounce" wait="true" extra_data="show Eyes/Side, hide Eyes/Wide"]
+join "Lady MacDeath" left [animation="Fade In" length="3.0" wait="true" extra_data="show Mouth/Smile wide, show Eyes/Side" z_index="1"]
+update Lizzy right [animation="Bounce" wait="true"]
 "Lady MacDeath": Elizabeth Springs, how wonderful for you to make an appearance-
 "Lady MacDeath": Wait a fortnight.
 "Lady MacDeath": That's my complete works of shakespeare book you've got clutched in your wretched teenage meddling hands!

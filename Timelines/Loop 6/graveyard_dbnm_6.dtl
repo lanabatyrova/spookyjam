@@ -40,7 +40,7 @@ audio music -
 update Lizzy [extra_data="show Legs/Walking, hide Legs/Legs2"]
 update Barb [extra_data="show Legs/Walking, hide Legs/2"]
 update Noah [extra_data="show Body/Walking, hide Body/Legs"]
-update Dagger [extra_data="show Body/Walking, hide Body/Legs, hide Body/Body"]
+update Dagger [extra_data="show Body/Walking, hide Body/Legs, show Body/Body"]
 [signal arg="move"]
 [background scene="res://Scenes/Cutscenes/Graveyard Movement.tscn" fade="0.0"]
 [Phone ringing]

@@ -6,6 +6,6 @@ Lizzy: Yeah...
 Lizzy: Thanks again for the watch.
 Valerie: Of course.
 Valerie: I trust you'll take good care of it.
-do GameState.mark_characters_as_spoken(["valerie])
+do GameState.mark_characters_as_spoken(["valerie"])
 leave --All-- [animation="Fade Out"]
 [background fade="0.5"]

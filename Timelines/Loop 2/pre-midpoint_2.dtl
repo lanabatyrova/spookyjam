@@ -2,9 +2,9 @@
 join Lizzy (Animated) right [mirrored="true"]
 
 Barb: Lizzy, wait.
-join Barb (Animated) left [animation="Slide From Left"]
+join Barb (Animated) left [animation="Slide From Left" extra_data="show Eyes/Side"]
 
-update Lizzy (Animated) [mirrored="true"]
+update Lizzy (Animated) [mirrored="true" extra_data="show Eyes/Side"]
 
 Lizzy: Barb?
 
@@ -33,7 +33,7 @@ Lizzy: I’ve got a lot of them.
 Barb: I mean...
 Barb: what are friends for?
 
-Lizzy: ...
+...
 Lizzy: I’m not used to you being this emotionally vulnerable.
 
 Barb: Ugh!
@@ -65,11 +65,11 @@ Lizzy: he’s not my boyfriend!
 
 Barb: Wake up and smell the graveyard dirt, Lizzy. Don’t throw away your life to go on some silly mission with no back up and expect us to sit back and watch.
 
-Lizzy: ...
+...
 Lizzy: It’s not a silly mission.
 Lizzy: she’s done something to us, and I’m going to fix it.
 
-Barb: ...
+...
 
 Barb: I’m going to tell you something extremely personal.
 
@@ -89,7 +89,7 @@ Barb: When I was six, I went to this summer camp called Little Oaks.
 Lizzy: I’ve heard of that place.
 Lizzy: Didn’t it shut down because of some scandal?
 Lizzy: a kid went missing for four days or something?
-Barb: ...
+...
 
 Barb: I used to be super into camping.
 Barb: I knew how to set up tents, roast marshmallows, make friendship bracelets, you know, the essentials.
@@ -113,12 +113,12 @@ Barb: I got lost in the woods for three days.
 Lizzy: Lost in the woods.
 Lizzy: WAIT.
 Lizzy: that was you?
-Barb: ...
+...
 
 Barb: yes.
 
 Lizzy: YOu single handedly shut down the camp and destroyed any chance of them ever hosting children ever again.
-Barb: ...
+...
 
 Barb: this is my greatest shame, Lizzy.
 Barb: it keeps me up at night.
@@ -146,18 +146,18 @@ do GameState.learn_fact("b_camp_story")
 Barb: Well, I’m getting real sick of you acting like you’re the only one in this fight.
 Barb: we’re a team, Lizzy.
 
-Lizzy: ...
+...
 
-Barb: ...
+...
 Lizzy: You’re right.
 
 Barb: You're just going to go and do your stupid plan anyway, aren't you?
 
-Lizzy: ...
+...
 Lizzy: No...
-Barb: ...
+...
 
-Barb: whatever.
+Barb: what ever.
 Barb: it’s your funeral.
 leave --All-- [animation="Fade Out" length="2.0"]
 

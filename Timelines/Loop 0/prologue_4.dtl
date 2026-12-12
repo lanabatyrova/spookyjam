@@ -89,7 +89,7 @@ join Lizzy (Half Wolf) center [animation="Slide From Left" length="1.0" mirrored
 
 VO: Phew, that was farther away than I remembered.
 Lizzy: Dagger! I know you’re around here somewhere
-join Dagger right [animation="Slide From Right"]
+join Dagger right [animation="Slide From Right" extra_data="show Eyes/Side"]
 update Lizzy left [mirrored="true" move_time="0.2"]
 Dagger: Lizzy? You really shouldn’t be here.
 Lizzy: What is so bad that I can’t handle it? I killed your boss, remember?
@@ -115,6 +115,7 @@ update Dagger right [animation="Bounce" mirrored="false"]
 label END
 update "Lady MacDeath" [animation="Heartbeat" length="1.0" repeat="3" mirrored="false"]
 "Lady MacDeath": Of my undead army!
+join Lighting (ZOMBIES) center [extra_data="show Zombies, hide Blue, hide Red" z_index="3"]
 [background arg="#000000ff" fade="0.2" wait="true"]
 [background arg="res://assets/Locations/graveyard_night.png" fade="0.2" wait="true"]
 [background arg="#000000ff" fade="0.2" wait="true"]
