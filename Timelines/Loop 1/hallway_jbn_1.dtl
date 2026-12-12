@@ -1,4 +1,5 @@
 [background arg="res://assets/Scene_Overlay.png" fade="0.2"]
+audio music "res://audio/Music/bensound-troublingunknown.mp3" [volume="-15.0"]
 join Lizzy (Close Up) right [animation="Fade In Up" extra_data="show Mouth/Closed, hide Mouth/Default, show Eyes/Side"]
 join Juniper (Close Up) leftmost [animation="Fade In Up"]
 join Barb (Close Up) left [animation="Fade In Up" wait="true" extra_data="show Eyes/Side"]
@@ -112,7 +113,7 @@ if {current_decision} == true:
 	VO: and everyone was miserable because vampires were hanging out everywhere.
 	VO: Well, maybe this isn’t anything like that,
 	VO: but I’m feeling about the same as I did then.
-	- Tell everyone about the time you got transported[br]into an alternate universe where you were[br]never bitten and turned into a werewolf[br]and it was horrible and vampires hung out everywhere.
+	- [VO] I should remind everyone about the time I got transported[br]into an alternate universe where I was [br]never bitten and turned into a werewolf[br]and it was horrible and vampires hung out everywhere.
 		Lizzy: Do you guys remember that time
 		Lizzy: I got transported to an alternate universe where I was never turned into a werewolf
 		Lizzy: and vampires were hanging out everywhere?
@@ -126,7 +127,7 @@ if {current_decision} == true:
 		Barb: Why am I even friends with you??
 	
 	
-	- Find an elegant way to leave the conversation[br]without suspicion because what if[br]you’re actually being mind probed by Lady MacDeath[br]and she’s trying to learn valuable secrets?
+	- [VO] I'll Find an elegant way to leave the conversation[br]without suspicion because what if[br]I'm actually being mind probed by Lady MacDeath[br]and she’s trying to learn valuable secrets?
 		Lizzy: I’m glad that we are good enough friends that I can leave a conversation without anyone thinking it’s weird.
 		Barb: ....
 		update Noah center [extra_data="hides Eyes/Side"]
@@ -140,7 +141,7 @@ else:
 	update Barb [extra_data="show Brows/Up"]
 	Barb: Graduation’s tomorrow...?
 	Juniper: Are you feeling alright?
-	Lizzy: ...
+	...
 	Lizzy: So you guys haven't noticed anything strange around here recently?
 	Lizzy: Like dead people shambling around.
 	Barb: It concerns me how genuinely you asked that.
@@ -212,14 +213,14 @@ else:
 	update Barb [extra_data="hide Eyes/Side"]
 	Lizzy: Noah.
 	Lizzy: Tell me I’m not crazy and that today was yesterday.
-	Noah: ...
+	...
 	Noah: Uh. Sorry, what do you want me to say?
 	VO: This is just like the time I was in an alternate universe
 	VO: where I never got bit by the mayor
 	VO: and everyone was miserable because vampires were hanging out everywhere.
 	VO: Well, maybe this isn’t anything like that,
 	VO: but I’m feeling about the same as I did then.
-	- Tell everyone about the time you got transported[br]into an alternate universe where you were[br]never bitten and turned into a werewolf[br]and it was horrible and vampires hung out everywhere.
+	- [VO] I should remind everyone about the time I got transported[br]into an alternate universe where I was[br]never bitten and turned into a werewolf[br]and it was horrible and vampires hung out everywhere.
 		Lizzy: Do you guys remember that time
 		Lizzy: I got transported to an alternate universe where I was never turned into a werewolf
 		Lizzy: and vampires were hanging out everywhere?
@@ -233,7 +234,7 @@ else:
 		Barb: Why am I even friends with you??
 	
 	
-	- Find an elegant way to leave the conversation[br]without suspicion because what if[br]you’re actually being mind probed by Lady MacDeath[br]and she’s trying to learn valuable secrets?
+	- [VO] I'll find an elegant way to leave the conversation[br]without suspicion because what if[br]I'm actually being mind probed by Lady MacDeath[br]and she’s trying to learn valuable secrets?
 		Lizzy: I’m glad that we are good enough friends that I can leave a conversation without anyone thinking it’s weird.
 		Barb: ....
 		Noah: You know, I wasn’t really thinking it was weird until you pointed it out.

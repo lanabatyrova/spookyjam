@@ -1,17 +1,17 @@
 join Valerie (Close Up) left [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5"]
-join Lizzy (Close Up) right [animation="Bounce In"]
+join Lizzy (Close Up) right [animation="Fade In"]
 Valerie: I've only just started my research, but I'm confident we'll find something useful.
 Lizzy: what should I do?
 Valerie: Do what you do best.
 Lizzy: Break stuff.
-Valerie: ...
+...
 Valerie: Maybe not that.
 VO: hmm...
 VO: I should confront Lady MacDeath.
 VO: she won't be expecting that!
 Lizzy: I think I might have a plan...
-Valerie: ...
+...
 Valerie: just don't do anything foolish.
 Valerie: Please.
 Lizzy: I never do.

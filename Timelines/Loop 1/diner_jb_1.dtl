@@ -3,7 +3,7 @@ join Foreground center [z_index="1"]
 join Lizzy (Close Up) righter [animation="Fade In" length="1.0" z_index="2" extra_data="show Eyes/Side"]
 join Barb (Close Up) lefter [animation="Fade In" length="1.0" extra_data="hide Legs, shoe Eyes/Side"]
 join Juniper (Close Up) midleft [animation="Fade In" length="1.0" z_index="-1" extra_data="hide Body/Legs"]
-join etc (Diner Legs 1) center [animation="Instant In" z_index="-2"]
+join etc (Diner Legs 2) center [animation="Instant In" z_index="-2"]
 
 Barb: You’re out of jam.
 Lizzy: Hello to you too. Also I told you to stop taking those!

@@ -10,7 +10,7 @@ Valerie: Hm. Well, academics will only get you so far in your, shall I say, care
 Valerie: It was wise of you to focus on baseball.
 Valerie: Speaking of, I circled the most useful classes in the fax I sent you. History, naturally, is my most recommended.
 ...
-update Lizzy [mirrored="true"]
+update Lizzy [mirrored="true" extra_data="show Brows/Concerned, hide Brows/Default"]
 [wait time="2.0"]
 update Lizzy
 Lizzy: Val, is this really all there is?
@@ -24,7 +24,7 @@ Lizzy: Am I doomed to make every waking moment about killing some old dudes?
 Valerie: The vampire lords aren’t some old dudes.
 Valerie: They’re also old dudettes.
 Lizzy: You must’ve had dreams outside of prophecies and the keepers.
-..
+...
 update Valerie [mirrored="true"]
 [wait time="2.0"]
 update Valerie [mirrored="true"]
@@ -43,7 +43,7 @@ leave "Strike Ball" [animation="Fade Out Down" length="0.3"]
 ...
 [wait time="1.0"]
 Valerie: No.
-update Lizzy [animation="Shake X"]
+update Lizzy [animation="Shake X" extra_data="show Mouth/2, hide Mouth/Default"]
 Lizzy: So you’re happy doing exactly what you’re doing and doing it for the rest of your life?
 Valerie: If I'm correct in the meaning of that sentence,
 Valerie: Yes.
@@ -101,6 +101,7 @@ Lizzy: or Juniper sees a vision about impending doom and I’m too busy writing 
 update Valerie center [move_time="0.1"]
 [wait time="0.1"]
 update Lizzy right [animation="Bounce" move_time="0.2"]
+update Lizzy midright
 Valerie: Elizabeth!
 Valerie: You are comfortable right now.
 Valerie: And I’m sure we could spend another two or three years operating exactly as we are now,
@@ -189,7 +190,7 @@ Barb: i tried putting it on and.. it..
 Barb: [sniff]
 Juniper: i mean.
 Juniper: It's not so bad.
-update Lizzy [animation="Bounce"]
+update Lizzy [animation="Bounce" extra_data="show Eyes/Side"]
 Lizzy: are you kidding that things shredded motza!
 update Barb [mirrored="false"]
 leave "Strike Ball" [animation="Fade Out Down"]

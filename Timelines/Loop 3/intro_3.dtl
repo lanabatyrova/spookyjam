@@ -24,7 +24,7 @@ VO: I didn't think she'd ever use her phone again after the thing with the phone
 audio ringtone -
 audio "res://audio/Phone Close.mp3"
 join Valerie (Phone) left
-update Lizzy midright [length="0.2" move_time="0.2"]
+update Lizzy midright [length="0.2" move_time="0.2" extra_data="show Eyes/Side"]
 Valerie: Elizabeth, it’s Valerie.
 Lizzy: I know,
 Lizzy: I have caller ID.
@@ -42,8 +42,8 @@ Valerie: and good news, My research may have uncovered a possible solution.
 Lizzy: Phew, I was starting to think I’d have to keep doing random stuff until something changed.
 Lizzy: I'm not that good at coming up with new ideas.
 Valerie: Meet me in the library. I’m giving you permission to skip your final exam.
-leave Valerie [animation="Slide Out Down"]
 Lizzy: Oh, don’t worry, I don’t need your permission.
+leave Valerie [animation="Slide Out Down"]
 [phone click]
 audio "res://audio/Phone Close.mp3"
 VO: ...

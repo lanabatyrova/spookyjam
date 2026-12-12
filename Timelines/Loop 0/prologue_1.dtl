@@ -4,7 +4,7 @@ audio "res://audio/Alarm and Click.mp3" [volume="-0.8"]
 audio music "res://audio/Music/bensound-newdawn.mp3" [fade="0.8" volume="-10.0"]
 audio -
 [alarm beeping]
-join Lizzy (Animated) center [animation="Fade In" extra_data="hide Mouth/Default, hide Eyes/Default, show Mouth/Closed, show Eyes/Half,  "]
+join Lizzy (Animated) center [animation="Fade In" extra_data="hide Mouth/Default, hide Eyes/Default, show Mouth/Closed, show Eyes/Half"]
 VO: Ugh. I so don’t want to get up.
 VO: Graduation is tomorrow, why the hell are they making us go to class?
 update Lizzy [extra_data="show Brows/Down, hide Brows/Default"]
@@ -37,15 +37,15 @@ You have two hours to complete the exam.
 Once you're finished, make sure you put on your name at the top right.
 remember to show your work!
 VO: Alright, question 1.
-Question 1: A piecewise function has left branch 5x+1 for inputs below 4, and its right branch and function value both equal 21 at 4. Classify continuity at the target.
+Question 1\: A piecewise function has left branch 5x+1 for inputs below 4, and its right branch and function value both equal 21 at 4. Classify continuity at the target.
 VO: oh boy.
 [rustling pages]
-Question 9: A derivative is positive before -4, negative between -4 and 3, and positive after 3. Classify the two critical points.
+Question 9\: A derivative is positive before -4, negative between -4 and 3, and positive after 3. Classify the two critical points.
 VO: uh....
 [even more rustling pages]
-Question 30: Solve dy over dx=1y with y(0)=5.
+Question 30\: Solve dy over dx=1y with y(0)=5.
 VO: ...
-[background scene="res://assets/Locations/School/hallway_to_scale.png" fade="0.0"]
+[background arg="res://assets/Locations/School/hallway_to_scale.png" fade="0.0"]
 audio music "res://audio/Music/Water Prelude.mp3" [volume="-15.0"]
 join Barb (Animated) lefter [animation="Fade In" z_index="1" extra_data="show Eyes/Side"]
 join Juniper (Animated) midleft [animation="Fade In" wait="true" mirrored="true"]
@@ -96,7 +96,7 @@ Lizzy: and you say a bunch of stuff I don’t pay attention to.
 update Lizzy [extra_data="show Eyes/Half, hide Eyes/Default"]
 
 Barb: Please tell me you’ve at least got your grad dresses.
-update Lizzy [extra_data="hide Eyes/Half, show Eyes/Default hide Brows/Down, show Brows/Default, hide Mouth/Default, show Mouth/2"]
+update Lizzy [extra_data="hide Eyes/Half, show Eyes/Default, hide Brows/Down, show Brows/Default, hide Mouth/Default, show Mouth/2"]
 update Juniper [extra_data="show Mouth/Pursed, hide Mouth/Default, hide Mouth/Unamused"]
 
 ...
@@ -164,6 +164,7 @@ Noah: I scored the full Bond. James Bond. Specially from “Licence to Kill”
 Noah: Totally not spelled how you expect it to be, by the way.
 Juniper: Doesn’t James Bond wear the same tuxedo in every movie?
 Noah: There are subtleties.
+update Juniper [extra_data="show Eyes/Side"]
 Juniper: If you’re really that pressed about it, Barb, I’m sure Lizzy and I can throw something together.
 
 Barb: I don’t want you to throw something together! I want you both to look pretty and for me to look even prettier!
@@ -181,7 +182,7 @@ Noah: Now, if you’ll excuse me, I’ve got to go into the basement for no reas
 update Noah [mirrored="true"]
 leave Noah [animation="Slide To Right" length="0.3" wait="true"]
 [wait time="0.5"]
-update Lizzy [mirrored="false"]
+update Lizzy [mirrored="true"]
 Lizzy: I guess we’ve gotta add finding dresses to our evening plans.
 Juniper: My mother probably has something we can borrow.
 Juniper: If not, we can make a statement by going in our regular clothes,

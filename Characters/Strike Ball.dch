@@ -166,8 +166,8 @@
 "image": "\"res://assets/Pickup Items/shakespeare.png\""
 },
 "mirror": false,
-"offset": Vector2(0, 0),
-"scale": 0.45,
+"offset": Vector2(0, -200),
+"scale": 0.25,
 "scene": ""
 },
 "Shakespeare_Epilogue": {
@@ -213,6 +213,24 @@
 "mirror": false,
 "offset": Vector2(50, -350),
 "scale": 0.1,
+"scene": ""
+},
+"Sword 1": {
+"export_overrides": {
+"image": "\"res://assets/Props/sword_1.png\""
+},
+"mirror": false,
+"offset": Vector2(15, -280),
+"scale": 0.5,
+"scene": ""
+},
+"Sword 2": {
+"export_overrides": {
+"image": "\"res://assets/Props/sword_2.png\""
+},
+"mirror": false,
+"offset": Vector2(125, -180),
+"scale": 0.5,
 "scene": ""
 },
 "Watch": {

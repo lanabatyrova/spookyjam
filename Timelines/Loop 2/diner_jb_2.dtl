@@ -4,7 +4,7 @@ join Foreground center [z_index="1"]
 join Lizzy (Close Up) righter [animation="Fade In" length="1.0" z_index="2" extra_data="show Eyes/Side"]
 join Barb (Close Up) lefter [animation="Fade In" length="1.0" extra_data="hide Legs, show Eyes/Side"]
 join Juniper (Close Up) midleft [animation="Fade In" length="1.0" z_index="-1" extra_data="hide Body/Legs"]
-join etc (Diner Legs 1) center [animation="Instant In" z_index="-2"]
+join etc (Diner Legs 2) center [animation="Instant In" z_index="-2"]
 Barb: You’re out of jam.
 Lizzy: Thanks for letting me know, I'll get on that.
 join Noah (Barb's Phone) midright [animation="Bounce In" z_index="1"]
@@ -25,7 +25,7 @@ Barb: Duh... How else will everyone know we’re in a group.
 Lizzy: Um, because we’d be hanging together?
 Barb: We won’t be hanging out the entire time, we’ll be with our dates.
 Barb: Speaking of, did you ask out Jimmy yet?
-- She wants me to ask out Jimmy from bio?[br]We've barely ever spoken except to do that[br]group project about ribosomes or whatever...
+- [vo] She wants me to ask out Jimmy from bio?[br]We've barely ever spoken except to do that[br]group project about ribosomes or whatever...
 	Lizzy: Jimmy?
 	Lizzy: From Bio?
 	Noah: You're going to the dance with Jimmy from Bio?
@@ -38,17 +38,17 @@ Barb: Speaking of, did you ask out Jimmy yet?
 	Barb: I've got a date!
 	Barb: Owen wasn’t available because he’s going out with Tammy,
 	Barb: but I managed to snag Dave.
-- Jimmy? Oh yeah, we go wayyyyy back, in fact,[br]I think I'm going to marry him tomorrow.[br]It's going to be a private wedding though.[br]We want to keep it small.
+- [vo] Jimmy? Oh yeah, we go wayyyyy back, in fact,[br]I think I'm going to marry him tomorrow.[br]It's going to be a private wedding though.[br]We want to keep it small.
 	Lizzy: Way ahead of you, Barb.
 	Lizzy: I asked him out earlier and he said yes.
 	Barb: You did?
 	Noah: You did?
 	Juniper: You did?
 	Lizzy: Yeah.
-	Juniper: ...
+	...
 	Juniper: This is new.
 	Lizzy: Why is that so unbelievable??
-	Barb: ...
+	...
 	Noah: You barely know the guy, Lizzy!
 	Noah: Also aren't you with that tall vampire?
 	Lizzy: Dagger and I aren't together.
@@ -72,15 +72,15 @@ Juniper: Noah.
 Noah: Meeeeee
 Juniper: But just as friends.
 Barb: See, that’s how it starts. You say you’re going as friends and then hugging becomes kissing becomes coitious.
-Lizzy: ...
+...
 Lizzy: What?
 Barb: Sex! Sex Lizzy!
 Lizzy: ew, I don’t think we need to talk about Juniper and Noah—
 Juniper: It’s better if we don’t, thanks.
 Noah: What's happening, Nurse Kelly just gave me more jello.
 Barb: I’m just saying.
-Lizzy: ...
-Juniper: ...
+...
+...
 Noah: Why is everyone quiet.
 Lizzy: I’m going to go take care of something and leave this conversation as non conspicuously as possible.
 leave --All-- [animation="Fade Out Down"]
