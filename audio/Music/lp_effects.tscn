@@ -5,9 +5,13 @@
 [ext_resource type="Texture2D" uid="uid://da4c5nvvhodjb" path="res://assets/effects/lights2_1.png" id="3_dv46k"]
 [ext_resource type="Texture2D" uid="uid://wj6c51n3sdau" path="res://assets/effects/lights2_3.png" id="4_2p6gx"]
 [ext_resource type="Texture2D" uid="uid://wy5tmw8ecajs" path="res://assets/effects/lights2_2.png" id="5_uaalh"]
+[ext_resource type="Texture2D" uid="uid://csyap2w2alonq" path="res://assets/effects/zombies1.png" id="6_08u37"]
 [ext_resource type="Texture2D" uid="uid://bmopnrakj45a0" path="res://assets/effects/lights2.png" id="6_lxal8"]
+[ext_resource type="Texture2D" uid="uid://c4k5cushnq0b4" path="res://assets/effects/zombies2.png" id="7_4g0pc"]
 [ext_resource type="Texture2D" uid="uid://bjf3gbmuygdxd" path="res://assets/effects/lights1.png" id="7_7ym2g"]
+[ext_resource type="Texture2D" uid="uid://doo17n2gnag6s" path="res://assets/effects/zombies3.png" id="8_5hhnw"]
 [ext_resource type="Texture2D" uid="uid://co4rsak8p0x0i" path="res://assets/effects/lights3.png" id="8_nf7hj"]
+[ext_resource type="Texture2D" uid="uid://crkbyn01v3nxy" path="res://assets/effects/zombies4.png" id="9_53jkj"]
 [ext_resource type="Texture2D" uid="uid://cret8vwgl7mxb" path="res://assets/effects/fog1.png" id="9_lxal8"]
 [ext_resource type="Texture2D" uid="uid://c1s4uhd2i0m8e" path="res://assets/effects/fog2.png" id="10_7ym2g"]
 [ext_resource type="Texture2D" uid="uid://cbv8c4oxacy6p" path="res://assets/effects/fog3.png" id="11_nf7hj"]
@@ -33,6 +37,23 @@ animations = [{
 "loop": 1,
 "name": &"Red",
 "speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_08u37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4g0pc")
+}, {
+"duration": 2.0,
+"texture": ExtResource("8_5hhnw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_53jkj")
+}],
+"loop": 1,
+"name": &"Zombies",
+"speed": 3.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -76,6 +97,7 @@ script = ExtResource("1_uubi5")
 texture = ExtResource("2_o1y3s")
 
 [node name="Group1" type="Node2D" parent="." unique_id=282095847]
+visible = false
 
 [node name="Layer1" type="Sprite2D" parent="Group1" unique_id=1068780208]
 
@@ -111,3 +133,12 @@ animation = &"fog"
 autoplay = "fog"
 frame = 3
 frame_progress = 1.0
+
+[node name="Zombies" type="AnimatedSprite2D" parent="." unique_id=1611890382]
+visible = false
+position = Vector2(-243, -59)
+scale = Vector2(0.5496663, 0.5496663)
+sprite_frames = SubResource("SpriteFrames_5xotu")
+animation = &"Zombies"
+autoplay = "Zombies"
+frame_progress = 0.16063109
