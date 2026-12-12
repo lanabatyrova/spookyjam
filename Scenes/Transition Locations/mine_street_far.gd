@@ -1,17 +1,25 @@
 extends Node2D
 
 @onready var night = $MineWayNight
+@onready var epilogue = $Epilogue
 
+
+var current_day: int
+var is_night: bool
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	update_day()
+	current_day = GameState.current_day
+	is_night = GameState.midpoint_reached
+	update_day(current_day)
+
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
 
-func update_day():
-	night.visible = GameState.midpoint_reached
+func update_day(day: int):
+	night.visible = is_night
+	epilogue.visible = day in [8]
 
 func _on_to_mine_street_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Transition Locations/Mine Street Close.tscn")

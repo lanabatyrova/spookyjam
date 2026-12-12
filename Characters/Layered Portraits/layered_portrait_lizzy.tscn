@@ -50,8 +50,12 @@
 [ext_resource type="Texture2D" uid="uid://c1lo6ptmmkjub" path="res://sprites/Lizzy/Face/IMG_6637.png" id="22_gw0kc"]
 [ext_resource type="Texture2D" uid="uid://cupqxiiqiiwun" path="res://sprites/Lizzy/Face/Lizzy Eyes Down.png" id="24_rp1t1"]
 [ext_resource type="Texture2D" uid="uid://dvqjpv1u3kwk1" path="res://sprites/Lizzy/Face/Lizzy brows confused.png" id="31_qu4x8"]
+[ext_resource type="Texture2D" uid="uid://p7gc3sjav7we" path="res://sprites/Lizzy/Face/lizzy mouth unamused.png" id="34_0wjpy"]
+[ext_resource type="Texture2D" uid="uid://jrpaj10tgl5k" path="res://sprites/Lizzy/Face/lizzy mouth tongue.png" id="35_t3wrc"]
 [ext_resource type="Texture2D" uid="uid://c2p0xxse8nn4t" path="res://sprites/Lizzy/Lizzy_arm_bare.png" id="38_cn111"]
 [ext_resource type="Texture2D" uid="uid://cl2hyrgsuinpg" path="res://sprites/Lizzy/Lizzy_Sleeve.png" id="39_rp1t1"]
+[ext_resource type="Texture2D" uid="uid://bngk4ndfthhu5" path="res://sprites/Lizzy/Face/lizzy brows concerned.png" id="40_krl8o"]
+[ext_resource type="Texture2D" uid="uid://bd5073n4nqhiw" path="res://sprites/Lizzy/Face/lizzy brows furrowed.png" id="41_twqqo"]
 [ext_resource type="Texture2D" uid="uid://ben5egbtknf2h" path="res://sprites/Extras/Graduation/Lizzy Graduation gown.png" id="45_6cbmr"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_krl8o"]
@@ -338,6 +342,14 @@ texture = ExtResource("16_eoduw")
 visible = false
 texture = ExtResource("17_tewwe")
 
+[node name="Unamused" type="Sprite2D" parent="Mouth" unique_id=1666583034]
+visible = false
+texture = ExtResource("34_0wjpy")
+
+[node name="Tongue" type="Sprite2D" parent="Mouth" unique_id=2146630597]
+visible = false
+texture = ExtResource("35_t3wrc")
+
 [node name="Brows" type="Node2D" parent="." unique_id=1368327130]
 
 [node name="Default" type="Sprite2D" parent="Brows" unique_id=1221870490]
@@ -354,6 +366,14 @@ texture = ExtResource("18_483m5")
 [node name="Confused" type="Sprite2D" parent="Brows" unique_id=382743670]
 visible = false
 texture = ExtResource("31_qu4x8")
+
+[node name="Concerned" type="Sprite2D" parent="Brows" unique_id=704690133]
+visible = false
+texture = ExtResource("40_krl8o")
+
+[node name="Curious" type="Sprite2D" parent="Brows" unique_id=401058510]
+visible = false
+texture = ExtResource("41_twqqo")
 
 [node name="Loop3" type="Node2D" parent="." unique_id=2015565409]
 visible = false

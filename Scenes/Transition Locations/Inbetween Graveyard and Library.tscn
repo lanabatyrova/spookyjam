@@ -4,6 +4,67 @@
 [ext_resource type="Texture2D" uid="uid://d1642dek4lcml" path="res://assets/Locations/Main-Silver.png" id="2_wa1gx"]
 [ext_resource type="Texture2D" uid="uid://duvm7i2tv7aut" path="res://assets/Locations/Hover Doors/go right.png" id="3_ef241"]
 [ext_resource type="Texture2D" uid="uid://kyt4srlk12k1" path="res://assets/Locations/Hover Doors/turn back.png" id="4_3t6sk"]
+[ext_resource type="Texture2D" uid="uid://cp6wpimxijbf0" path="res://assets/effects/rain_1.png" id="5_3pxte"]
+[ext_resource type="Texture2D" uid="uid://cwobxndce73lf" path="res://assets/effects/rain_2.png" id="6_m04v3"]
+[ext_resource type="Texture2D" uid="uid://bbgi60k676csd" path="res://assets/effects/rain_3.png" id="7_dqgxw"]
+[ext_resource type="Texture2D" uid="uid://d4djxhc461vt4" path="res://assets/effects/rain_4.png" id="8_expjm"]
+[ext_resource type="Texture2D" uid="uid://c78urcjl6gp6x" path="res://assets/effects/drops_1.png" id="9_bws2o"]
+[ext_resource type="Texture2D" uid="uid://c4mpna3wyp7qk" path="res://assets/effects/drops_2.png" id="10_vi6q4"]
+[ext_resource type="Texture2D" uid="uid://dkki75noaqgp8" path="res://assets/effects/drops_3.png" id="11_4ubom"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rlkex"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_3pxte")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_m04v3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_dqgxw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_expjm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4cdji"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_bws2o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vi6q4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_4ubom")
+}],
+"loop": 1,
+"name": &"drops",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_3pxte")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_m04v3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_dqgxw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_expjm")
+}],
+"loop": 1,
+"name": &"rain",
+"speed": 5.0
+}]
 
 [node name="Node2D" type="Node2D" unique_id=1834525153]
 script = ExtResource("1_m0gv6")
@@ -14,6 +75,7 @@ scale = Vector2(0.6280927, 0.68390816)
 texture = ExtResource("2_wa1gx")
 
 [node name="MainSilverNight" type="Sprite2D" parent="." unique_id=146407363]
+visible = false
 position = Vector2(570.00006, 324)
 scale = Vector2(0.6280927, 0.68390816)
 texture = ExtResource("2_wa1gx")
@@ -34,6 +96,23 @@ offset_right = 1919.0
 offset_bottom = 1055.0
 scale = Vector2(0.67814404, 0.28313103)
 texture_hover = ExtResource("4_3t6sk")
+
+[node name="Epilogue" type="Node2D" parent="." unique_id=1436754803]
+visible = false
+
+[node name="Rain" type="AnimatedSprite2D" parent="Epilogue" unique_id=2100603752]
+position = Vector2(583, 305)
+scale = Vector2(0.42018038, 0.42018038)
+sprite_frames = SubResource("SpriteFrames_rlkex")
+autoplay = "default"
+
+[node name="Drops" type="AnimatedSprite2D" parent="Epilogue" unique_id=1639492612]
+position = Vector2(611, 307.00003)
+rotation = -0.00789056
+scale = Vector2(0.3189879, 0.3312868)
+sprite_frames = SubResource("SpriteFrames_4cdji")
+animation = &"drops"
+autoplay = "drops"
 
 [connection signal="pressed" from="MainStreet" to="." method="_on_main_street_pressed"]
 [connection signal="pressed" from="To Silver" to="." method="_on_to_silver_pressed"]
