@@ -3,7 +3,7 @@ do GameState.start_minigame()
 join MGBG center [animation="Slide In Up" length="1.0" extra_data="show N"]
 join Minigame (Strike0) center [animation="Slide In Up" length="1.0" wait="true" z_index="5"]
 audio music "res://audio/higheruniversalman-take-me-out-to-the-ball-game-sports-stadium-crowd-music-506221.mp3" [volume="-14.0" loop="true"]
-join Noah (Minigame) center [z_index="3" fade="Fade Cross" fade_length="0.9" move_time="1.0" extra_data="show Eyes/Side"]
+join Noah (Minigame) center [z_index="3" fade="Fade Cross" fade_length="0.9" move_time="1.0"]
 join Item (Machine) center [animation="Fade In" z_index="1"]
 
 [wait time="1.5"]
@@ -47,12 +47,14 @@ if {is_success} == true:
 		Noah: Kinda why I chose this place.
 		Lizzy: if you dont want to be hauled away and for your prank to go off without a hitch tomorrow, help me cover your machine with a tarp real quick.
 		Noah: i guess it wouldnt hurt.
+		update MGBG [z_index="-4"]
+		update Minigame [z_index="-4"]
 		join CGS (Basement Filler) center [animation="Fade In" length="1.0" z_index="-3"]
-		update Noah lefter [move_time="1.0"]
+		update Noah (animated) lefter [move_time="1.0"]
 		[tarp rustling]
 		update Item (Machine Tarped) [animation="Shake X" length="2.0" wait="true" fade="Fade Cross" fade_length="4.0"]
 		[footsteps on stairs]
-		join "Principal Kenzie" rightmost [animation="Fade In Up" length="1.0" move_time="0.5"]
+		join "Principal Kenzie" rightmost [animation="Fade In Up" length="1.0" move_time="0.5" z_index="4"]
 		"Principal Kenzie": ah. Noah. Elizabeth.
 		"Principal Kenzie": What are you doing down here?
 		Lizzy: oh were just.. um reminiscing—
@@ -72,7 +74,9 @@ if {is_success} == true:
 		[footsteps receeding]
 		Noah: ... okay she's gone.
 		leave CGS [animation="Fade Out"]
-		update Noah center [move_time="0.5"]
+		update MGBG [z_index="0"]
+		update Minigame [z_index="5"]
+		update Noah (Minigame) center [move_time="0.5"]
 		Noah: How the hell did you know that?
 		Lizzy: Time. Loop.
 	
@@ -101,7 +105,7 @@ leave Minigame [animation="Fade Out" length="1.5"]
 audio music - [fade="4.0"]
 join Noah left
 Noah: i guess I have no choice but to believe you.
-join Lizzy right [animation="Slide From Right" extra_data="show Eyes/Side"]
+join Lizzy right [animation="Slide From Right" extra_data="show Eyes/Side" z_index="3"]
 Lizzy: you say that like you totally weren't on board before
 Noah: oh, yeah, I am soo psyched this is happening.
 Noah: Thanks for the save with Kenzie. That would've been bad.
