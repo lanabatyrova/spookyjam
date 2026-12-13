@@ -22,4 +22,5 @@ func _on_pressed() -> void:
 	else:
 		print("NOAH PRESSED (basement)")
 		if !GameState.spoken_today["noah"]:
+			print("should be playing the scene")
 			Dialogic.start("res://Scenes/Basement/Noah_Basement.dtl")

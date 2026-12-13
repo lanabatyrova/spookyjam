@@ -63,7 +63,7 @@ func morning_branch():
 				var emitted_signal
 				while (emitted_signal != "midpoint_updated"):
 					emitted_signal = await Dialogic.signal_event
-				get_tree().change_scene_to_file("res://Scenes/Graveyard/Graveyard.tscn")
+				get_parent().get_parent().update_day(GameState.current_day)
 				
 		7:
 			if ProgressionTracker.is_requirement_met("7A"):
@@ -71,6 +71,7 @@ func morning_branch():
 				var emitted_signal
 				while (emitted_signal != "midpoint_updated"):
 					emitted_signal = await Dialogic.signal_event
+				get_parent().get_parent().update_day(GameState.current_day)
 			else:
 				if !GameState.spoken_today["valerie"]:
 					Dialogic.start("res://Timelines/Loop 7/library_v_7.dtl")

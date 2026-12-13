@@ -63,9 +63,10 @@ update Juniper [mirrored="true"]
 [background arg="#000000ff" fade="0.8"]
 leave --All-- [animation="Fade Out" wait="true"]
 join CGS (Dead Lizzy) center [animation="Fade In" z_index="3"]
-[wait time="1.0"]
+[wait time="4.0"]
 update CGS (No) center [z_index="3" fade="Fade Cross"]
 Juniper: No...
+[wait time="1.0"]
 leave --All-- [animation="Fade Out"]
 [background arg="res://assets/Locations/graveyard_night.png" fade="2.0" wait="true"]
 update CGS (Graveyard)

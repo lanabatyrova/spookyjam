@@ -18,7 +18,9 @@ func _on_pressed() -> void:
 				await Dialogic.timeline_ended
 				if ProgressionTracker.is_requirement_met("1A"):
 					Dialogic.start("res://Timelines/Loop 1/midpoint_1.dtl")
-					await Dialogic.timeline_ended
+					var emitted_signal
+					while (emitted_signal != "midpoint_updated"):
+						emitted_signal = await Dialogic.signal_event
 					get_parent().get_parent().update_day(GameState.current_day)
 		2:
 			if !GameState.spoken_today["juniper"]:
@@ -29,7 +31,9 @@ func _on_pressed() -> void:
 				await Dialogic.timeline_ended
 				if ProgressionTracker.is_requirement_met("3A"):
 					Dialogic.start("res://Timelines/Loop 3/midpoint_3.dtl")
-					await Dialogic.timeline_ended
+					var emitted_signal
+					while (emitted_signal != "midpoint_updated"):
+						emitted_signal = await Dialogic.signal_event
 					get_parent().get_parent().update_day(GameState.current_day)
 		4:
 			if !GameState.spoken_today["juniper"]:

@@ -13,21 +13,6 @@ Barb: Ugh, you know I didn’t mean that.
 
 Juniper: Just make sure you get back in time. You don’t want to miss it.
 
-do GameState.mark_characters_as_spoken(["barb", "noah", "juniper"])
+do GameState.mark_characters_as_spoken(["barb", "juniper"])
 leave --All-- [animation="Fade Out"]
 [background fade="0.5"]
-
-
-
-
-
-
-
-
-
-
-
-do GameState.mark_characters_as_spoken(["barb", "juniper"])
-leave --All-- [animation="Instant Out"]
-[background fade="0.0"]
-[end_timeline]

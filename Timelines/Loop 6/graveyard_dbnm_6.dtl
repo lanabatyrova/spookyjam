@@ -67,7 +67,6 @@ update Lizzy [mirrored="true" extra_data="hide Legs/Walking, show Legs/Legs2"]
 update Noah [extra_data="hide Body/Walking, show Body/Legs"]
 update Dagger [extra_data="hide Body/Walking, show Body/Legs, show Body/Body"]
 
-
 join "Lady MacDeath" (Phone) midright [animation="Slide In Up" length="0.3" z_index="5"]
 
 "Lady MacDeath": Accursed knave, how in the blazes did you acquire my personal information!!
@@ -91,11 +90,11 @@ Noah: super disrespectful?
 Barb: Um? Why would they care?
 Barb: They're dead.
 Lizzy: I'm just glad we found something.
+[background arg="res://assets/Locations/Graveyard/graveyardmoved.png" fade="0.5" wait="true"]
 Lizzy: Let me wolf out and—
 update Lizzy (Half Wolf) [animation="Tada"]
 [background arg="#ffffffff" fade="0.2"]
-[background arg="res://" fade="0.2"]
-[background arg="res://assets/Locations/Graveyard/graveyardmoved.png" fade="0.0"]
+[background arg="res://assets/Locations/Graveyard/graveyardmoved.png" fade="0.2" wait="true"]
 Lizzy: Grahhhhh.
 leave --All-- [animation="Instant Out"]
 [background arg="res://Scenes/Cutscenes/tomb_discover.png" fade="0.0"]
@@ -112,7 +111,7 @@ Barb: I'm holding you to that.
 Dagger: Let’s go now, before my Lady gets wise to the plan.
 audio music "res://audio/Stay the Course.mp3"
 [background arg="res://assets/Locations/tomb.png" fade="1.0"]
-join "Lady MacDeath" lefter [animation="Fade In" length="1.0" extra_data="show Eyes/Side"]
+join "Lady MacDeath" lefter [mirrored="true" animation="Fade In" length="1.0" extra_data="show Eyes/Side"]
 join Lizzy (Half Wolf) center [move_time="0.5" extra_data="show Eyes/Side"]
 join Noah right [mirrored="true" move_time="0.5"]
 join Barb righter [mirrored="true" move_time="0.5" extra_data="show Eyes/Side"]

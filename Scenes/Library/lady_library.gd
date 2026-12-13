@@ -19,7 +19,7 @@ func _on_pressed() -> void:
 				var emitted_signal
 				while (emitted_signal != "midpoint_updated"):
 					emitted_signal = await Dialogic.signal_event
-				get_tree().change_scene_to_file("res://Scenes/Graveyard/Graveyard.tscn")
+				get_parent().get_parent().update_day(GameState.current_day)
 			else:
 				if !GameState.spoken_today["lady_macdeath"]:
 					Dialogic.start("res://Timelines/Loop 7/library_m_7.dtl")

@@ -31,37 +31,59 @@ if {current_decision} == true:
 	Juniper: we really should get to the exam though.
 	VO: might as well.
 	VO: what's the worst that can happen?
-	leave --All-- [animation="Fade Out"]
-	[background arg="#000000ff" fade="0.5" wait="true"]
-	[wait time="1.0"]
-	You have two hours to complete the exam.
-	Once you're finished, make sure you put on your name at the top right.
-	remember to show your work!
-	Question 1\: A piecewise function has left branch 5x+1 for inputs below 4, and its right branch and function value both equal 21 at 4. Classify continuity at the target.
-	- uh.... what?
-	- piecewise... that would be a[br]good detective name.
-	- left branch. right branch.[br]what's next? middle branch?
-	Question 2\: Differentiate f(x)=(5x+1)^6.
-	- that clump of numbers sure is a mouthful.
-	- is it too late to get up and leave?
-	- how many questions does this exam have??
-		- forty-two??? ARE YOU kidding me??
-	[rustling pages]
-	Question 9\: A derivative is positive before -4, negative between -4 and 3, and positive after 3. Classify the two critical points.
-	- yeah...... no.
-	- I've got two points of critical something, that's for sure.
-	- what if i just wait here for the next hour in protest.
-	[more rustling pages]
-	Question 15\: A circle has radius 4 increasing at 3 units per second. How fast is area increasing?
-	- three by four... isn't that a wood[br]size? like wood comes in that size.
-	- time is kinda a circle if you think about it.
-	- i should doodle more often, this is relaxing.
-	[even more rustling pages]
-	Question 30\: Solve dy over dx=1y with y(0)=5.
-	- TWO by FOur. that's the wood thing.
-	- I've totally done this exam before.
-	- yeah, I got nothing.
-	[background scene="res://assets/Locations/School/hallway_to_scale.png" fade="0.5"]
+
+else:
+	Lizzy: ... why isn’t there zombies everywhere eating people?
+	Juniper: Should there be?
+	Lizzy: Uh. Yeah.
+	Lizzy: Also wait, exam? We already did an exam and it was terrible.
+	Lizzy: shouldn't we be graduating.
+	update Barb [extra_data="show Brows/Up"]
+	Barb: Graduation’s tomorrow...?
+	Juniper: Are you feeling alright?
+	...
+	Lizzy: So you guys haven't noticed anything strange around here recently?
+	Lizzy: Like dead people shambling around.
+	Barb: It concerns me how genuinely you asked that.
+	Lizzy: Just keep your eyes peeled.
+
+
+
+leave --All-- [animation="Fade Out"]
+[background arg="#000000ff" fade="0.5" wait="true"]
+[wait time="1.0"]
+You have two hours to complete the exam.
+Once you're finished, make sure you put on your name at the top right.
+remember to show your work!
+Question 1\: A piecewise function has left branch 5x+1 for inputs below 4, and its right branch and function value both equal 21 at 4. Classify continuity at the target.
+- uh.... what?
+- piecewise... that would be a[br]good detective name.
+- left branch. right branch.[br]what's next? middle branch?
+Question 2\: Differentiate f(x)=(5x+1)^6.
+- that clump of numbers sure is a mouthful.
+- is it too late to get up and leave?
+- how many questions does this exam have??
+	- forty-two??? ARE YOU kidding me??
+[rustling pages]
+Question 9\: A derivative is positive before -4, negative between -4 and 3, and positive after 3. Classify the two critical points.
+- yeah...... no.
+- I've got two points of critical something, that's for sure.
+- what if i just wait here for the next hour in protest.
+[more rustling pages]
+Question 15\: A circle has radius 4 increasing at 3 units per second. How fast is area increasing?
+- three by four... isn't that a wood[br]size? like wood comes in that size.
+- time is kinda a circle if you think about it.
+- i should doodle more often, this is relaxing.
+[even more rustling pages]
+Question 30\: Solve dy over dx=1y with y(0)=5.
+- TWO by FOur. that's the wood thing.
+- I've totally done this exam before.
+- yeah, I got nothing.
+
+
+
+if {current_decision} == true:
+	[background arg="res://assets/Locations/School/hallway_to_scale.png" fade="0.5"]
 	join Barb lefter [animation="Fade In" z_index="1"]
 	join Juniper midleft [animation="Fade In" wait="true" mirrored="true"]
 	[wait time="0.2"]
@@ -102,80 +124,8 @@ if {current_decision} == true:
 	Barb: of course you come crawling out of the woodwork as soon as we talk shop.
 	VO: spec... script... shop?
 	VO: maybe i've been transported to another planet actually.
-	Lizzy: Noah.
-	Lizzy: Tell me I’m not crazy and that today was yesterday.
-	...
-	update Noah
-	Noah: Uh. Sorry, what do you want me to say?
-	VO: damnit, I thought more than anyone he'd be willing to back me up.
-	VO: This is just like the time I was in an alternate universe
-	VO: where I never got bit by the mayor
-	VO: and everyone was miserable because vampires were hanging out everywhere.
-	VO: Well, maybe this isn’t anything like that,
-	VO: but I’m feeling about the same as I did then.
-	- [VO] I should remind everyone about the time I got transported[br]into an alternate universe where I was [br]never bitten and turned into a werewolf[br]and it was horrible and vampires hung out everywhere.
-		Lizzy: Do you guys remember that time
-		Lizzy: I got transported to an alternate universe where I was never turned into a werewolf
-		Lizzy: and vampires were hanging out everywhere?
-		Noah: I don’t personally remember, because I didn’t go to that alternate universe, but I remember you telling us about it.
-		Barb: I’m still not sure I believe you.
-		Juniper: ...
-		VO: I should talk to Val, she’ll believe me! She’s got to.
-		Lizzy: I’ve gotta go.
-		update Noah [mirrored="true" extra_data="hide ArmL/Pocket, hide ArmR/Down, show ArmL/Down, show ArmL/Pointing, hide Eyes/Side"]
-		Noah: Me too. Not for any suspicious reason or anything, this just feels like a natural conversation end point.
-		Barb: Why am I even friends with you??
-	
-	
-	- [VO] I'll Find an elegant way to leave the conversation[br]without suspicion because what if[br]I'm actually being mind probed by Lady MacDeath[br]and she’s trying to learn valuable secrets?
-		Lizzy: I’m glad that we are good enough friends that I can leave a conversation without anyone thinking it’s weird.
-		Barb: ....
-		update Noah center [extra_data="hides Eyes/Side"]
-		Noah: You know, I wasn’t really thinking it was weird until you pointed it out.
+
 else:
-	Lizzy: ... why isn’t there zombies everywhere eating people?
-	Juniper: Should there be?
-	Lizzy: Uh. Yeah.
-	Lizzy: Also wait, exam? We already did an exam and it was terrible.
-	Lizzy: shouldn't we be graduating.
-	update Barb [extra_data="show Brows/Up"]
-	Barb: Graduation’s tomorrow...?
-	Juniper: Are you feeling alright?
-	...
-	Lizzy: So you guys haven't noticed anything strange around here recently?
-	Lizzy: Like dead people shambling around.
-	Barb: It concerns me how genuinely you asked that.
-	Lizzy: Just keep your eyes peeled.
-	leave --All-- [animation="Fade Out"]
-	[background arg="#000000ff" fade="0.5" wait="true"]
-	[wait time="1.0"]
-	You have two hours to complete the exam.
-	Once you're finished, make sure you put on your name at the top right.
-	remember to show your work!
-	Question 1\: A piecewise function has left branch 5x+1 for inputs below 4, and its right branch and function value both equal 21 at 4. Classify continuity at the target.
-	- uh.... what?
-	- piecewise... that would be a[br]good detective name.
-	- left branch. right branch.[br]what's next? middle branch?
-	Question 2\: Differentiate f(x)=(5x+1)^6.
-	- that clump of numbers sure is a mouthful.
-	- is it too late to get up and leave?
-	- how many questions does this exam have??
-		- forty-two??? ARE YOU kidding me??
-	[rustling pages]
-	Question 9\: A derivative is positive before -4, negative between -4 and 3, and positive after 3. Classify the two critical points.
-	- yeah...... no.
-	- I've got two points of critical something, that's for sure.
-	- what if i just wait here for the next hour in protest.
-	[more rustling pages]
-	Question 15\: A circle has radius 4 increasing at 3 units per second. How fast is area increasing?
-	- three by four... isn't that a wood[br]size? like wood comes in that size.
-	- time is kinda a circle if you think about it.
-	- i should doodle more often, this is relaxing.
-	[even more rustling pages]
-	Question 30\: Solve dy over dx=1y with y(0)=5.
-	- TWO by FOur. that's the wood thing.
-	- I've totally done this exam before.
-	- yeah, I got nothing.
 	[background scene="res://Scenes/Cutscenes/Hallway_To_Scale.tscn" fade="0.5"]
 	join Barb lefter [animation="Fade In" z_index="1"]
 	join Juniper midleft [animation="Fade In" wait="true" mirrored="true"]
@@ -211,34 +161,40 @@ else:
 	update Noah [extra_data="hide ArmL/Out, show ArmL/Pocket"]
 	Barb: Your brain is already scrambled eggs.
 	update Barb [extra_data="hide Eyes/Side"]
-	Lizzy: Noah.
-	Lizzy: Tell me I’m not crazy and that today was yesterday.
-	...
-	Noah: Uh. Sorry, what do you want me to say?
-	VO: This is just like the time I was in an alternate universe
-	VO: where I never got bit by the mayor
-	VO: and everyone was miserable because vampires were hanging out everywhere.
-	VO: Well, maybe this isn’t anything like that,
-	VO: but I’m feeling about the same as I did then.
-	- [VO] I should remind everyone about the time I got transported[br]into an alternate universe where I was[br]never bitten and turned into a werewolf[br]and it was horrible and vampires hung out everywhere.
-		Lizzy: Do you guys remember that time
-		Lizzy: I got transported to an alternate universe where I was never turned into a werewolf
-		Lizzy: and vampires were hanging out everywhere?
-		Noah: I don’t personally remember, because I didn’t go to that alternate universe, but I remember you telling us about it.
-		Barb: I’m still not sure I believe you.
-		Juniper: ...
+
+
+
+Lizzy: Noah.
+Lizzy: Tell me I’m not crazy and that today was yesterday.
+...
+Noah: Uh. Sorry, what do you want me to say?
+VO: This is just like the time I was in an alternate universe
+VO: where I never got bit by the mayor
+VO: and everyone was miserable because vampires were hanging out everywhere.
+VO: Well, maybe this isn’t anything like that,
+VO: but I’m feeling about the same as I did then.
+- [VO] I should remind everyone about the time I got transported[br]into an alternate universe where I was[br]never bitten and turned into a werewolf[br]and it was horrible and vampires hung out everywhere.
+	Lizzy: Do you guys remember that time
+	Lizzy: I got transported to an alternate universe where I was never turned into a werewolf
+	Lizzy: and vampires were hanging out everywhere?
+	Noah: I don’t personally remember, because I didn’t go to that alternate universe, but I remember you telling us about it.
+	Barb: I’m still not sure I believe you.
+	Juniper: ...
+	if {current_decision} == false:
 		VO: I should talk to Val, she’ll believe me! She’s got to.
-		Lizzy: I’ve gotta go.
-		update Noah [mirrored="true" extra_data="hide ArmL/Pocket, hide ArmR/Down, show ArmL/Down, show ArmL/Pointing"]
-		Noah: Me too. Not for any suspicious reason or anything, this just feels like a natural conversation end point.
-		Barb: Why am I even friends with you??
-	
-	
-	- [VO] I'll find an elegant way to leave the conversation[br]without suspicion because what if[br]I'm actually being mind probed by Lady MacDeath[br]and she’s trying to learn valuable secrets?
-		Lizzy: I’m glad that we are good enough friends that I can leave a conversation without anyone thinking it’s weird.
-		Barb: ....
-		Noah: You know, I wasn’t really thinking it was weird until you pointed it out.
+	elif {current_decision} == true:
+		VO: This is getting me nowhere.
+	Lizzy: I’ve gotta go.
+	update Noah [mirrored="true" extra_data="hide ArmL/Pocket, hide ArmR/Down, show ArmL/Down, show ArmL/Pointing"]
+	Noah: Me too. Not for any suspicious reason or anything, this just feels like a natural conversation end point.
+	Barb: Why am I even friends with you??
+
+- [VO] I'll find an elegant way to leave the conversation[br]without suspicion because what if[br]I'm actually being mind probed by Lady MacDeath[br]and she’s trying to learn valuable secrets?
+	Lizzy: I’m glad that we are good enough friends that I can leave a conversation without anyone thinking it’s weird.
+	Barb: ....
+	Noah: You know, I wasn’t really thinking it was weird until you pointed it out.
+
+
 leave --All-- [animation="Fade Out Down" length="0.3"]
-do GameState.mark_characters_as_spoken(["barb", "juniper", "noah"])
+do GameState.mark_characters_as_spoken(["barb", "juniper"])
 do ProgressionTracker.complete_requirement("1A", "hallway_dialog")
-[background fade="4.0"]

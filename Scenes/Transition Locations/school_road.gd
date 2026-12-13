@@ -20,7 +20,7 @@ func update_day(day: int):
 	epilogue.visible = day in [8]
 
 func _on_community_center_enter_pressed() -> void:
-	print("New ", ProgressionTracker.requirement_sets["8"]["parents_dialog"])
+	#print("New ", ProgressionTracker.requirement_sets["8"]["parents_dialog"])
 	if GameState.current_day == 8:
 		if ProgressionTracker.is_requirement_met("8"):
 			play_epilogue()

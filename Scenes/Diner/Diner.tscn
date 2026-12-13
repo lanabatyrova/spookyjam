@@ -149,10 +149,10 @@ scale = Vector2(0.10782999, 0.11234071)
 texture_hover = ExtResource("5_j2dj2")
 
 [node name="AllergyMeds" type="TextureButton" parent="." unique_id=1189417611]
-offset_left = 1002.0
+offset_left = 1030.0
 offset_top = 438.0
-offset_right = 1704.0
-offset_bottom = 1326.0
+offset_right = 1743.0
+offset_bottom = 1341.0
 rotation = 0.34837958
 scale = Vector2(0.07735448, 0.07735448)
 texture_normal = ExtResource("3_2l1dh")

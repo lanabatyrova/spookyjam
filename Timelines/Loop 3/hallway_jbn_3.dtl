@@ -8,6 +8,6 @@ Lizzy: I just have to do something first.
 Barb: Of course you do.
 Barb: When Holiday gives you an automatic fail, don’t come crawling back to us about it.
 do ProgressionTracker.complete_requirement("3A", "hallway_dialog")
-do GameState.mark_characters_as_spoken(["barb", "juniper", "noah"])
+do GameState.mark_characters_as_spoken(["barb", "juniper"])
 leave --All-- [animation="Fade Out"]
 [background fade="0.5"]

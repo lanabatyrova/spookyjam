@@ -99,9 +99,8 @@ Lizzy: I can’t kill a vampire through the computer. Not yet anyway.
 Lizzy: What if some crazed frogman attacks Barb,
 Lizzy: or Juniper sees a vision about impending doom and I’m too busy writing an essay about an old book nobody reads anymore—
 update Valerie center [move_time="0.1"]
-[wait time="0.1"]
-update Lizzy right [animation="Bounce" move_time="0.2"]
-update Lizzy midright
+[wait time="0.2"]
+update Lizzy right [animation="Bounce" move_time="0.1"]
 Valerie: Elizabeth!
 Valerie: You are comfortable right now.
 Valerie: And I’m sure we could spend another two or three years operating exactly as we are now,
