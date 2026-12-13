@@ -45,7 +45,7 @@
 [ext_resource type="Texture2D" uid="uid://dw8gcawkkiv4f" path="res://assets/bgs/Table front.png" id="37_a4ygg"]
 [ext_resource type="Texture2D" uid="uid://hfe6hcogqh8w" path="res://Temp Assets/book-3346785_1280-1488266204.png" id="38_esdus"]
 [ext_resource type="Texture2D" uid="uid://cwcrsty5ss6m2" path="res://Opening Theme/noah sleeepp.png" id="39_6p1d7"]
-[ext_resource type="Texture2D" uid="uid://d3j2ombum2vuh" path="res://assets/Locations/hallway_night.png" id="40_tgbjt"]
+[ext_resource type="Texture2D" uid="uid://gktckdjqeuqr" path="res://assets/Locations/hallway_night.png" id="40_tgbjt"]
 [ext_resource type="Texture2D" uid="uid://d3bssdsafhlxo" path="res://sprites/OLD/Noah_2.png" id="42_6p1d7"]
 [ext_resource type="Texture2D" uid="uid://kpd8fhnmp6db" path="res://assets/bgs/Diner seat.png" id="45_lkhe1"]
 [ext_resource type="Texture2D" uid="uid://cbw3a7r6un2bc" path="res://assets/bgs/Diner_Sitting_Table.png" id="46_6cqnx"]

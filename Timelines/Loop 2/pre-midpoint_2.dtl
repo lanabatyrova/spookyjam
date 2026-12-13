@@ -1,5 +1,6 @@
 [background arg="res://assets/Locations/school outside.png" fade="0.5" wait="true"]
 join Lizzy (Animated) right [mirrored="true"]
+audio music "res://audio/Music/Love Song.mp3" [volume="-15.0"]
 
 Barb: Lizzy, wait.
 join Barb (Animated) left [animation="Slide From Left" extra_data="show Eyes/Side"]

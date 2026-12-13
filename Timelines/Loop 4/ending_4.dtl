@@ -26,7 +26,7 @@ update Dagger lefter [mirrored="false" move_time="0.4"]
 update "Lady MacDeath" [animation="Bounce" mirrored="true"]
 Lizzy: Come on Lady MacDeath, just give it a rest already.
 "Lady MacDeath": you will crumble against my undead army!!!
-join Lighting (ZOMBIES) center [extra_data="show Zombies, hide Blue"]
+join Lighting (ZOMBIES) center [extra_data="show Zombies, hide Blue" z_index="5"]
 VO: here we go again.
 VO: one.
 VO: Two.

@@ -1,5 +1,5 @@
 [background arg="#000000ff" fade="1.6" wait="true"]
-audio music "res://audio/Music/Giant Wyrm.mp3" [fade="0.6" volume="-20.0"]
+audio music "res://audio/Mystery Sax.mp3" [fade="0.6" volume="-20.0"]
 [background scene="res://Scenes/Cutscenes/basement noahs machine.tscn" fade="0.5"]
 join "Strike Ball" (Ruined Belt Found) center [animation="Instant In"]
 join Lizzy (Animated) right [animation="Fade In Up" extra_data="show Eyes/Side"]
@@ -16,21 +16,21 @@ Lizzy: It looks like… a piece of glittery beef jerky.
 VO: Now I’m hungry.
 update Barb center [move_time="0.6"]
 Barb: Give me that.
-update "Strike Ball" midright [move_time="0.4"]
+update "Strike Ball" center [move_time="0.4"]
 update Lizzy [extra_data="hide Brows/Confused, show Brows/Default, hide Eyes/Down"]
 Lizzy: Hey!
 Barb: It looks like the sorry remains of a...
-Barb:  belt.
+Barb: belt.
 Barb: The structural integrity of faux leather is weaker compared to the quality of genuine leather.
 Barb: but he must’ve cheaped out. Just goes to show that the real thing is worth the money.
 leave "Strike Ball" [animation="Fade Out Down"]
 
 if {Choices.C_5} == 2.0:
-	VO: I think I saw a really nice belt earlier in the lost and found.
+	VO: I totally saw a super nice belt earlier....
+	VO: but where...?
 else:
-	Barb: Speaking of, There's a totally steller belt in mr. bright's office.
-	Barb: I think it would so match your shoes.
-	Lizzy: I'll check it out.
+	VO: where would I even get genuine leather belt around here?
+	VO: I'm not giving up one of mine.
 set {Choices.C_5} = 0
 Lizzy: good work, Barb.
 Barb: Don't mention it.
