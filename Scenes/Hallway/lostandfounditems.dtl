@@ -16,19 +16,25 @@ if {interaction} == "wig":
 		VO: roygbiv.
 		VO: red, orange, yellow, goofy, big, interesting, very interesting...
 	elif {cur_day} == 7:
-		Noah: whoa this is awesome.
-		Lizzy: it's not yours?
-		Noah: are you kidding?
-		Noah: I would rather die than lose something like this.
-		Barb: it's super high quality, actually.
-		Knightmare: I must have it.
-		do GameState.learn_dialogue_fact("k_lost_found")
-		VO: that's a surprise.
-		Lizzy: maybe another time, Lady.
-		Knightmare: I will secure my prize, Elizabeth Springs.
-		"Mr Bright": everything okay over there?
-		Lizzy: yep!
-		Lizzy: we're fine!
+		if {is_evening}:
+			Noah: whoa this is awesome.
+			Lizzy: it's not yours?
+			Noah: are you kidding?
+			Noah: I would rather die than lose something like this.
+			Barb: it's super high quality, actually.
+			Knightmare: I must have it.
+			do GameState.learn_dialogue_fact("k_lost_found")
+			VO: that's a surprise.
+			Lizzy: maybe another time, Lady.
+			Knightmare: I will secure my prize, Elizabeth Springs.
+			"Mr Bright": everything okay over there?
+			Lizzy: yep!
+			Lizzy: we're fine!
+		else:
+			VO: maybe if I wear this while I'm confronting Juniper it'll feel less aggressive.
+			VO: ...
+			VO: wait that's a stupid idea.
+			VO: This loop is starting to make me loopy.
 	elif {cur_day} == 8:
 		if {current_decision}:
 			VO: I wonder if Lady Knightmare is going to make good on her word.
@@ -58,12 +64,16 @@ elif {interaction} == "racket":
 	elif {cur_day} == 6:
 		VO: My badminton-racket-pasta idea really went under appreciated.
 	elif {cur_day} == 7:
-		Valerie: oh, what a lovely racquet.
-		Lizzy: wait, say that again?
-		Valerie: racquet?
-		Lizzy: why are you saying it like that?
-		Valerie: it's the proper name...?
-		VO: huh.
+		if {is_evening}:
+			Valerie: oh, what a lovely racquet.
+			Lizzy: wait, say that again?
+			Valerie: racquet?
+			Lizzy: why are you saying it like that?
+			Valerie: it's the proper name...?
+			VO: huh.
+		else:
+			VO: Badminton. Baadmiinton. Bad.. mitten?
+			VO: Who named this sport anyway.
 	elif {cur_day} == 8:
 		VO: I wonder if I'll ever get the chance to try out badminton now...
 		VO: ...
@@ -96,16 +106,22 @@ elif {interaction} == "hat":
 		VO: I guess that's another case for...
 		VO: Piecesomething Math-exam.
 	elif {cur_day} == 7:
-		Noah: Happy birthday!
-		Lizzy: Happy...
-		Lizzy: birthday!
-		Barb: no, he says it like,
-		Barb: haaapppy birthdaayyyy.
-		Noah: yeah, that's totally it.
-		Lizzy: Haappey Berthday!
-		Barb: okay, that was better.
-		VO: still got it.
-		Knightmare: What.
+		if {is_evening}:
+			Noah: Happy birthday!
+			Lizzy: Happy...
+			Lizzy: birthday!
+			Barb: no, he says it like,
+			Barb: haaapppy birthdaayyyy.
+			Noah: yeah, that's totally it.
+			Lizzy: Haappey Berthday!
+			Barb: okay, that was better.
+			VO: still got it.
+			Knightmare: What.
+		else:
+			VO: I imagine Mr. Bright must be pretty confused about what this is doing here.
+			VO: I mean, what kind of teenager wears a top hat to school?
+			VO: ...
+			VO: Now that I think about it, that feels exactly like the kind of thing Noah would do.
 	elif {cur_day} == 8:
 		VO: it's a shame no one picked this up.
 		VO: ...
@@ -138,12 +154,17 @@ elif {interaction} == "waterbottle":
 	elif {cur_day} == 6:
 		VO: I really should start drinking more water.
 	elif {cur_day} == 7:
-		Barb: oh my god, it's Jodie's water bottle.
-		Lizzy: Jodie?
-		Lizzy: didn't she graduate two years ago?
-		Barb: yeah.
-		VO: ...
-		VO: okay that thing is definately unsalvagable.
+		if {is_evening}:
+			Barb: oh my god, it's Jodie's water bottle.
+			Lizzy: Jodie?
+			Lizzy: didn't she graduate two years ago?
+			Barb: yeah.
+			VO: ...
+			VO: okay that thing is definately unsalvagable.
+		else:
+			VO: It's important to stay hydrated.
+			VO: Not with the water in that, though. There's probably a whole ecosystem in there by now.
+			VO: That's like, guaranteed cholera or something.
 	elif {cur_day} == 8:
 		VO: I guess you were fine after all.
 		VO: just filled up by some tv guys.
@@ -172,20 +193,26 @@ elif {interaction} == "pompoms":
 		VO: that sounds like he's dead, uh...
 	elif {cur_day} == 5:
 		VO: What a terrible material to make something out of.
-		VO: it's too plastic-ey.
+		VO: it's too plastic-y.
 	elif {cur_day} == 6:
 		VO: If I ate both of these right now,
 		VO: would anyone care?
 	elif {cur_day} == 7:
-		Barb: that's where those went.
-		Lizzy: these are yours?
-		Barb: technically they're the back up pair of pom poms we keep in the locker room.
-		Barb: but I was the one who left them here.
-		Knightmare: are you going to take them back?
-		Barb: um,
-		Barb: no.
-		Knightmare: interesting...
-		VO: what is she planning?
+		if {is_evening}:
+			Barb: that's where those went.
+			Lizzy: these are yours?
+			Barb: technically they're the back up pair of pom poms we keep in the locker room.
+			Barb: but I was the one who left them here.
+			Knightmare: are you going to take them back?
+			Barb: um,
+			Barb: no.
+			Knightmare: interesting...
+			do GameState.learn_dialogue_fact("k_lost_found")
+			VO: what is she planning?
+		else:
+			VO: Man, I could use some cheerleading right about now.
+			VO: It's surprising how much it really does help with motivation.
+			VO: Maybe Barb will oblige.
 	elif {cur_day} == 8:
 		VO: here's to another epic cheer routine.
 
