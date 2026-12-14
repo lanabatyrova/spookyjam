@@ -111,7 +111,9 @@ Barb: I'm holding you to that.
 Dagger: Let’s go now, before my Lady gets wise to the plan.
 audio music "res://audio/Stay the Course.mp3"
 [background arg="res://assets/Locations/tomb.png" fade="1.0"]
-join "Lady MacDeath" lefter [mirrored="false" animation="Fade In" length="1.0" extra_data="show Eyes/Side"]
+join "Lady MacDeath" lefter [animation="Fade In" length="1.0" mirrored="true" extra_data="show Eyes/Side"]
+[wait time="1.5"]
+
 join Lizzy (Half Wolf) center [move_time="0.5" extra_data="show Eyes/Side"]
 join Noah right [mirrored="true" move_time="0.5"]
 join Barb righter [mirrored="true" move_time="0.5" extra_data="show Eyes/Side"]
@@ -119,6 +121,8 @@ join Dagger rightmost [z_index="-1" move_time="0.5" extra_data="show Eyes/Side"]
 
 
 Lizzy: Lady MacDeath!
+update "Lady MacDeath" [mirrored="true"]
+
 "Lady MacDeath": Uh, what?
 "Lady MacDeath": Elizabeth Springs and your other busy body friends,
 "Lady MacDeath": though I notice a lack of the fashionable one.

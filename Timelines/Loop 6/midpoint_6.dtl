@@ -4,6 +4,4 @@ do GameState.reach_midpoint()
 [signal arg="midpoint_updated"]
 do SaveManager.auto_save()
 [wait time="4.0"]
-[leaves crunching]
-[gate opening]
 [background fade="5.0" wait="true"]

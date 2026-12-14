@@ -1,5 +1,5 @@
 [background arg="res://assets/Locations/tomb.png" fade="0.3"]
-join "Lady MacDeath" left [animation="Fade In" mirrored="true"]
+join "Lady MacDeath" lefter [animation="Fade In" mirrored="true"]
 join Lizzy center [animation="Fade In" extra_data="show Eyes/Side"]
 join Barb rightmost [animation="Fade In" mirrored="true" extra_data="show Eyes/Side"]
 join Dagger right [animation="Fade In"]

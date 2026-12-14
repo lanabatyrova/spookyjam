@@ -1,5 +1,7 @@
+audio "res://audio/Alarm and Click.mp3" [volume="-0.8"]
+[Alarm beeping]
 [background arg="res://assets/Scene_Overlay.png" fade="0.0"]
-[alarm beeping]
+
 join Lizzy (Close Up) center
 VO: oh no...
 VO: I thought I fixed this!

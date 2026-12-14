@@ -12,12 +12,13 @@ update Lizzy center [animation="Tada" wait="true" move_time="0.5"]
 leave Juniper [animation="Instant Out"]
 update Lizzy (Juniper Hug) [fade="Fade Cross"]
 Lizzy: It's okay. You're okay.
-[wait time="2.0"]
+[wait time="5.0"]
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.0"]
 update Juniper leftmost [move_time="0.2"]
 update Lizzy lefter [move_time="0.2"]
 join Noah (animated) midright [animation="Fade In Up" wait="true" z_index="1" mirrored="true"]
-audio music -
+[wait time="1.0"]
+audio music - [fade="0.0"]
 
 
 Noah: So, that just happened.
@@ -40,6 +41,6 @@ Lizzy: How about we continue this conversation somewhere less...
 Lizzy: Underground.
 Juniper: I'd like that.
 leave --All-- [animation="Fade Out"]
-[background fade="3.0"]
+[background arg="#000000ff" fade="3.0"]
 [wait time="1.0"]
 jump lake_7/
