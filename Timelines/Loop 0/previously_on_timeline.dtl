@@ -3,11 +3,13 @@
 audio music "res://audio/Stay the Course.mp3"
 Noah: Previously on Lizzy Springs Monster Hunter and Werewolf...
 [background arg="res://assets/Credits/black screen.png" fade="0.0"]
-join Valerie (VO) center [animation="Fade In Up" length="4.0"]
+join "black screen" (50% black) center [animation="Fade In Up" length="4.0" wait="true" z_index="2"]
+join Valerie (Close Up) center
 update Valerie leftmost [move_time="4.0"]
 Valerie: The keepers have a prophecy.
 Valerie: One that speaks of a half person half monster.
-leave Valerie [animation="Fade Out" wait="true"]
+leave Valerie
+leave --All-- [animation="Fade Out" wait="true"]
 [background arg="res://assets/Locations/School/theatre_bg_cutscene.png" fade="0.5"]
 join Lizzy (Half Wolf Previously On) righter [animation="Fade In"]
 join "Lady MacDeath" leftmost [animation="Fade In"]
@@ -22,11 +24,13 @@ update Barb [animation="Shake Y" length="1.0"]
 Barb: He’s just saying random quotes!!
 [background arg="res://assets/Credits/black screen.png" fade="0.5" wait="true"]
 leave --All-- [animation="Instant Out"]
-join Valerie (VO) leftmost [animation="Fade In" wait="true"]
+join "black screen" (50% black) center [animation="Fade In Up" length="4.0" wait="true" z_index="2"]
+join Valerie (Close Up) center
 Valerie: ...Who is destined to defeat the six vampire lords and prevent the end of days from wiping out every single non-monster in existence.
-leave Valerie [animation="Fade Out" wait="true"]
+leave Valerie 
+leave --All-- [animation="Fade Out" wait="true"]
 join Noah midright [animation="Fade In" length="0.3" mirrored="true"]
-join Barb rightmost [animation="Fade In" length="0.3" mirrored="true"]
+join Barb rightmost [animation="Fade In" length="0.3" mirrored="true" z_index="2"]
 join Lizzy midleft [animation="Fade In" length="0.3" mirrored="true"]
 join Valerie leftmost [animation="Fade In" length="0.3"]
 join Juniper righter [animation="Fade In" length="0.3" mirrored="true"]
@@ -50,8 +54,8 @@ Carry on my legacy...
 Lizzy: Out of everyone, he had to bite me?
 label Test 1
 [wait time="1.0"]
-[background arg="res://Temp Assets/kitchen location.png" fade="0.8" wait="true"]
 join Foreground (Kitchen Table) center [animation="Instant In"]
+[background arg="res://Temp Assets/kitchen location.png" fade="0.8" wait="true"]
 join Juniper (Kitchen) left [animation="Fade In" length="0.4" z_index="-1" extra_data="hide Mouth/Default, show Mouth/Unamused"]
 join Valerie (Kitchen) right [animation="Fade In" length="0.4" wait="true" z_index="1" mirrored="true"]
 update Juniper [animation="Shake X" length="2.0"]

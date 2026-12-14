@@ -1,21 +1,21 @@
 Lizzy: Alright, here goes nothing.
 [signal arg="cave_started"]
 
-join Lizzy (Animated) left [animation="Fade In"]
+join Lizzy (Animated) left [animation="Fade In" z_index="2"]
 [background arg="res://assets/Locations/Abandoned_Silver_Mine.png" fade="0.5"]
 [wait time="1.0"]
 Lizzy: So this is the abandoned silver mine, huh?
-join Barb (Animated) midleft [animation="Fade In Up" mirrored="true" extra_data="show Eyes/Side"]
+join Barb (Animated) midleft [animation="Fade In Up" mirrored="true" extra_data="show Eyes/Side "z_index="1"]
 Barb: It’s super creepy
-join Noah (Animated) midright [animation="Fade In Up" z_index="1" mirrored="true"]
+join Noah (Animated) midright [animation="Fade In Up" z_index="-1" mirrored="true"]
 Noah: It looks...
 Noah: well, abandoned is a good description.
 Lizzy: It’s like everyone just vanished and left behind dusty stuff.
-join Valerie (Animated) center [animation="Fade In Up" mirrored="true"]
+join Valerie (Animated) center [animation="Fade In Up" mirrored="true" z_index="0"]
 Valerie: Vermilion’s entire economy was based around this mine. It’s a living piece of history. Look at this preserved gear.
 join Knightmare (Animated) rightmost
 Knightmare: Hmm.
-join Dagger (Animated) right
+join Dagger (Animated) right [z_index="-2"]
 ...
 Dagger: There is a lot of silver still within these walls.
 update Dagger [animation="Shake Y" length="0.8"]
@@ -39,10 +39,10 @@ Juniper: ah. Lizzy.
 Juniper: and everyone else.
 Noah: Hey, Juni!
 ...
-update Knightmare (Angry) [length="0.8" repeat="3" extra_data="show Animated/Talking"]
+update Knightmare [length="0.8" repeat="3" extra_data="show Angry, hide ArmL, hide Body, hide Sword"]
 Knightmare: We’ve come to crush your bones to ash—
 Lizzy: We’ve come to help you.
-update Knightmare (Animated) [mirrored="false"]
+update Knightmare [extra_data="show ArmL, show Body, show Sword, hide Angry"]
 Knightmare: Do not interrupt me.
 Lizzy: Lady, we talked about this like two seconds ago.
 Dagger: My Lady, perhaps it’s best to let Lizzy take the lead on this.
@@ -53,7 +53,7 @@ Juniper: I'm not sure I know who that is.
 Knightmare: I am Knightmare!
 Lizzy: she's Lady MacDeath, but now is a knight.
 Juniper: huh.
-update Lizzy [mirrored="false"]
+update Lizzy [mirrored="false" extra_data="show Eyes/Side"]
 Lizzy: Desperate times.
 Barb: Yeah, you didn’t really give us a choice.
 Barb: What gives?

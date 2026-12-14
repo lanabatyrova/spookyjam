@@ -1,9 +1,10 @@
-[background arg="res://assets/Locations/library_day1.png" fade="0.5" wait="true"]
+[background arg="res://assets/Locations/Library/library_to_scale.png" fade="0.5" wait="true"]
 join Valerie left [animation="Fade In"]
 join Noah lefter [animation="Fade In" z_index="1"]
-join Lizzy center [animation="Fade In"]
-join Dagger righter [animation="Fade In" z_index="1"]
-join Knightmare right [animation="Fade In" wait="true"]
+join Barb leftmost [z_index="2" extra_data="show Eyes/Side"]
+join Lizzy center [animation="Fade In" extra_data="show Eyes/Side"]
+join Dagger right [animation="Fade In" z_index="1"]
+join Knightmare righter [animation="Fade In" wait="true" z_index="2"]
 
 Lizzy: Alright everyone, are we ready?
 Valerie: yes.
@@ -43,7 +44,6 @@ Lizzy: i think i know where.
 	Lizzy: where's the drama in that?
 	Valerie: of course. Silver is known to have an impact on psychic abilities.
 - [VO] if I were doing something I didn't want [br] people to see I'd go into the basement at school. [br] Plus it's creepy, and we don't have[br] to use a new location. Nicee.
-	
 	Lizzy: it makes most sense she would be holed up in the school basement.
 	Noah: uh
 	Noah: wouldn't I have noticed her?
