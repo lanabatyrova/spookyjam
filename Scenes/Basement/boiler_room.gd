@@ -21,7 +21,7 @@ func _process(delta: float) -> void:
 func update_day(day: int):
 	noah.visible = day in [1,2,3,4] && !GameState.midpoint_reached
 	destroyed.visible = day in [1,2,3] && GameState.midpoint_reached
-	machine.visible = day in [5,6,7] || day in [1,2,3,4] && !GameState.midpoint_reached
+	machine.visible = day in [1,2,3,4] && !GameState.midpoint_reached
 	night.visible = day in[1,2,3] && is_night
 
 

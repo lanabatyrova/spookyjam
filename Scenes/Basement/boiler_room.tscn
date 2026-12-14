@@ -32,7 +32,7 @@ animations = [{
 "speed": 3.0
 }]
 
-[node name="Node2D" type="Node2D" unique_id=2133629802]
+[node name="Node2D3" type="Node2D" unique_id=2133629802]
 script = ExtResource("1_s0aia")
 
 [node name="Basement" type="Sprite2D" parent="." unique_id=1416699331]
