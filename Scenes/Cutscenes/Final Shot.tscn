@@ -43,8 +43,8 @@ script = ExtResource("1_xns77")
 metadata/_custom_type_script = "uid://blsjcvm6gvd78"
 
 [node name="OutSchoolNightPanUp" type="Sprite2D" parent="." unique_id=1894004669]
-position = Vector2(907.0849, -1126.7069)
-scale = Vector2(1.9709463, 1.9709463)
+position = Vector2(1111, -2315)
+scale = Vector2(2.702305, 2.702305)
 texture = ExtResource("2_f3tsb")
 
 [node name="OutSchoolNightPanUp" type="Sprite2D" parent="OutSchoolNightPanUp" unique_id=1263071578]

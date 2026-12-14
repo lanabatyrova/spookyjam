@@ -34,7 +34,7 @@ Lizzy: I guess that sort of fits the knight theme.
 Noah: Wait is it Knightmare with a knight instead of night?
 Knightmare: Yes. What else would it be.
 do GameState.learn_fact("m_name")
-join Juniper leftmost [animation="Slide From Right" length="1.0" wait="true"]
+join Juniper leftmost [animation="Slide From Right" length="1.0" wait="true" extra_data="show Mouth/Unamused, hide Mouth/Default"]
 update Knightmare midright [z_index="-1" mirrored="true" move_time="0.2"]
 update Lizzy midleft [move_time="0.2"]
 Juniper: Lizzy, stop what you’re doing right now.
