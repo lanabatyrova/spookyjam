@@ -90,7 +90,10 @@ join Lizzy (Close Up) right [extra_data="show Eyes/Side, show Grad, hide ArmL, h
 
 VO: i wonder where juniper is
 VO: i haven't seen her in a while.
-join Knightmare lefter [extra_data="hide Sword, hide Hands, show Grad"]
+if {current_decision}:
+	join Knightmare lefter [extra_data="hide Sword, hide Hands, show Grad"]
+else:
+	join Knightmare lefter [extra_data="hide Sword, hide Hands"]
 join Dagger midleft [extra_data="show Grad, hide ArmsR, hide ArmsL, hide Trenchcoat_behind, hide Trenchcoat_front"]
 join Noah center [mirrored="true" extra_data="show Grad, hide ArmL, hide ArmR, hide Body"]
 Noah: I challenge you to a keg stand!

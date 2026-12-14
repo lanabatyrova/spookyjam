@@ -36,6 +36,7 @@ func _on_community_center_enter_pressed() -> void:
 func play_epilogue():
 	Dialogic.signal_event.connect(_on_dialogic_signal)
 	Dialogic.VAR.set_variable("interaction", "complete")
+	Dialogic.VAR.set_variable("current_decision", GameState.dialogue_facts["k_lost_found"])
 	Dialogic.start("res://Timelines/Loop Epilogue/Graduation_CommunityCenter.dtl")
 
 func _on_dialogic_signal(arg):

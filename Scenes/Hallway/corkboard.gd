@@ -10,23 +10,5 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-
 func _on_pressed() -> void:
-	match GameState.current_day:
-		1:
-			get_tree().change_scene_to_file("res://Scenes/Hallway/Corkboard/Corkboard.tscn")
-		2:
-			get_tree().change_scene_to_file("res://Scenes/Hallway/Corkboard/Corkboard.tscn")
-		3:
-			get_tree().change_scene_to_file("res://Scenes/Hallway/Corkboard/Corkboard.tscn")
-		4:
-			get_tree().change_scene_to_file("res://Scenes/Hallway/Corkboard/Corkboard.tscn")
-		5:
-			get_tree().change_scene_to_file("res://Scenes/Hallway/Corkboard/Corkboard.tscn")
-		6:
-			get_tree().change_scene_to_file("res://Scenes/Hallway/Corkboard/Corkboard.tscn")
-		7:
-			if !GameState.midpoint_reached:
-				pass
-			else:
-				get_tree().change_scene_to_file("res://Scenes/Hallway/Corkboard/Corkboard.tscn")
+	get_tree().change_scene_to_file("res://Scenes/Hallway/Corkboard/Corkboard.tscn")

@@ -12,5 +12,6 @@ func _process(delta: float) -> void:
 	
 func _on_pressed() -> void:
 	Dialogic.VAR.set_variable("interaction", "wig")
+	Dialogic.VAR.set_variable("current_decision", GameState.dialogue_facts["k_lost_found"])
 	#print(Dialogic.VAR.get_variable("interaction"),Dialogic.VAR.get_variable("cur_day"))
 	Dialogic.start("res://Scenes/Hallway/lostandfounditems.dtl")

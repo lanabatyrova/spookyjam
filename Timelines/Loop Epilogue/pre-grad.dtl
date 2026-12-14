@@ -68,7 +68,7 @@ elif {interaction} == "Juniper":
 elif {interaction} == "Knightmare_LF":
 	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
 	join Lizzy (Close Up) right
-	join Dagger (Close Up) leftest
+	join Dagger (Close Up) leftmost
 	join Knightmare (Close Up) left
 	Lizzy: um,
 	Lizzy: hello?
@@ -83,7 +83,7 @@ elif {interaction} == "Knightmare_LF":
 elif {interaction} == "Knightmare_Tomb":
 	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
 	join Lizzy (Close Up) right
-	join Dagger (Close Up) leftest
+	join Dagger (Close Up) leftmost
 	join Knightmare (Close Up) left
 	Dagger: Lizzy.
 	Dagger: how nice to see you before the dance.

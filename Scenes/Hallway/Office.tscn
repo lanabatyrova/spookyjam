@@ -25,7 +25,7 @@
 [ext_resource type="Script" uid="uid://ckrdmsynysdyk" path="res://Scenes/Hallway/lost_found_no_belt.gd" id="15_2cxof"]
 [ext_resource type="Texture2D" uid="uid://bs0nvjexl8nu6" path="res://assets/Locations/Hover Doors/lost_found_nobelt.png" id="15_n0xpe"]
 [ext_resource type="Texture2D" uid="uid://53sxusbndvsg" path="res://assets/Locations/Hover Doors/lost and found hover.png" id="16_3hinq"]
-[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="25_uxmow"]
+[ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/Dagger_Button.png" id="25_uxmow"]
 [ext_resource type="Texture2D" uid="uid://ca4rhxh1dpdub" path="res://assets/People/Dagger_Hover.tres" id="27_83qs4"]
 [ext_resource type="Script" uid="uid://d37at60ug2vbd" path="res://Scenes/Hallway/dagger_office.gd" id="27_rbxj4"]
 [ext_resource type="Texture2D" uid="uid://cqper82xfrk7p" path="res://assets/People/Lady_Knightmare_1.png" id="29_rbxj4"]

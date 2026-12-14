@@ -13,10 +13,5 @@ func _process(delta: float) -> void:
 #i really tried with this one LOL
 func _on_pressed() -> void:
 	if !GameState.spoken_today["mr_bright"]:
-		if !GameState.current_day == 6 && !GameState.midpoint_reached == true:
-			Dialogic.start("res://Scenes/Hallway/mr bright.dtl")
-			await Dialogic.timeline_ended
-		else:
-			Dialogic.VAR.set_variable("interaction", "night")
-			Dialogic.start("res://Scenes/Hallway/mr bright.dtl")
-			await Dialogic.timeline_ended
+		Dialogic.VAR.set_variable("current_decision", GameState.dialogue_facts["k_lost_found"])
+		Dialogic.start("res://Scenes/Hallway/mr bright.dtl")

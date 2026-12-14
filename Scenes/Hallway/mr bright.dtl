@@ -41,7 +41,7 @@ elif {cur_day} == 5.0:
 	"Mr Bright": Feel free to look in the lost and found before you head out.
 	"Mr Bright": There's a bunch of stuff nobody's claimed yet.
 elif {cur_day} == 6.0:
-	if {interaction} == "night":
+	if {is_evening}:
 		join Noah (Close Up) midright [z_index="-1" mirrored="true"]
 		join Barb (Close Up) righter [mirrored="true"]
 		"Mr Bright": Hey, Lizzy,
@@ -65,26 +65,51 @@ elif {cur_day} == 6.0:
 
 
 elif {cur_day} == 7.0:
-	join Noah (Close Up) midright [z_index="-1" mirrored="true"]
-	join Barb (Close Up) righter [mirrored="true"]
-	join Valerie (Close Up) rightmost [z_index="-1" mirrored="true"]
-	join Knightmare (Close Up) righter [z_index="-2"]
-	join Dagger (Close Up) right [z_index="-2"]
-	"Mr Bright": Hey, Lizzy,
-	"Mr Bright": and friends.
-	Noah: Heya, Mr. Bright.
-	Barb: Hi, Marion.
-	VO: Barb is on a first name basis with Mr. Bright?
-	Lizzy: No time to explain, but it's nice to see you.
-	"Mr Bright": nice to see you as well.
-	leave --All-- [animation="Fade Out Down"]
-	[background fade="0.0"]
-	Knightmare: Was this visit necessary?
-	Lizzy: I'm just making sure I haven't miss anything, okay?
-	Valerie: It's good to be thorough
+	if {is_evening}:
+		join Noah (Close Up) midright [z_index="-1" mirrored="true"]
+		join Barb (Close Up) righter [mirrored="true"]
+		join Valerie (Close Up) rightmost [z_index="-1" mirrored="true"]
+		join Knightmare (Close Up) righter [z_index="-2"]
+		join Dagger (Close Up) right [z_index="-2"]
+		"Mr Bright": Hey, Lizzy,
+		"Mr Bright": and friends.
+		Noah: Heya, Mr. Bright.
+		Barb: Hi, Marion.
+		VO: Barb is on a first name basis with Mr. Bright?
+		Lizzy: No time to explain, but it's nice to see you.
+		"Mr Bright": nice to see you as well.
+		leave --All-- [animation="Fade Out Down"]
+		[background fade="0.0"]
+		Knightmare: Was this visit necessary?
+		Lizzy: I'm just making sure I haven't miss anything, okay?
+		Valerie: It's good to be thorough
+	else:
+		"Mr Bright": Hey, Lizzy.
+		"Mr Bright": Are you excited for graduation?
+		Lizzy: Like you wouldn't believe.
+		"Mr Bright": Feel free to look in the lost and found before you head out.
+		"Mr Bright": There's a bunch of stuff nobody's claimed yet.
+
 if {cur_day} == 8.0:
-	"Mr Bright": Hey, Lizzy.
-	"Mr Bright": Your friends seem nice.
+	if {current_decision}:
+		"Mr Bright": Hey, Lizzy.
+		"Mr Bright": Your friends seem nice.
+		Lizzy: They have their moments.
+		Lizzy: Any idea what they're doing here?
+		"Mr Bright": Not sure, but my office is always open.
+		"Mr Bright": I told them they could look in the lost and found before they head out.
+		"Mr Bright": There's a bunch of stuff nobody's claimed yet.
+	else:
+		"Mr Bright": Hey, Lizzy.
+		"Mr Bright": Are you excited for graduation?
+		Lizzy: You asked me that yesterday.
+		"Mr Bright": Oh, did I? My bad.
+		"Mr Bright": Well are you?
+		Lizzy: Honestly, I'm not sure anymore...
+		Lizzy: I think yes.
+		"Mr Bright": It's not always easy when things end,
+		"Mr Bright": But I think it's better to see it as a new beginning.
+		Lizzy: Yeah, I definitely prefer that.
 
 do GameState.mark_characters_as_spoken(["mr_bright"])
 leave --All-- [animation="Fade Out Down"]
