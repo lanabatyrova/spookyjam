@@ -351,8 +351,8 @@ Lizzy: and what ever happens... happens.
 ....
 Juniper: yeah. Okay.
 do GameState.next_day()
+do SaveManager.auto_save()
 join "black screen" center [animation="Fade In" length="2.0" wait="true" z_index="5"]
 leave --All--
 audio music ""
-do GameState.next_day()
 jump Opening/

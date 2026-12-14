@@ -1,4 +1,7 @@
 elif {interaction} == "Noah":
+	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+	join Lizzy (Close Up) right
+	join Noah (Close Up) left
 	Lizzy: Hey, Noah.
 	Noah: oh, hey, Lizzy.
 	Lizzy: doing anything that might make Barb very angry?
@@ -6,6 +9,9 @@ elif {interaction} == "Noah":
 	Lizzy: looking forward to it.
 
 elif {interaction} == "Barb":
+	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+	join Lizzy (Close Up) right
+	join Barb (Close Up) left
 	Barb: thanks for giving me your sewing kit.
 	Barb: it's annoying that I have to redo my dress for the fifth time,
 	Barb: but I'm starting to enjoy sewing.
@@ -16,6 +22,9 @@ elif {interaction} == "Barb":
 	Lizzy: see you at graduation.
 
 elif {interaction} == "Valerie":
+	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+	join Lizzy (Close Up) right
+	join Valerie (Close Up) left
 	Valerie: Elizabeth!
 	Valerie: I thought I would meet you at graduation.
 	Lizzy: Is everything okay?
@@ -50,10 +59,17 @@ elif {interaction} == "Valerie":
 
 
 elif {interaction} == "Juniper":
+	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+	join Lizzy (Close Up) right
+	join Juniper (Close Up) left
 	Juniper: it's been so long since it's rained.
 	Juniper: it's nice.
 
 elif {interaction} == "Knightmare_LF":
+	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+	join Lizzy (Close Up) right
+	join Dagger (Close Up) leftest
+	join Knightmare (Close Up) left
 	Lizzy: um,
 	Lizzy: hello?
 	Dagger: Lizzy.
@@ -65,6 +81,10 @@ elif {interaction} == "Knightmare_LF":
 	Lizzy: I'll leave you to it, then.
 
 elif {interaction} == "Knightmare_Tomb":
+	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+	join Lizzy (Close Up) right
+	join Dagger (Close Up) leftest
+	join Knightmare (Close Up) left
 	Dagger: Lizzy.
 	Dagger: how nice to see you before the dance.
 	Lizzy: yeah.
@@ -77,7 +97,11 @@ elif {interaction} == "Knightmare_Tomb":
 	Lizzy: but, we can damn well try.
 
 elif {interaction} == "Parents":
-	if [truth known]
+	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+	join Lizzy (Close Up) left [mirrored="true"]
+	join Mom (Close up) righter [z_index="1"]
+	join Dad (Close up) right
+	if {current_decision}
 		Dad: you gave us a lot to think about, Kiddo.
 		Mom: we enjoy the challenge.
 	else

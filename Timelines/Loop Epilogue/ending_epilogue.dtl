@@ -41,7 +41,7 @@ VO: i feel slightly less bad now
 	Barb: let's dance.
 	Barb: but i lead, because you've got two left feet.
 	Lizzy: aye aye, captain.
-	leave --All-- [animation="Fade Out Down"]
+	leave --All-- [animation="Fade Out"]
 	[background arg="#000000ff" fade="1.4" wait="true"]
 	[background scene="res://Scenes/Cutscenes/Grad_Dance.tscn" fade="1.0"]
 	audio music "res://audio/Music/Alphaville - Forever Young (Official Video HD).mp3" [fade="1.2" volume="-10.0"]

@@ -99,6 +99,7 @@ VO: they both seem to be in good spirits.
 	update Lizzy (Close Up)
 	
 	- [VO] okay, the werewolf thing is out of the way[br]now it's time to tell them about the[br]whole television show thing.
+		do GameState.learn_dialogue_fact("parents_show_knowledge")
 		Lizzy: honestly, it's not even that important,
 		Lizzy: because there's more.
 		Mom: there's more?

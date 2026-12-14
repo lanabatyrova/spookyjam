@@ -127,4 +127,3 @@ else:
 	Juniper: maybe we can beat Barb and Noah if we run fast enough.
 do ProgressionTracker.complete_requirement("8", "jbn_dialog")
 leave --All-- [animation="Fade Out Down"]
-[background arg="#000000ff" fade="1.0" wait="true"]

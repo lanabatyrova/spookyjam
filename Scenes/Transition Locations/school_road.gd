@@ -40,7 +40,7 @@ func play_epilogue():
 
 func _on_dialogic_signal(arg):
 	print("Signal sent! ",arg)
-	if arg == "game_finished":
+	if arg == "end":
 		get_tree().change_scene_to_file("res://Scenes/Main Menu/The Game.tscn")
 
 func _on_to_school_pressed() -> void:
