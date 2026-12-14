@@ -22,11 +22,11 @@ Dagger: I have my moments.
 [wait_input]
 update Lizzy midright [move_time="0.5"]
 Lizzy: This isn’t easy for me to say,
-Lizzy: but I want to get to know—
 leave --All-- [animation="Fade Out" length="2.0"]
 [background arg="#000000ff" fade="2.0"]
-[wait time="1.0"]
+Lizzy: but I want to get to know—
 Lizzy: Oh, come on!
+[wait time="1.0"]
 [background arg="res://assets/to be continued.png" fade="2.0" wait="true"]
 [wait time="2.0"]
 [background arg="#000000ff" fade="1.5" wait="true"]

@@ -352,7 +352,10 @@ Lizzy: and what ever happens... happens.
 Juniper: yeah. Okay.
 do GameState.next_day()
 do SaveManager.auto_save()
-join "black screen" center [animation="Fade In" length="2.0" wait="true" z_index="5"]
-leave --All--
-audio music ""
+leave --All-- [animation="Fade Out" length="1.0" z_index="3"]
+[background arg="#000000ff" fade="1.0" wait="true"]
+[background arg="res://assets/to be continued.png" fade="2.0" wait="true"]
+[wait time="2.0"]
+[background arg="#000000ff" fade="1.5" wait="true"]
+audio music -
 jump Opening/
