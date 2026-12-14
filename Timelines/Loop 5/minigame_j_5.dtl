@@ -22,11 +22,10 @@ if {is_success} == true:
 		Juniper: It’s dangerous.
 		Lizzy: Wait, really?
 		Lizzy: Is it like radioactive or something?
-		Juniper: Lizzy
+		Juniper: Lizzy.
 		Juniper: Just, stop this, okay?
 		VO: What is with her?
 		VO: She’s totally not acting like herself.
-	
 	
 	elif {current_item} == "acceptance_letter":
 		Lizzy: I found your acceptance to Emmerdale in the hallway.
@@ -36,12 +35,11 @@ if {is_success} == true:
 		Juniper: It’s for the best.
 		Lizzy: You don’t have to protect my feelings, Jay.
 		Lizzy: I’m proud of you.
-		 ...
+		...
 		Juniper: It’s not that...
 		Juniper: You wouldn’t understand...
 		VO: Hm. It doesn’t seem to be working.
-	
-	
+
 	elif {current_item} == "j_clairvoyance":
 		Lizzy: Valerie said that this time loop is probably messing with your powers.
 		Lizzy: Have you noticed anything strange or weird?
@@ -50,7 +48,7 @@ if {is_success} == true:
 		Lizzy: I don’t know what psychic sickness looks like, okay?
 		Juniper: I’m fine.
 		Juniper: Nothing is wrong.
-	
+
 	set {strikes_number} += 1.0
 	join "Strike Ball" leftmost [animation="Zoom In" length="9.0" z_index="3"]
 	leave "Strike Ball" [animation="Slide To Right" length="1.1" wait="true"]
@@ -61,6 +59,7 @@ if {is_success} == true:
 	elif {strikes_number} == 3.0:
 		update Minigame (Strike3)
 	[wait time="1.5"]
+
 else:
 	update Juniper [extra_data="show Eyes/Side"]
 	…
