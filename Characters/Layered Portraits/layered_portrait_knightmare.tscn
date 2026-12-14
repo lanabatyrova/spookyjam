@@ -11,6 +11,8 @@
 [ext_resource type="Texture2D" uid="uid://deexxuxcvt5jm" path="res://sprites/Lady/Knightmare/Knightmare_Book.png" id="9_8g3qk"]
 [ext_resource type="Texture2D" uid="uid://sybierl7skwo" path="res://sprites/Lady/Knightmare/Knightmare_ArmL.png" id="10_5v4rf"]
 [ext_resource type="Texture2D" uid="uid://cd6hb7oqepiv2" path="res://sprites/Lady/Knightmare/Knightmare_ArmL2.png" id="11_gac0s"]
+[ext_resource type="Texture2D" uid="uid://bjgqar7d484qf" path="res://sprites/Lady/Knightmare/Knightmare_Slamming1.png" id="12_5v4rf"]
+[ext_resource type="Texture2D" uid="uid://vryoeyypdqya" path="res://sprites/Lady/Knightmare/Knightmare_Slamming2.png" id="13_gac0s"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_vgl7g"]
 animations = [{
@@ -64,6 +66,20 @@ _data = {
 &"Talking": SubResource("Animation_m4g7y")
 }
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_5xotu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_5v4rf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_gac0s")
+}],
+"loop": 1,
+"name": &"Slamming",
+"speed": 4.0
+}]
+
 [node name="LayeredPortrait" type="CanvasGroup" unique_id=1251390962]
 script = ExtResource("1_uubi5")
 
@@ -110,3 +126,11 @@ texture = ExtResource("10_5v4rf")
 [node name="2" type="Sprite2D" parent="ArmL" unique_id=2134099098]
 visible = false
 texture = ExtResource("11_gac0s")
+
+[node name="Angry" type="AnimatedSprite2D" parent="." unique_id=1941167329]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5xotu")
+animation = &"Slamming"
+autoplay = "Slamming"
+frame = 1
+frame_progress = 0.5193781

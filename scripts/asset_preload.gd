@@ -23,6 +23,7 @@ const LP_DAD = preload("res://Characters/Layered Portraits/lp_dad.tscn")
 const LP_MOM = preload("res://Characters/Layered Portraits/LP_mom.tscn")
 const LP_BRIGHT = preload("res://Characters/Layered Portraits/lp_MrBright.tscn")
 const LP_NOAH_PHONE = preload("res://Characters/Layered Portraits/lp_noah_phone.tscn")
+const BLACK_SCREEN = preload("res://Characters/Layered Portraits/lp_noah_phone.tscn")
 
 func _ready() -> void:
 	print("Portrait scenes preloaded")

@@ -193,7 +193,6 @@ autoplay = "Val Blinking V2"
 texture = ExtResource("16_l1cdd")
 
 [node name="Animated" type="Node2D" parent="." unique_id=1129710982]
-visible = false
 
 [node name="Talking" type="AnimatedSprite2D" parent="Animated" unique_id=995275478]
 sprite_frames = ExtResource("3_tgasl")
