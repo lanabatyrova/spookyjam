@@ -137,6 +137,9 @@ func load_save_data(data: Dictionary):
 	Dialogic.VAR.set_variable("cur_day", current_day)
 	print("Dialogic Day: ",Dialogic.VAR.get_variable("cur_day"))
 	midpoint_reached = data.get("midpoint_reached", midpoint_reached)
+	Dialogic.VAR.set_variable("is_evening", midpoint_reached)
+	print("Dialogic Evening? ",Dialogic.VAR.get_variable("is_evening"))
+	
 	is_minigame = data.get("is_minigame", is_minigame)
 	inventory = data.get("inventory", inventory)
 	item_collectible = data.get("item_collectible", item_collectible)
