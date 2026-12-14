@@ -49,9 +49,9 @@ label C1
 	Knightmare: It all started the minute I entered this world—
 	VO: oh wow, she's starting early.
 	leave --All-- [animation="Fade Out"]
-	[background arg="#000000ff" fade="0.0"]
+	[background arg="#000000ff" fade="1.0"]
 	[several sweeping minutes of rich visual storytelling]
-	[background arg="res://assets/Scene_Overlay.png" fade="0.0"]
+	[background arg="res://assets/Scene_Overlay.png" fade="0.9" wait="true"]
 	join Lizzy (Close Up) right
 	join Knightmare (Close Up) left
 	audio music -
