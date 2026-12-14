@@ -48,6 +48,7 @@ scale = Vector2(0.5730695, 0.5730695)
 texture = ExtResource("2_oddrt")
 
 [node name="DayButton" type="Button" parent="CanvasLayer" unique_id=595193764]
+visible = false
 offset_left = 1087.0
 offset_top = 18.0
 offset_right = 1139.0
@@ -129,6 +130,7 @@ offset_transform_enabled = true
 metadata/_edit_use_anchors_ = true
 
 [node name="TEST TIMELINES" type="Button" parent="CanvasLayer" unique_id=1506368378]
+visible = false
 offset_left = 1010.0
 offset_top = 87.0
 offset_right = 1131.0
@@ -138,6 +140,7 @@ script = ExtResource("13_law43")
 metadata/_edit_use_anchors_ = true
 
 [node name="fullscreen button" type="Button" parent="CanvasLayer" unique_id=1044962224]
+visible = false
 offset_left = 1007.0
 offset_top = 141.0
 offset_right = 1143.0
@@ -147,6 +150,7 @@ script = ExtResource("14_oddrt")
 metadata/_edit_use_anchors_ = true
 
 [node name="vol up" type="Button" parent="CanvasLayer" unique_id=1658995183]
+visible = false
 offset_left = 1078.0
 offset_top = 206.0
 offset_right = 1139.0
@@ -156,6 +160,7 @@ script = ExtResource("15_vhd2x")
 metadata/_edit_use_anchors_ = true
 
 [node name="vol down" type="Button" parent="CanvasLayer" unique_id=1858578088]
+visible = false
 offset_left = 967.0
 offset_top = 206.0
 offset_right = 1045.0
@@ -166,6 +171,7 @@ script = ExtResource("16_tmkhq")
 metadata/_edit_use_anchors_ = true
 
 [node name="txt slow" type="Button" parent="CanvasLayer" unique_id=1280005715]
+visible = false
 offset_left = 883.0
 offset_top = 268.0
 offset_right = 961.0
@@ -175,6 +181,7 @@ script = ExtResource("17_tmkhq")
 metadata/_edit_use_anchors_ = true
 
 [node name="txt med" type="Button" parent="CanvasLayer" unique_id=1010794713]
+visible = false
 offset_left = 968.0
 offset_top = 268.0
 offset_right = 1046.0
@@ -184,6 +191,7 @@ script = ExtResource("18_cy14l")
 metadata/_edit_use_anchors_ = true
 
 [node name="txt fast" type="Button" parent="CanvasLayer" unique_id=217803216]
+visible = false
 offset_left = 1055.0
 offset_top = 268.0
 offset_right = 1133.0
@@ -193,6 +201,7 @@ script = ExtResource("19_ggdxr")
 metadata/_edit_use_anchors_ = true
 
 [node name="save tester" type="Button" parent="CanvasLayer" unique_id=2031125430]
+visible = false
 offset_left = 947.0
 offset_top = 330.0
 offset_right = 1083.0

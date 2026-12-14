@@ -22,5 +22,5 @@ func update_facts(facts):
 	lady_phone.visible = facts["m_phone"]
 	lady_name.visible = facts["m_name"]
 	time_loop.visible = facts["m_suspicion"]
-	print("Absolved? ",facts["m_absolved"])
+	#print("Absolved? ",facts["m_absolved"])
 	time_loop_scribble.visible = facts["m_absolved"]

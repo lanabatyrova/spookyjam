@@ -132,7 +132,6 @@ func get_save_data() -> Dictionary:
 	}
 
 func load_save_data(data: Dictionary):
-	#print("GAME STATE: \n")
 	current_day = data.get("current_day", current_day)
 	Dialogic.VAR.set_variable("cur_day", current_day)
 	print("Dialogic Day: ",Dialogic.VAR.get_variable("cur_day"))
@@ -169,7 +168,7 @@ func mark_characters_as_spoken(char_names):
 	#print(names)
 	for char_name in char_names:
 		spoken_today[char_name] = true
-	print(spoken_today)
+	print("Spoken Today: ",spoken_today)
 
 func pick_up_item(item_name):
 	inventory[item_name] = true
@@ -182,11 +181,9 @@ func learn_fact(fact_name):
 	
 func learn_dialogue_fact(fact_name):
 	dialogue_facts[fact_name] = true
-	print(dialogue_facts[fact_name])
 	
 func set_dialogue_fact(fact_name,value):
 	dialogue_facts[fact_name] = value
-	print(dialogue_facts[fact_name])
 
 func make_item_collectible(item_name):
 	item_collectible[item_name] = true

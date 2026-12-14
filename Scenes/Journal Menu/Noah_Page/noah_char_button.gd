@@ -20,7 +20,6 @@ func _on_pressed() -> void:
 		if(GameState.current_day == 7):
 			Dialogic.VAR.set_variable("is_success", true)
 			Dialogic.VAR.set_variable("current_item", "noah")
-			print(Dialogic.VAR.get_variable("current_item"))
 			MinigameManager.use_convincer("info_2")
 			MenuManager.close_journal()
 		else:

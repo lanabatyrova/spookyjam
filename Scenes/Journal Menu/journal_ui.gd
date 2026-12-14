@@ -12,6 +12,5 @@ func _process(delta: float) -> void:
 	pass
 
 func update_state(minigame):
-	print(minigame)
 	closeable.visible = !minigame
 	

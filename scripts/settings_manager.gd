@@ -52,7 +52,6 @@ func apply_settings():
 	apply_fullscreen(fullscreen)
 	apply_volume(master_volume)
 	ProjectSettings.set_setting("dialogic/text/letter_speed", text_speed)
-	#print("text speed set to: ", ProjectSettings.get_setting("dialogic/text/letter_speed"))
 
 func apply_fullscreen(is_fullscreen: bool):
 	if(is_fullscreen):

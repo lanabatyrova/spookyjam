@@ -23,7 +23,5 @@ func get_variable ( variable_path: String, default: Variant = null, no_warning: 
 	pass
 	
 	
-
-
 func _on_texture_button_pressed() -> void:
 	print(Dialogic.VAR.Daily_Specials)

@@ -24,7 +24,7 @@ func populate_grid(files):
 		button.text = generate_save_title(file)
 		button.pressed.connect(_on_slot_pressed.bind(file))
 		add_child(button)
-	print(files)
+	#print(files)
 
 func generate_save_title(file_name):
 	file_name = file_name.trim_prefix("save_slot_").get_basename()
