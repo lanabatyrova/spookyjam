@@ -12,7 +12,7 @@ Dagger: Yes, I'm certain something strange must be going on here.
 Dagger: But I wonder...
 do MinigameManager.use_convincer("info_3")
 set {strikes_number} += 1.0
-join "Strike Ball" leftmost [animation="Zoom In" length="9.0"]
+join "Strike Ball" leftmost [z_index="5" animation="Zoom In" length="9.0"]
 leave "Strike Ball" [animation="Slide To Right" length="1.1" wait="true"]
 update Minigame (Strike1)
 [wait time="1.5"]

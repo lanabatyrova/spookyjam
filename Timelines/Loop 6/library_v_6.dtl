@@ -7,4 +7,6 @@ Valerie: Yes it's no problem.
 update Valerie [extra_data="show Eyes/Wide, hide Brows/Default, show Brows/Down"]
 Valerie: That's a lie.
 Valerie: Please figure this out as soon as possible.
+
+do GameState.mark_characters_as_spoken(["valerie"])
 leave --All-- [animation="Fade Out"]

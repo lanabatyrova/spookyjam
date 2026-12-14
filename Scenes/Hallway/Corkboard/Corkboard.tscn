@@ -27,7 +27,6 @@ offset_top = 526.0
 offset_right = 1918.0
 offset_bottom = 739.0
 scale = Vector2(0.60434127, 0.60434127)
-texture_normal = ExtResource("4_gxtur")
 texture_hover = ExtResource("4_gxtur")
 
 [node name="Noah" type="TextureButton" parent="." unique_id=974556734]

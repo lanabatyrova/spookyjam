@@ -110,6 +110,9 @@ if {cur_day} == 8.0:
 		"Mr Bright": It's not always easy when things end,
 		"Mr Bright": But I think it's better to see it as a new beginning.
 		Lizzy: Yeah, I definitely prefer that.
+		Lizzy: Anyway, I'm gonna go look in the lost and found before I head out.
+		Lizzy: I hear there's a bunch of stuff nobody's claimed yet.
+		"Mr Bright": Excellent!
 
 do GameState.mark_characters_as_spoken(["mr_bright"])
 leave --All-- [animation="Fade Out Down"]

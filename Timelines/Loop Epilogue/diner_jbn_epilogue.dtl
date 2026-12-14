@@ -60,7 +60,7 @@ Lizzy: here you go.
 do GameState.give_away_item("sewing_kit")
 update "Strike Ball" center [move_time="0.8"]
 [wait time="0.5"]
-leave "Strike Ball"
+leave "Strike Ball" [animation="Fade Out"]
 update Barb [extra_data="hide ArmR/1, show ArmR/Sewing"]
 Lizzy: don't lose it.
 Barb: who do you take me for?
@@ -75,7 +75,7 @@ join "Strike Ball" (Belt) right
 do GameState.give_away_item("belt")
 update "Strike Ball" midleft [move_time="0.5"]
 [wait time="0.5"]
-leave "Strike Ball"
+leave "Strike Ball" [animation="Fade Out"]
 update Noah [extra_data="show ArmL/Belt, hide ArmL/Down"]
 Noah: Yippee!
 join "Strike Ball" (Meds) right
@@ -83,7 +83,7 @@ Lizzy: and also take your allergy meds.
 update "Strike Ball" midleft [move_time="0.5"]
 [wait time="0.5"]
 do GameState.give_away_item("allergy_meds")
-leave "Strike Ball"
+leave "Strike Ball" [animation="Fade Out"]
 update Noah [extra_data="show ArmR/Meds, hide ArmR/Down"]
 Noah: oh man, I totally forgot about that.
 Noah: thanks dude!
@@ -97,7 +97,7 @@ Lizzy: do you want your letter?
 Juniper: sure.
 update "Strike Ball" midleft [move_time="0.5"]
 [wait time="0.5"]
-leave "Strike Ball"
+leave "Strike Ball" [animation="Fade Out"]
 update Juniper [extra_data="hide Arms_L/3, show Arms_L/letter"]
 Juniper: I still don't know how you managed to find it.
 do GameState.give_away_item("acceptance_letter")

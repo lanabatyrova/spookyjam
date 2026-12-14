@@ -65,6 +65,6 @@ VO: She'd risk everything to save me.
 VO: I owe her that much.
 VO: it’s going to be okay, Jay.
 VO: Just hang on a bit longer.
-leave --All--
+leave --All-- [animation="Fade Out"]
 [background fade="0.0"]
 audio music - [fade="1.2"]

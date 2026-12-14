@@ -110,10 +110,6 @@ texture = ExtResource("5_d668d")
 [node name="Hands" type="Sprite2D" parent="." unique_id=953332980]
 texture = ExtResource("6_8t4fr")
 
-[node name="Grad" type="Sprite2D" parent="." unique_id=2120986199]
-visible = false
-texture = ExtResource("7_0ojp1")
-
 [node name="Book" type="Sprite2D" parent="." unique_id=543490624]
 visible = false
 texture = ExtResource("9_8g3qk")
@@ -126,6 +122,10 @@ texture = ExtResource("10_5v4rf")
 [node name="2" type="Sprite2D" parent="ArmL" unique_id=2134099098]
 visible = false
 texture = ExtResource("11_gac0s")
+
+[node name="Grad" type="Sprite2D" parent="." unique_id=2120986199]
+visible = false
+texture = ExtResource("7_0ojp1")
 
 [node name="Angry" type="AnimatedSprite2D" parent="." unique_id=1941167329]
 visible = false
