@@ -6,6 +6,7 @@ extends Node2D
 @onready var dagger = $DaggerButton
 @onready var lady = $Knightmare
 @onready var evening = $LibraryNight
+@onready var blinds = $Blinds
 
 var current_day: int
 
@@ -25,6 +26,7 @@ func update_day(day: int):
 	dagger.visible = day in [7] && !GameState.midpoint_reached
 	lady.visible = day in [7] && !GameState.midpoint_reached
 	evening.visible = GameState.midpoint_reached
+	blinds.visible = day in [7]
 
 
 func _on_to_outside_pressed() -> void:

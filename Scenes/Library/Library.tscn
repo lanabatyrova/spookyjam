@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://d3w214f0u6uh1" path="res://assets/Locations/Library/library_V3_day_foreground.png" id="8_26jy7"]
 [ext_resource type="Script" uid="uid://lrkki6l17hps" path="res://Scenes/Library/noah_library.gd" id="8_hi2wh"]
 [ext_resource type="Texture2D" uid="uid://cav45kmy3i0kj" path="res://assets/Locations/Library/library_V3_night.png" id="9_bxixl"]
+[ext_resource type="Texture2D" uid="uid://myt8xonnuitm" path="res://assets/Locations/Library/Library_Blinds.png" id="9_o46wp"]
 [ext_resource type="BitMap" uid="uid://kkiegcjf5lvx" path="res://assets/People/Dagger_1_bitmap.png" id="9_re8ce"]
 [ext_resource type="Script" uid="uid://b0udjftf53w77" path="res://Scenes/Library/dagger_library.gd" id="10_bybqk"]
 [ext_resource type="Texture2D" uid="uid://b68to7qf6ru0t" path="res://assets/People/dagger_button.png" id="10_re8ce"]
@@ -68,6 +69,12 @@ texture = ExtResource("7_o46wp")
 [node name="Desk2" type="Sprite2D" parent="LibraryDay" unique_id=400679186]
 z_index = 2
 texture = ExtResource("8_26jy7")
+
+[node name="Blinds" type="Sprite2D" parent="." unique_id=629487944]
+visible = false
+position = Vector2(626.4951, 225)
+scale = Vector2(0.6786407, 0.6150465)
+texture = ExtResource("9_o46wp")
 
 [node name="LibraryNight" type="Sprite2D" parent="." unique_id=324493093]
 visible = false

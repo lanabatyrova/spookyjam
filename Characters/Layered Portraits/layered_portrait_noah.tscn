@@ -47,6 +47,7 @@
 [ext_resource type="Texture2D" uid="uid://bkfut8wqrekfv" path="res://sprites/Noah/Face/noah mouth talking pursed.png" id="35_ku8dx"]
 [ext_resource type="Texture2D" uid="uid://dfx085kxgvefk" path="res://sprites/Extras/Graduation/Noah graduation gown.png" id="37_4hom0"]
 [ext_resource type="Texture2D" uid="uid://bidsm33vxt3eo" path="res://sprites/Noah/Arms/noah arm belt.png" id="41_sdsmo"]
+[ext_resource type="Texture2D" uid="uid://c6cohlsw88x66" path="res://sprites/Noah/Body/Noah Mascot.png" id="44_xbhof"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xbwwy"]
 animations = [{
@@ -321,6 +322,10 @@ sprite_frames = SubResource("SpriteFrames_vgl7g")
 animation = &"Noah Blinking V2"
 autoplay = "Noah Blinking V2"
 frame_progress = 0.47383505
+
+[node name="Mascot" type="Sprite2D" parent="." unique_id=503911749]
+visible = false
+texture = ExtResource("44_xbhof")
 
 [node name="Animated" type="Node2D" parent="." unique_id=1377488799]
 visible = false
