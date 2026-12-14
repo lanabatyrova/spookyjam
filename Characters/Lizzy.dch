@@ -71,6 +71,15 @@
 "scale": 1.35,
 "scene": ""
 },
+"Half Wolf Previously On": {
+"export_overrides": {
+"image": "\"res://sprites/Lizzy/Lizzy_half_wolf.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 20),
+"scale": 0.55,
+"scene": ""
+},
 "Juniper Hug": {
 "export_overrides": {
 "image": "\"res://sprites/Lizzy_Juniper.png\""

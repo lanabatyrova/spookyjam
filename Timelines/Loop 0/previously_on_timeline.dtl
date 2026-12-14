@@ -8,8 +8,8 @@ update Valerie leftmost [move_time="4.0"]
 Valerie: The keepers have a prophecy.
 Valerie: One that speaks of a half person half monster.
 leave Valerie [animation="Fade Out" wait="true"]
-[background arg="res://Temp Assets/44036fde0f1d8e2ee343d15ee1341896--high-schools-theater-3799087699.jpg" fade="0.5"]
-join Lizzy (Half Wolf) righter [animation="Fade In"]
+[background arg="res://assets/Locations/School/theatre_bg_cutscene.png" fade="0.5"]
+join Lizzy (Half Wolf Previously On) righter [animation="Fade In"]
 join "Lady MacDeath" leftmost [animation="Fade In"]
 join Barb left [animation="Fade In" z_index="1" extra_data="show Eyes/Side"]
 join "King Fear" midleft [animation="Fade In" mirrored="true"]

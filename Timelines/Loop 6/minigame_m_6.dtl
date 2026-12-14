@@ -16,7 +16,7 @@ if {is_success} == true:
 	if {current_item} == "pocket_shakespeare":
 		Lizzy: i found this heavily annotated shakespeare book.
 		"Lady MacDeath": I was looking for that.
-		Lizzy: I've read some of the notes and you've really torn old Willy S apart.
+		Lizzy: I've read some of the notes and you've really torn old Willy S. apart.
 		"Lady MacDeath": I loath the man.
 		"Lady MacDeath": He was quite obtuse when I first met him and then my husband became obsessed and dragged me to every showing.
 		"Lady MacDeath": One can only take so many misperformances of Taming of the Shrew and Romeo and Juilet.
@@ -26,10 +26,15 @@ if {is_success} == true:
 		"Lady MacDeath": Hamnet was Shakespeares son.
 		Lizzy: ...
 		Lizzy: That’s dark.
-		"Lady MacDeath": I’m an evil vampire. What do you expect?
+		update "Lady MacDeath" [extra_data="show Mouth/Smile, hide Mouth/Default"]
+		"Lady MacDeath": I’m an evil vampire.
+		"Lady MacDeath": What do you expect?
+		update "Lady MacDeath" [extra_data="hide Mouth/Smile, show Mouth/Default"]
+		...
 	
 	elif {current_item} == "lm_dagger_vouch":
 		join Dagger (Minigame) leftmost [animation="Slide From Left" z_index="7" mirrored="true" extra_data="show Eyes/Side,"]
+		update "Lady MacDeath" [extra_data="show Eyes/Side"]
 		Dagger: My Lady, Elizabeth speaks the truth.
 		Dagger: We are stuck in a time loop.
 		"Lady MacDeath": You are weak when it comes to this werewolf pup.
@@ -47,6 +52,7 @@ if {is_success} == true:
 		"Lady MacDeath": Elizabeth Springs is right.
 		"Lady MacDeath": Have back bone, Dagger, darling.
 		"Lady MacDeath": It's embarrassing.
+		update "Lady MacDeath" [extra_data="hide Eyes/Side"]
 		update Dagger [mirrored="false" extra_data="show Eyes/Half, hide Eyes/Default, show Brows/Down, hide Brows/Default"]
 		...
 		update Dagger [mirrored="true"]
@@ -62,6 +68,7 @@ if {is_success} == true:
 		Lizzy: No. You attacked me in a previous loop and then you said something along the lines of
 		Lizzy: "Watch as my undead army eats everybody you love muhahahahha~"
 		"Lady MacDeath": That does sound like me.
+		...
 	
 	set {strikes_number} += 1.0
 	join "Strike Ball" leftmost [animation="Zoom In" length="9.0" z_index="3"]
