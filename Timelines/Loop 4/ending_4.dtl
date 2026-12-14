@@ -1,4 +1,4 @@
-update Lizzy (Animated) right [mirrored="true" animation="Instant In"]
+update Lizzy (Animated) right [animation="Instant In" mirrored="true"]
 [background arg="res://assets/Locations/graveyard_night.png" fade="0.5"]
 update Dagger (Animated) left [animation="Instant In"]
 [wait time="1.0"]
@@ -26,13 +26,14 @@ update Dagger lefter [mirrored="false" move_time="0.4"]
 update "Lady MacDeath" [animation="Bounce" mirrored="true"]
 Lizzy: Come on Lady MacDeath, just give it a rest already.
 "Lady MacDeath": you will crumble against my undead army!!!
-join Lighting (ZOMBIES) center [extra_data="show Zombies, hide Blue" z_index="5"]
+join Lighting (ZOMBIES) center [z_index="5" extra_data="show Zombies, hide Blue"]
 VO: here we go again.
 VO: one.
 VO: Two.
 VO: and--
-leave --All-- [animation="Fade Out" length="0.3" z_index="3"]
-[background arg="res://assets/to be continued.png" fade="0.3" wait="true"]
+leave --All-- [animation="Fade Out" z_index="3"]
+[background arg="#000000ff" fade="0.5" wait="true"]
+[background arg="res://assets/to be continued.png" fade="2.0" wait="true"]
 [wait time="2.0"]
 [background arg="#000000ff" fade="1.5" wait="true"]
 set {Interaction} = 5.0

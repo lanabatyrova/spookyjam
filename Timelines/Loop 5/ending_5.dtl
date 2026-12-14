@@ -23,12 +23,13 @@ Dagger: I have my moments.
 update Lizzy midright [move_time="0.5"]
 Lizzy: This isn’t easy for me to say,
 Lizzy: but I want to get to know—
-leave --All-- [animation="Instant Out" length="0.8" z_index="1"]
-[background arg="#000000ff" fade="0.0"]
-[wait time="1.6"]
-[background arg="res://assets/to be continued.png" fade="1.8" wait="true"]
-[wait time="1.4"]
-[background arg="#000000ff" fade="1.0" wait="true"]
+leave --All-- [animation="Fade Out" length="2.0"]
+[background arg="#000000ff" fade="2.0"]
+[wait time="1.0"]
+Lizzy: Oh, come on!
+[background arg="res://assets/to be continued.png" fade="2.0" wait="true"]
+[wait time="2.0"]
+[background arg="#000000ff" fade="1.5" wait="true"]
 set {Interaction} = 6.0
 
 do GameState.learn_fact("m_shakespeare_hate")

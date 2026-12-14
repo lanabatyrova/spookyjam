@@ -18,13 +18,13 @@ Lizzy: See, check my pulse!
 Lizzy: actually you can probably hear it with your creepy vampire powers or what ever.
 Lizzy: When will you get it through your thick lucious curls!
 Lizzy: There’s more going on.
- …
+…
 Dagger: I apologize for getting in the way.
 update Dagger offleft [wait="true" mirrored="true" move_time="0.5"]
 Lizzy: Dagger—
 Lizzy: I didn’t.
 …
-leave Lizzy [animation="Fade Out"]
+leave Lizzy [animation="Fade Out" length="1.0"]
 [background arg="#000000ff" fade="1.0" wait="true"]
 [background arg="res://assets/to be continued.png" fade="1.0" wait="true"]
 [wait time="2.0"]

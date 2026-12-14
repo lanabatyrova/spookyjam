@@ -58,10 +58,11 @@ Lizzy: Just do it after I convince him, okay?
 update Barb [extra_data="hide Eyes/Side"]
 Barb: No promises.
 ...
-[background arg="res://assets/to be continued.png" fade="2.0"]
 leave --All-- [animation="Fade Out" length="2.0"]
+[background arg="#000000ff" fade="2.0"]
 [wait time="1.0"]
 Lizzy: wait what the hell--
+[background arg="res://assets/to be continued.png" fade="2.0" wait="true"]
 [wait time="2.0"]
 [background arg="#000000ff" fade="1.5" wait="true"]
 set {Interaction} = 4.0

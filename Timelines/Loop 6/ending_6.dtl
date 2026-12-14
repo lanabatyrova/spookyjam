@@ -53,7 +53,8 @@ leave Juniper [animation="Slide To Left" wait="true"]
 update Lizzy [animation="Bounce" wait="true" mirrored="true"]
 Lizzy: Juniper!
 set {Interaction} = 7.0
-leave --All-- [animation="Fade Out Down" length="0.3"]
+leave --All-- [animation="Fade Out Down"]
+[background arg="#000000ff" fade="0.5" wait="true"]
 [background arg="res://assets/to be continued.png" fade="2.0" wait="true"]
 [wait time="1.9"]
 [background arg="#000000ff" fade="2.0" wait="true"]

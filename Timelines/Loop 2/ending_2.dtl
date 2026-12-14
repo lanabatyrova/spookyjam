@@ -8,10 +8,10 @@ VO: ...
 VO: Wow, this this is heavily annotated.
 VO: Not a casual fan.
 update Lizzy [extra_data="show Eyes/Side, hide Eyes/Wide"]
-leave "Strike Ball" 
+leave "Strike Ball"
 VO: Alright, time to stop this once and for all.
 VO: I hope i'm not too late.
-join "Lady MacDeath" left [animation="Fade In" length="3.0" wait="true" extra_data="show Mouth/Smile wide, show Eyes/Side" z_index="1"]
+join "Lady MacDeath" left [animation="Fade In" length="3.0" wait="true" z_index="1" extra_data="show Mouth/Smile wide, show Eyes/Side"]
 update Lizzy right [animation="Bounce" wait="true"]
 "Lady MacDeath": Elizabeth Springs, how wonderful for you to make an appearance-
 "Lady MacDeath": Wait a fortnight.
@@ -64,6 +64,7 @@ leave "Lady MacDeath" [animation="Fade Out" wait="true"]
 leave Dagger [animation="Fade Out" wait="true"]
 Lizzy: AhhHhHhhh
 leave --All-- [animation="Fade Out Down" length="3.0"]
+[background arg="#000000ff" fade="3.0" wait="true"]
 [background arg="res://assets/to be continued.png" fade="2.0" wait="true"]
 [wait time="1.9"]
 [background arg="#000000ff" fade="2.0" wait="true"]

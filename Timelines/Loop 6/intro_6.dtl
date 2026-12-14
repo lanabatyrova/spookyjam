@@ -1,6 +1,5 @@
 join Lizzy (Close Up) center [animation="Fade In"]
 [background arg="res://assets/Scene_Overlay.png" fade="0.5" wait="true"]
-VO: Oh, come on.
 VO: Right when Dagger and I were starting to get into the groove of a good conversation.
 VO: ...
 VO: This time loop is really effecting Juniper.
