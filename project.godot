@@ -259,7 +259,6 @@ glossary/glossary_files=[]
 [display]
 
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 mouse_cursor/custom_image="uid://bwsxffj2m3bkg"
 
 [editor_plugins]
