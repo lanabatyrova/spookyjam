@@ -135,7 +135,7 @@ label C1_choices
 	Lizzy: but maybe don't do that.
 	Knightmare: It has already been decided.
 	VO: Dad will probably understand.
-	VO: he's all about supporting women.
+	jump C1
 
 label C1_after
 Lizzy: well, I gotta go.

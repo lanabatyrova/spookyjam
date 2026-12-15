@@ -1,4 +1,4 @@
-[background arg="res://assets/Locations/Library/library_to_scale.png" fade="0.5" wait="true"]
+[background arg="res://assets/Locations/Library/library_to_scale_blinds.png" fade="0.5" wait="true"]
 join Valerie left [animation="Fade In"]
 join Noah lefter [animation="Fade In" z_index="1"]
 join Barb leftmost [z_index="2" extra_data="show Eyes/Side"]

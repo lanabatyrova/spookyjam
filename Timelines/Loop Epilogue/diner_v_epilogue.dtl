@@ -43,6 +43,7 @@ label C1
 	Lizzy: it helped me convince you that we were stuck in a time loop.
 	Lizzy: I'd call that pretty lucky.
 	Valerie: well, I could use some of that luck, actually.
+	jump C1
 
 Lizzy: see ya.
 Valerie: to borrow one of your american expressions,
