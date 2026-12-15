@@ -173,4 +173,3 @@ Dad: let's make some memories!
 
 do ProgressionTracker.complete_requirement("8","parents_dialog")
 leave --All-- [animation="Fade Out Down"]
-[background arg="#000000ff" fade="1.0" wait="true"]
